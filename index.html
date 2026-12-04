@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="theme-color" content="#FFF7F2" />
+  <title>Desafios &amp; Perguntas</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:wght@400;700&family=Press+Start+2P&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <div class="scanlines" aria-hidden="true"></div>
+
+  <header class="top-bar">
+    <button id="btn-nav-jogadores" class="nav-btn" type="button">👥 Jogadores</button>
+    <span id="player-count-display" class="player-count">0 jogadores</span>
+    <button id="btn-reset-game" class="nav-btn nav-btn-exit hidden" type="button" title="Sair sem drama">↺ Sair</button>
+  </header>
+
+  <main>
+    <!-- TELA DE CADASTRO -->
+    <section id="screen-register" class="screen active">
+      <div class="screen-content">
+        <p class="eyebrow">✨ nova rodada</p>
+        <h1>Quem vai jogar?</h1>
+        <p class="subtitle">A noite é nossa. Cadastre a galera e bora pro desafio! 🎉</p>
+
+        <div class="pixel-panel">
+          <div class="form-group">
+            <label for="input-name">Seu nome</label>
+            <input type="text" id="input-name" placeholder="Ex.: Marina" autocomplete="off" maxlength="24" />
+          </div>
+
+          <div class="form-row">
+            <div class="form-group">
+              <label for="select-gender">Gênero</label>
+              <select id="select-gender">
+                <option value="">Selecione...</option>
+                <option value="homem">Homem</option>
+                <option value="mulher">Mulher</option>
+              </select>
+            </div>
+
+            <div class="form-group">
+              <label for="select-orientation">Orientação</label>
+              <select id="select-orientation">
+                <option value="">Selecione...</option>
+                <option value="hetero">Hetero</option>
+                <option value="bixo">Bissexual</option>
+                <option value="gay">Gay/Lesbian</option>
+              </select>
+            </div>
+          </div>
+
+          <button id="btn-add-player" class="btn btn-primary" type="button">+ Adicionar jogador</button>
+        </div>
+
+        <div class="list-header">
+          <h2>Jogadores cadastrados</h2>
+          <span class="list-tip">os nomes aparecem nas cartas 💌</span>
+        </div>
+        <ul id="players-list" class="players-list"></ul>
+
+        <button id="btn-go-setup" class="btn btn-primary btn-wide" type="button" disabled>👉 Definir relações</button>
+      </div>
+    </section>
+
+    <!-- TELA DE SETUP (relações) -->
+    <section id="screen-setup" class="screen">
+      <div class="screen-content">
+        <p class="eyebrow">passo 2 de 3</p>
+        <h1>Quem tá com quem?</h1>
+        <p class="subtitle">Escolha a relação de cada um. Isso só fica no seu aparelho. 🔒</p>
+
+        <div id="relationships-container"></div>
+
+        <button id="btn-start-game" class="btn btn-primary btn-wide" type="button">🎲 Começar jogo!</button>
+        <button class="btn btn-ghost btn-wide" type="button" onclick="showScreen('register')">← Voltar aos jogadores</button>
+      </div>
+    </section>
+
+    <!-- TELA DE CATEGORIAS -->
+    <section id="screen-categories" class="screen">
+      <div class="screen-content">
+        <p class="eyebrow">passo 3 de 3</p>
+        <h1>Qual a vibe hoje?</h1>
+        <p class="subtitle">Escolhe a categoria… ou deixa o destino decidir. 👇</p>
+
+        <div id="categories-grid" class="categories-grid"></div>
+
+        <button id="btn-random-category" class="btn btn-primary btn-wide" type="button">🎲 Surpresa!</button>
+      </div>
+    </section>
+
+    <!-- TELA DE JOGO -->
+    <section id="screen-game" class="screen">
+      <div class="screen-content game-content">
+        <div class="game-top">
+          <button id="btn-back-categories" class="btn btn-ghost btn-small" type="button">← Categorias</button>
+          <span id="game-category-name" class="game-category-name">Desafio</span>
+        </div>
+
+        <div class="progress-wrap">
+          <div class="progress-meta">
+            <span id="round-counter" class="progress-round">Rodada 1</span>
+            <span id="progress-label" class="progress-label">0/50</span>
+          </div>
+          <div class="progress-track" role="progressbar" aria-label="Progresso da rodada" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0">
+            <div id="progress-fill" class="progress-fill"></div>
+          </div>
+        </div>
+
+        <div id="card-stack-container" class="card-stack"></div>
+        <p id="game-toast" class="game-toast" aria-live="polite">A carta tá escolhendo… 🎴</p>
+
+        <div id="bottom-controls" class="game-controls">
+          <button id="btn-next-card" class="btn btn-primary hidden" type="button">✅ Fiz, próxima</button>
+          <button id="btn-skip-card" class="btn btn-ghost hidden" type="button">🙈 Passo essa</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- TELA DE RESULTADO -->
+    <section id="screen-result" class="screen">
+      <div class="screen-content result-content">
+        <span class="result-emoji">🏆</span>
+        <h1>Fim de jogo!</h1>
+        <p class="subtitle">Vocês terminaram a categoria e se divertiram demais. Outra rodada?</p>
+        <button class="btn btn-primary btn-wide" type="button" onclick="goToCategories()">🎲 Jogar de novo</button>
+        <button class="btn btn-ghost btn-wide" type="button" onclick="showScreen('register')">👥 Trocar a galera</button>
+      </div>
+    </section>
+  </main>
+
+  <script src="js/storage.js"></script>
+  <script src="data/challenges.js"></script>
+  <script src="data/challenges-adulto.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
