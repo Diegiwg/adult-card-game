@@ -30,7 +30,7 @@ Cada rodada cria uma **seed baseada em `Date.now()`**, embaralha os índices com
 
 ## Design
 
-Tema pixel art claro "Doce Ameixa" — fundo `#FFF7F2`, superfície `#FFFDFB`, contorno `#5B4A63`, rosa `#F4A6B8`, azul `#A7C7E7`, verde `#A9C484`, tinta `#3A2E3A`. Sombras duras, cantos retos, scanlines discretas, fontes Press Start 2P (títulos) e Atkinson Hyperlegible (texto). Layout adaptativo: 2 colunas no celular, 3 no tablet e 4 no desktop. Respeita `prefers-reduced-motion` e permite zoom. Referências em [`docs/ux-references.md`](docs/ux-references.md).
+Tema pixel art claro "Doce Ameixa" — fundo `#FFF7F2`, superfície `#FFFDFB`, contorno `#5B4A63`, rosa `#F4A6B8`, azul `#A7C7E7`, verde `#A9C484`, tinta `#3A2E3A`. Sombras duras, cantos retos, scanlines discretas, fontes Press Start 2P (títulos) e Atkinson Hyperlegible (texto) carregadas do Google Fonts (sem conexão, usa fallback do sistema — o jogo continua funcionando). Layout adaptativo: 2 colunas no celular, 3 no tablet e 4 no desktop. Respeita `prefers-reduced-motion` e permite zoom. Referências em [`docs/ux-references.md`](docs/ux-references.md).
 
 ## Arquivos
 

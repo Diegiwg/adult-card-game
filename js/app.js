@@ -14,7 +14,7 @@ function showScreen(name) {
   document.querySelectorAll('.screen').forEach(s => s.classList.remove('active'));
   const target = document.getElementById(`screen-${name}`);
   if (target) target.classList.add('active');
-  window.scrollTo({ top: 0, behavior: 'instant' });
+  window.scrollTo({ top: 0, behavior: 'auto' });
 }
 
 /** Renderiza a lista de jogadores e o contador do topo. */
@@ -80,7 +80,7 @@ function renderSetup() {
     const chips = rels.length
       ? rels.map(r => {
           const other = otherPerson(r, p.name);
-          return `<span class="rel-chip">${REL_TYPES[r.type]} ${escapeHtml(other)}${r.external ? '<small> (fora do jogo)</small>' : ''}<button class="rel-chip-remove" aria-label="Remover vínculo com ${escapeHtml(other)}" onclick="removeRel(${r.id})">✕</button></span>`;
+          return `<span class="rel-chip">${REL_TYPES[r.type]} ${escapeHtml(other)}${r.external ? '<small> (fora do jogo)</small>' : ''}<button class="rel-chip-remove" aria-label="Remover vínculo com ${escapeHtml(other)}" onclick="removeRel(${Number(r.id)})">✕</button></span>`;
         }).join('')
       : '<span class="rel-chip rel-chip-empty">solteiro(a) por enquanto</span>';
 

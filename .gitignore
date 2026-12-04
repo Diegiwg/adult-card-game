@@ -1,0 +1,10 @@
+.env
+.env.*
+*.local
+*.key
+*.pem
+*.log
+*.bak
+.DS_Store
+node_modules/
+docs/superpowers/

@@ -13,10 +13,16 @@ const REL_TYPES = {
 // Exposto para que app.js também consiga usar os rótulos.
 window.REL_TYPES = REL_TYPES;
 
-function savePlayers(players) { localStorage.setItem(S_KEY_PLAYERS, JSON.stringify(players)); }
+/** Escrita tolerante a falhas (modo privado, file://, cota cheia): o jogo segue em memória. */
+function safeStorageSet(key, value) {
+  try { localStorage.setItem(key, JSON.stringify(value)); return true; }
+  catch { return false; }
+}
+
+function savePlayers(players) { safeStorageSet(S_KEY_PLAYERS, players); }
 function loadPlayers() { try { return JSON.parse(localStorage.getItem(S_KEY_PLAYERS)) || []; } catch { return []; } }
 
-function saveGameState(state) { localStorage.setItem(S_KEY_GAMESTATE, JSON.stringify(state)); }
+function saveGameState(state) { safeStorageSet(S_KEY_GAMESTATE, state); }
 function loadGameState() { try { return JSON.parse(localStorage.getItem(S_KEY_GAMESTATE)) || {}; } catch { return {}; } }
 
 function loadChallenges() {
@@ -32,7 +38,7 @@ function loadHistory() {
 }
 
 function saveHistory(history) {
-  localStorage.setItem(S_KEY_HISTORY, JSON.stringify(history));
+  safeStorageSet(S_KEY_HISTORY, history);
 }
 
 function recordCardDrawn(categoryIndex, cardIndex) {
@@ -56,8 +62,9 @@ function loadRelationships() {
   return raw.map((r, i) => {
     const fallbackId = Date.now() + i;
     if (r && r.a && r.b) {
+      const safeId = Number(r.id);
       return {
-        id: r.id || fallbackId,
+        id: Number.isFinite(safeId) ? safeId : fallbackId,
         a: String(r.a),
         b: String(r.b),
         type: Object.prototype.hasOwnProperty.call(REL_TYPES, r.type) ? r.type : 'amizade',
@@ -73,7 +80,7 @@ function loadRelationships() {
 }
 
 function saveRelationships(rels) {
-  localStorage.setItem(S_KEY_RELATIONSHIPS, JSON.stringify(rels));
+  safeStorageSet(S_KEY_RELATIONSHIPS, rels);
 }
 
 /** Vínculos que aparecem para um jogador (inclusive os criados pelo outro lado). */
