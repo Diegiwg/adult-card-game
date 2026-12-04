@@ -2,7 +2,9 @@
 
 Jogo de cartas web para casal e amigos, em português do Brasil. É uma SPA estática: **abra `index.html` no navegador** e jogue. Sem framework, sem build, sem servidor obrigatório.
 
-> Repositório privado: https://github.com/Diegiwg/adult-card-game
+> Jogo online: https://diegiwg.github.io/adult-card-game/ · Repositório: https://github.com/Diegiwg/adult-card-game
+>
+> **Aviso:** contém conteúdo adulto (18+), consensual e sem nudez. Não é adequado para menores.
 
 ## Como jogar
 
