@@ -64,34 +64,26 @@
         </div>
         <ul id="players-list" class="players-list"></ul>
 
-        <button id="btn-go-setup" class="btn btn-primary btn-wide" type="button" disabled>👉 Definir relações</button>
-      </div>
-    </section>
-
-    <!-- TELA DE SETUP (relações) -->
-    <section id="screen-setup" class="screen">
-      <div class="screen-content">
-        <p class="eyebrow">passo 2 de 3</p>
-        <h1>Quem tá com quem?</h1>
-        <p class="subtitle">Escolha a relação de cada um. Isso só fica no seu aparelho. 🔒</p>
-
-        <div id="relationships-container"></div>
-
-        <button id="btn-start-game" class="btn btn-primary btn-wide" type="button">🎲 Começar jogo!</button>
-        <button class="btn btn-ghost btn-wide" type="button" onclick="showScreen('register')">← Voltar aos jogadores</button>
+        <button id="btn-go-categories" class="btn btn-primary btn-wide" type="button" disabled>👉 Escolher categorias</button>
       </div>
     </section>
 
     <!-- TELA DE CATEGORIAS -->
     <section id="screen-categories" class="screen">
       <div class="screen-content">
-        <p class="eyebrow">passo 3 de 3</p>
+        <p class="eyebrow">passo 2 de 2</p>
         <h1>Qual a vibe hoje?</h1>
-        <p class="subtitle">Escolhe a categoria… ou deixa o destino decidir. 👇</p>
+        <p class="subtitle">Escolha uma ou várias categorias para montar um mix — ou selecione todas. 👇</p>
 
         <div id="categories-grid" class="categories-grid"></div>
 
-        <button id="btn-random-category" class="btn btn-primary btn-wide" type="button">🎲 Surpresa!</button>
+        <div class="category-actions">
+          <button id="btn-play-selected" class="btn btn-primary btn-wide" type="button" disabled>🎲 Escolha categorias acima</button>
+          <div class="category-actions-row">
+            <button id="btn-select-all" class="btn btn-ghost btn-small" type="button">✅ Selecionar todas</button>
+            <button id="btn-random-category" class="btn btn-ghost btn-small" type="button">🎲 Surpresa!</button>
+          </div>
+        </div>
       </div>
     </section>
 
