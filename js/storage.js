@@ -62,6 +62,11 @@ function anatomicalTokens(person, index) {
     peito_de: male ? `o peito de ${name}` : female ? `os seios de ${name}` : `os seios ou o peito de ${name}`,
     sensivel_de: male ? `a glande de ${name}` : female ? `o clitóris de ${name}` : `o clitóris ou a glande de ${name}`,
     senta_em: male ? `no pau de ${name}` : female ? `na cara de ${name}` : `no pau ou na cara de ${name}`,
+    lingua_dedos: male
+      ? `língua no pau e dedos no cu de ${name}`
+      : female
+        ? `língua na buceta e dedos no cu ou na buceta de ${name}`
+        : `língua no pau ou na buceta e dedos no cu ou na buceta de ${name}`,
     receber: male ? 'o cu' : female ? 'a buceta ou o cu' : 'o cu ou a buceta',
     exibido: agree('exibido', 'exibida'),
     nu: agree('nu', 'nua'),

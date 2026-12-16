@@ -112,7 +112,7 @@ const fetishChallenges = [
     { text: "{p1} deve masturbar {p2} por 1 minuto enquanto {p2} está de olhos vendados e com as mãos atadas ou para trás, se ambos toparem.", requires: {"minPlayers":2} },
     { text: "{p1} e {p2} se masturbam ao mesmo tempo, olhando um para o outro, por 1 minuto; quem gozar primeiro comanda a próxima carta.", requires: {"minPlayers":2} },
     { text: "{p1} masturba {p2} enquanto {p3} beija e acaricia {p1} por 30 segundos; todos podem trocar de papel depois.", requires: {"minPlayers":3} },
-    { text: "{p1} deve usar a língua e os dedos em {p2} ao mesmo tempo por 30 segundos, no ritmo que {p2} mandar, parando se pedir.", requires: {"minPlayers":2} },
+    { text: "{p1} deve usar a língua e os dedos em {p2} ao mesmo tempo por 30 segundos: {p2:lingua_dedos}, no ritmo que {p2} mandar, parando se pedir e usando lubrificante se os dedos forem para o cu.", requires: {"minPlayers":2} },
     { text: "{p1} escolhe um brinquedo (ou usa os dedos) para masturbar {p2} por 1 minuto enquanto {p2} não pode gozar; se chegar perto, avisa e {p1} pausa.", requires: {"minPlayers":2} },
     { text: "{p1} deda {p2} por 30 segundos enquanto olha para {p3}, que manda elogios ou ordens; {p2} pode escolher quem olha para quem.", requires: {"minPlayers":3} },
     { text: "{p1} deve masturbar {p2:orgao_de} bem devagar por 45 segundos, sem deixar gozar; {p2} pode pedir para acelerar uma vez.", requires: {"minPlayers":2} },
