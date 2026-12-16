@@ -45,13 +45,48 @@ function recordCardDrawn(categoryIndex, cardIndex) {
   saveHistory(history);
 }
 
-/** Substitui {p1}..{p4} e {todos} pelos nomes reais dos jogadores. */
+/** Tokens de texto adaptados ao gênero cadastrado da pessoa. */
+function anatomicalTokens(person, index) {
+  const gender = person && person.gender;
+  const name = person && person.name ? person.name : `Jogador ${index + 1}`;
+  const male = gender === 'homem';
+  const female = gender === 'mulher';
+  const agree = (masculine, feminine) => (male ? masculine : female ? feminine : `${masculine}(a)`);
+
+  return {
+    orgao: male ? 'pau' : female ? 'buceta' : 'pau ou buceta',
+    orgao_de: male ? `o pau de ${name}` : female ? `a buceta de ${name}` : `o pau ou a buceta de ${name}`,
+    orgao_em: male ? `no pau de ${name}` : female ? `na buceta de ${name}` : `no pau ou na buceta de ${name}`,
+    orgao_do: male ? `do pau de ${name}` : female ? `da buceta de ${name}` : `do pau ou da buceta de ${name}`,
+    peito: male ? 'o peito' : female ? 'os seios' : 'os seios ou o peito',
+    peito_de: male ? `o peito de ${name}` : female ? `os seios de ${name}` : `os seios ou o peito de ${name}`,
+    sensivel_de: male ? `a glande de ${name}` : female ? `o clitóris de ${name}` : `o clitóris ou a glande de ${name}`,
+    senta_em: male ? `no pau de ${name}` : female ? `na cara de ${name}` : `no pau ou na cara de ${name}`,
+    receber: male ? 'o cu' : female ? 'a buceta ou o cu' : 'o cu ou a buceta',
+    exibido: agree('exibido', 'exibida'),
+    nu: agree('nu', 'nua'),
+    o_a: agree('o', 'a'),
+    provocado: agree('provocado', 'provocada'),
+    encostado: agree('encostado', 'encostada'),
+    sentado: agree('sentado', 'sentada'),
+    beijado: agree('beijado', 'beijada'),
+    chupado: agree('chupado', 'chupada')
+  };
+}
+
+/** Substitui {p1}..{p10}, {todos} e tokens de anatomia pelos dados reais. */
 function substituteChallenge(template, participants, allNames) {
   let text = String(template);
 
   (participants || []).forEach((person, i) => {
     const fallback = `Jogador ${i + 1}`;
-    text = text.split(`{p${i + 1}}`).join(person && person.name ? person.name : fallback);
+    const name = person && person.name ? person.name : fallback;
+    text = text.split(`{p${i + 1}}`).join(name);
+
+    const tokens = anatomicalTokens(person, i);
+    Object.entries(tokens).forEach(([key, value]) => {
+      text = text.split(`{p${i + 1}:${key}}`).join(value);
+    });
   });
 
   if (text.includes('{todos}')) {

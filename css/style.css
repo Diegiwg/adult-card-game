@@ -285,6 +285,33 @@ select:focus-visible {
 .icon-btn:active { transform: translate(2px, 2px); }
 
 /* ===== CATEGORIAS ===== */
+.category-group { width: 100%; }
+.category-group + .category-group { margin-top: 28px; }
+.category-group-adult {
+  padding: 16px 14px 18px;
+  background: #FFF1F5;
+  border: 3px solid var(--px-line);
+  box-shadow: var(--px-shadow);
+}
+.category-group-head { margin-bottom: 14px; }
+.category-group-badge {
+  display: inline-block;
+  margin-bottom: 8px;
+  padding: 6px 10px;
+  font-family: var(--px-font-pixel);
+  font-size: 9px;
+  line-height: 1.6;
+  color: var(--px-ink);
+  background: var(--px-secondary);
+  border: 2px solid var(--px-line);
+  box-shadow: 3px 3px 0 var(--px-line);
+}
+.category-group-badge-adult { background: var(--px-primary); }
+.category-group-sub {
+  font-size: 13px;
+  line-height: 1.45;
+  color: var(--px-ink-soft);
+}
 .categories-grid {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
@@ -296,9 +323,10 @@ select:focus-visible {
   display: flex;
   flex-direction: column;
   align-items: center;
-  gap: 8px;
-  min-height: 150px;
-  padding: 14px 8px;
+  gap: 10px;
+  width: 100%;
+  min-height: 240px;
+  padding: 20px 12px 14px;
   color: var(--px-ink);
   background: var(--cat-color, var(--px-surface));
   border: 3px solid var(--px-line);
@@ -309,7 +337,13 @@ select:focus-visible {
   transition: transform .08s steps(2), box-shadow .08s steps(2);
 }
 .category-card:active { transform: translate(4px, 4px); box-shadow: none; }
-.category-card:disabled { opacity: .5; cursor: not-allowed; box-shadow: none; transform: translate(4px, 4px); }
+.category-card:disabled {
+  cursor: not-allowed;
+  border-style: dashed;
+  filter: saturate(.55);
+  box-shadow: none;
+  transform: translate(4px, 4px);
+}
 .category-card:focus-visible { outline: 3px solid var(--px-line); outline-offset: 3px; }
 .category-selected {
   outline: 4px solid var(--px-ink);
@@ -319,14 +353,14 @@ select:focus-visible {
 }
 .category-check {
   position: absolute;
-  top: 6px;
-  right: 6px;
+  top: 8px;
+  right: 8px;
   display: flex;
   align-items: center;
   justify-content: center;
-  width: 26px;
-  height: 26px;
-  font-size: 15px;
+  width: 28px;
+  height: 28px;
+  font-size: 16px;
   font-weight: 700;
   line-height: 1;
   color: var(--px-ink);
@@ -340,27 +374,45 @@ select:focus-visible {
   gap: 12px;
 }
 .category-actions .btn-wide { margin-top: 20px; }
+.category-actions .register-hint { margin-top: 0; }
 .category-actions-row {
   display: grid;
   grid-template-columns: 1fr 1fr;
   gap: 12px;
 }
-.category-emoji { font-size: 30px; line-height: 1; }
+.category-emoji { font-size: 38px; line-height: 1; }
 .category-name {
   font-family: var(--px-font-pixel);
-  font-size: 10px;
-  line-height: 1.6;
+  font-size: 11px;
+  line-height: 1.55;
   text-align: center;
+  overflow-wrap: anywhere;
 }
-.category-desc { font-size: 12px; line-height: 1.4; text-align: center; color: var(--px-ink); }
+.category-desc {
+  font-size: 15px;
+  line-height: 1.4;
+  text-align: center;
+  color: var(--px-ink);
+}
 .category-count {
   margin-top: auto;
-  padding: 4px 6px;
-  font-family: var(--px-font-pixel);
-  font-size: 7px;
-  line-height: 12px;
+  max-width: 100%;
+  padding: 5px 8px;
+  font-family: var(--px-font-body);
+  font-size: 13px;
+  font-weight: 700;
+  line-height: 1.3;
+  text-align: center;
   background: var(--px-surface);
   border: 2px solid var(--px-line);
+}
+.category-lock-reason {
+  display: block;
+  font-size: 12px;
+  font-weight: 700;
+  line-height: 1.3;
+  text-align: center;
+  color: var(--px-ink);
 }
 
 /* ===== JOGO: PROGRESSO ===== */
@@ -611,9 +663,14 @@ body.modal-open { overflow: hidden; }
   .screen { padding: 18px 12px 32px; }
   h1 { font-size: 14px; }
   .form-row { grid-template-columns: 1fr; gap: 0; }
-  .category-card { min-height: 132px; padding: 12px 6px; }
-  .category-name { font-size: 9px; }
-  .category-desc { font-size: 11px; }
+  .category-group + .category-group { margin-top: 22px; }
+  .category-group-adult { padding: 12px 8px 14px; }
+  .category-card { min-height: 225px; padding: 18px 8px 12px; gap: 8px; }
+  .category-name { font-size: 10px; }
+  .category-desc { font-size: 14px; }
+  .category-emoji { font-size: 32px; }
+  .category-count { font-size: 12px; padding: 4px 6px; }
+  .category-lock-reason { font-size: 11px; }
   .card-stack { width: min(100%, 300px); }
   .challenge-text { font-size: 18px; }
   .card.card-long-text .challenge-text { font-size: 14px; }
@@ -624,8 +681,8 @@ body.modal-open { overflow: hidden; }
   .nav-btn { padding: 6px 8px; font-size: 12px; }
   .player-count { font-size: 8px; }
   .categories-grid { gap: 10px; }
-  .category-card { min-height: 120px; }
-  .category-emoji { font-size: 24px; }
+  .category-card { min-height: 215px; }
+  .category-emoji { font-size: 28px; }
   .challenge-text { font-size: 17px; }
 }
 
@@ -634,7 +691,7 @@ body.modal-open { overflow: hidden; }
   .screen { padding: 32px 24px 56px; }
   .screen-content { max-width: 760px; }
   .categories-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 18px; }
-  .category-card { min-height: 170px; }
+  .category-card { min-height: 270px; }
   .card-stack { width: min(100%, 360px); }
   .challenge-text { font-size: 22px; }
   h1 { font-size: 22px; }

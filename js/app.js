@@ -108,10 +108,23 @@ async function startGame() {
   showScreen('categories');
 }
 
+/** Menor quantidade de jogadores exigida por alguma carta da categoria. */
+function categoryMinPlayers(cat) {
+  const declared = cat && cat.minPlayers ? cat.minPlayers : 2;
+  const cards = Array.isArray(cat && cat.cards) ? cat.cards : [];
+  if (!cards.length) return declared;
+  const cardMinimums = cards.map(card => {
+    if (!card || typeof card !== 'object') return 2;
+    const req = card.requires || {};
+    return Math.max(2, req.minPlayers || 2);
+  });
+  return Math.max(declared, Math.min(...cardMinimums));
+}
+
 /** Categorias que podem ser jogadas com os jogadores atuais. */
 function availableCategoryIndices() {
   return CHALLENGES_DATA.map((cat, idx) => idx).filter(idx => {
-    const min = CHALLENGES_DATA[idx].minPlayers || 2;
+    const min = categoryMinPlayers(CHALLENGES_DATA[idx]);
     return players.length >= min && getEligibleCards(idx).length > 0;
   });
 }
@@ -132,12 +145,27 @@ function toggleAllCategories() {
   renderCategories();
 }
 
-/** Atualiza os botões de ação da tela de categorias. */
+/** Atualiza os botões de ação e a explicação da tela de categorias. */
 function updateCategoryControls() {
   const playBtn = document.getElementById('btn-play-selected');
+  const hint = document.getElementById('categories-hint');
+  const available = availableCategoryIndices();
+  const selected = [...selectedCategories].filter(idx => CHALLENGES_DATA[idx]);
+
+  let hintText = '';
+  if (selected.length === 0) {
+    hintText = available.length === 0
+      ? `Nenhuma categoria disponível com ${players.length} jogador${players.length === 1 ? '' : 'es'}. Cadastre mais jogadores para liberar os decks.`
+      : 'Selecione pelo menos uma categoria acima para liberar o botão de jogar.';
+  } else {
+    hintText = selected.length === 1
+      ? '1 categoria selecionada — pronto para jogar!'
+      : `${selected.length} categorias selecionadas — pronto para jogar!`;
+  }
+
   if (playBtn) {
-    const selected = [...selectedCategories];
     playBtn.disabled = selected.length === 0;
+    playBtn.title = selected.length === 0 ? hintText : 'Jogar categorias selecionadas';
     if (selected.length === 0) {
       playBtn.textContent = '🎲 Escolha categorias acima';
     } else if (selected.length === 1) {
@@ -147,22 +175,33 @@ function updateCategoryControls() {
     }
   }
 
+  if (hint) {
+    hint.textContent = hintText;
+    hint.classList.toggle('is-warning', selected.length === 0);
+    hint.classList.toggle('is-ready', selected.length > 0);
+  }
+
   const selectAllBtn = document.getElementById('btn-select-all');
   if (selectAllBtn) {
-    const available = availableCategoryIndices();
     const allSelected = available.length > 0 && available.every(idx => selectedCategories.has(idx));
     selectAllBtn.disabled = available.length === 0;
     selectAllBtn.textContent = allSelected ? '🧹 Limpar seleção' : '✅ Selecionar todas';
   }
 }
 
-/** Renderiza o grid de categorias com seleção múltipla. */
+/** Renderiza os grupos Clássicos e +18 com seleção múltipla. */
 function renderCategories() {
-  const container = document.getElementById('categories-grid');
-  if (!container) return;
+  const classicGrid = document.getElementById('categories-grid');
+  const adultGrid = document.getElementById('categories-adult-grid');
+  const classicGroup = document.getElementById('categories-classic-group');
+  const adultGroup = document.getElementById('categories-adult-group');
+  if (!classicGrid || !adultGrid) return;
 
   if (!CHALLENGES_DATA.length) {
-    container.innerHTML = '<p class="hint-box">Ops! O banco de desafios não carregou. Recarregue a página.</p>';
+    classicGrid.innerHTML = '<p class="hint-box">Ops! O banco de desafios não carregou. Recarregue a página.</p>';
+    adultGrid.innerHTML = '';
+    if (classicGroup) classicGroup.classList.remove('hidden');
+    if (adultGroup) adultGroup.classList.add('hidden');
     updateCategoryControls();
     return;
   }
@@ -170,31 +209,57 @@ function renderCategories() {
   const available = new Set(availableCategoryIndices());
   selectedCategories = new Set([...selectedCategories].filter(idx => available.has(idx)));
 
-  container.innerHTML = CHALLENGES_DATA.map((cat, idx) => {
-    const min = cat.minPlayers || 2;
+  const renderCard = (cat, idx) => {
+    const min = categoryMinPlayers(cat);
     const availableCount = getEligibleCards(idx).length;
+    const missingPlayers = Math.max(0, min - players.length);
     const locked = !available.has(idx);
     const selected = selectedCategories.has(idx);
     const icon = cat.consent ? '🔞' : CATEGORY_ICONS[idx % CATEGORY_ICONS.length];
-    const countLabel = players.length < min
-      ? `mín. ${min} jogadores`
-      : availableCount === 0 ? 'sem cartas liberadas' : `${availableCount} desafios`;
+
+    let countLabel = `${availableCount} desafios`;
+    let lockedReason = '';
+    let lockNote = '';
+    if (missingPlayers > 0) {
+      countLabel = `mín. ${min} jogadores`;
+      lockedReason = `Bloqueada: precisa de pelo menos ${min} jogadores (você tem ${players.length}).`;
+      lockNote = `Falta${missingPlayers === 1 ? '' : 'm'} ${missingPlayers} jogador${missingPlayers === 1 ? '' : 'es'}`;
+    } else if (availableCount === 0) {
+      countLabel = 'sem cartas liberadas';
+      lockedReason = 'Bloqueada: nenhuma carta liberada para a quantidade atual de jogadores.';
+      lockNote = 'Nenhuma carta liberada para este grupo';
+    }
+
     return `
-      <button class="category-card${locked ? ' category-locked' : ''}${selected ? ' category-selected' : ''}" style="--cat-color:${CATEGORY_COLORS[idx % CATEGORY_COLORS.length]}" type="button" aria-pressed="${selected}" ${locked ? 'disabled' : `onclick="toggleCategory(${idx})"`}>
+      <button class="category-card${locked ? ' category-locked' : ''}${selected ? ' category-selected' : ''}" style="--cat-color:${CATEGORY_COLORS[idx % CATEGORY_COLORS.length]}" type="button" aria-pressed="${selected}"${locked ? ` title="${escapeHtml(lockedReason)}"` : ''} ${locked ? 'disabled' : `onclick="toggleCategory(${idx})"`}>
         ${locked ? '' : `<span class="category-check" aria-hidden="true">${selected ? '✓' : ''}</span>`}
         <span class="category-emoji">${icon}</span>
         <span class="category-name">${escapeHtml(cat.name)}</span>
         <span class="category-desc">${escapeHtml(cat.description)}</span>
         <span class="category-count">${countLabel}</span>
+        ${lockNote ? `<span class="category-lock-reason">${escapeHtml(lockNote)}</span>` : ''}
       </button>`;
-  }).join('');
+  };
+
+  const classicCards = [];
+  const adultCards = [];
+  CHALLENGES_DATA.forEach((cat, idx) => {
+    const html = renderCard(cat, idx);
+    if (cat.consent) adultCards.push(html);
+    else classicCards.push(html);
+  });
+
+  classicGrid.innerHTML = classicCards.join('');
+  adultGrid.innerHTML = adultCards.join('');
+  if (classicGroup) classicGroup.classList.toggle('hidden', classicCards.length === 0);
+  if (adultGroup) adultGroup.classList.toggle('hidden', adultCards.length === 0);
 
   updateCategoryControls();
 }
 
 /** Sorteia participantes distintos para {p1}..{pN}, sem depender de vínculo ou gênero. */
 function participantsForTemplate(template, random) {
-  const found = [...String(template).matchAll(/\{p(10|[1-9])\}/g)].map(m => Number(m[1]));
+  const found = [...String(template).matchAll(/\{p(10|[1-9])(?::[a-z_]+)?\}/g)].map(m => Number(m[1]));
   const count = found.length ? Math.max(...found) : 0;
   if (!count || !players.length) return [];
 
@@ -429,7 +494,7 @@ async function startGameCategories(categoryIndices) {
 
   for (const idx of active) {
     const cat = CHALLENGES_DATA[idx];
-    const min = cat.minPlayers || 2;
+    const min = categoryMinPlayers(cat);
     if (players.length < min) {
       await uiAlert(
         'Faltam jogadores',
