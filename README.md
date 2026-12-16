@@ -10,8 +10,8 @@ Jogo de cartas web para casal e amigos, em português do Brasil. É uma SPA est�
 
 1. **Cadastre jogadores** (nome, gênero, orientação) — mínimo 2, máximo 10.
 2. **Escolha as categorias**: a tela é dividida em **Clássicos** e **+18**. Selecione uma, várias para montar um mix ou todas de uma vez; o botão "Surpresa!" sorteia uma categoria disponível.
-3. **Toque na carta** para revelar o desafio. Use **"Fiz, próxima"** ou **"Passo essa"** — pular não tem penalidade.
-4. Ao terminar o baralho, tela de fim de jogo com opção de jogar de novo.
+3. **Toque na carta** para revelar o desafio. **"Fiz, próxima"** dá **+1 ponto** e aumenta a sequência; **"Passo essa"** custa **-1 ponto** e zera a sequência.
+4. Ao terminar o baralho, tela de fim de jogo com placar final, feitas/passadas, melhor sequência e um título de desempenho.
 
 Tudo fica salvo no `localStorage` (`cardgame_players`, `cardgame_gamestate`, `cardgame_history`). A chave antiga de relações é removida automaticamente.
 
@@ -26,6 +26,7 @@ Tudo fica salvo no `localStorage` (`cardgame_players`, `cardgame_gamestate`, `ca
 - Cada carta tem apenas requisito de quantidade (`requires.minPlayers`). Não existe filtro de relação, gênero ou orientação: qualquer combinação de jogadores pode cair, desde que haja pessoas suficientes.
 - Os participantes de cada carta são sorteados de forma independente pela seed da partida.
 - Os textos explícitos usam o gênero cadastrado de cada jogador para concordar os termos (`pau`/`buceta`, `seios`/`peito`, `clitóris`/`glande` e adjetivos como `exibido`/`exibida`).
+- Cada categoria tem tema visual próprio nas cartas: cor, padrão de fundo, emoji e animação de entrada diferentes (especialmente perceptível no mix).
 - Os decks adultos têm aviso de consentimento antes de iniciar; qualquer pessoa pode passar, baixar o tom, pausar ou parar quando quiser.
 
 ## Baralho sem repetição
@@ -51,7 +52,7 @@ Tema pixel art claro "Doce Ameixa" — fundo `#FFF7F2`, superfície `#FFFDFB`, c
 
 ## Testes
 
-O fluxo completo foi verificado localmente no Chromium (cadastro de 2 e 10 jogadores, limite de 10, 9 categorias separadas em Clássicos e +18, seleção múltipla/mix/todas, filtro por `minPlayers`, combinações independentes de participantes, suporte a `{p10}`, textos adaptados ao gênero cadastrado, seed com timestamp, persistência do deck, revelação, próxima, skip, fim de jogo e jogar de novo), sem erros de console. O modal pixel art substitui `alert`/`confirm` nativos em avisos, consentimento 18+, remoção de jogador e reinício. O layout responsivo foi conferido visualmente em desktop e mobile (390×844).
+O fluxo completo foi verificado localmente no Chromium (cadastro de 2 e 10 jogadores, limite de 10, 9 categorias separadas em Clássicos e +18, seleção múltipla/mix/todas, filtro por `minPlayers`, combinações independentes de participantes, suporte a `{p10}`, textos adaptados ao gênero cadastrado, seed com timestamp, placar com +1/-1 e sequência, temas/animações por categoria, persistência do deck, revelação, próxima, skip, fim de jogo com resumo e jogar de novo), sem erros de console. O modal pixel art substitui `alert`/`confirm` nativos em avisos, consentimento 18+, remoção de jogador e reinício. O layout responsivo foi conferido visualmente em desktop e mobile (390×844).
 
 ## Deploy
 

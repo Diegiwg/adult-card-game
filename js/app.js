@@ -5,8 +5,19 @@ const MAX_CARDS_ON_STACK = 5;
 const MAX_PLAYERS = 10;
 
 // Paleta "Doce Ameixa" (cores claras, contraste AA com tinta escura).
-const CATEGORY_COLORS = ['#A7C7E7', '#F4A6B8', '#A9C484', '#D3CDD1', '#FCDFE1', '#D9B8E8', '#B8D8D8', '#F2C9A0'];
+const CATEGORY_COLORS = ['#A7C7E7', '#F4A6B8', '#A9C484', '#D3CDD1', '#FCDFE1', '#D9B8E8', '#B8D8D8', '#F2C9A0', '#E7A9C4'];
 const CATEGORY_ICONS = ['🛡️', '💖', '🧭', '💌', '⭐'];
+const CATEGORY_THEMES = {
+  'Cavaleiros': { key: 'knights', emoji: '🛡️' },
+  'Damas': { key: 'dames', emoji: '💖' },
+  'Aventureiros': { key: 'adventure', emoji: '🧭' },
+  'Românticos': { key: 'romance', emoji: '💌' },
+  'Desafiadores': { key: 'challenge', emoji: '⭐' },
+  'Picantes 18+': { key: 'spicy', emoji: '🔞' },
+  'Fetiches 18+': { key: 'fetish', emoji: '⛓️' },
+  'Explícitos 18+': { key: 'explicit', emoji: '🔥' },
+  'Grupal & Sem Limites 18+': { key: 'group', emoji: '💥' }
+};
 
 let currentCardIndex = -1;
 let selectedCategories = new Set();
@@ -350,12 +361,22 @@ function buildDeck(categoryIndices, seed) {
   });
 }
 
+/** Tema visual/animação de cada categoria. */
+function categoryThemeFor(categoryIndex) {
+  const cat = CHALLENGES_DATA[categoryIndex];
+  if (cat && CATEGORY_THEMES[cat.name]) return CATEGORY_THEMES[cat.name];
+  if (cat && cat.consent) return { key: 'spicy', emoji: '🔞' };
+  return { key: 'classic', emoji: '🃏' };
+}
+
 /** Cria um elemento de carta. */
 function createCardElement(card, displayNumber) {
   const categoryIndex = card.category;
+  const theme = categoryThemeFor(categoryIndex);
   const cardEl = document.createElement('article');
-  cardEl.className = 'card';
+  cardEl.className = `card card-theme-${theme.key}`;
   cardEl.dataset.cardIndex = String(card.index);
+  cardEl.dataset.theme = theme.key;
   cardEl.style.setProperty('--card-accent', CATEGORY_COLORS[categoryIndex % CATEGORY_COLORS.length]);
 
   const categoryName = CHALLENGES_DATA[categoryIndex]
@@ -379,15 +400,15 @@ function createCardElement(card, displayNumber) {
   cardEl.innerHTML = `
     <div class="card-inner">
       <div class="card-front">
-        <span class="card-emoji">🃏</span>
+        <span class="card-emoji">${theme.emoji}</span>
         <span class="card-front-label">${categoryName}</span>
         <span class="card-front-hint">a carta tá escolhendo…</span>
       </div>
       <div class="card-back">
-        <span class="card-kicker">DESAFIO ${displayNumber}${reqLabel}</span>
+        <span class="card-kicker">${categoryName} · DESAFIO ${displayNumber}${reqLabel}</span>
         <p class="challenge-text">${escapeHtml(card.text)}</p>
         <span class="card-players">👉 ${playersLabel || 'vocês'}</span>
-        <span class="card-safe-hint">pular é parte do jogo, sem drama 🙈</span>
+        <span class="card-safe-hint">pular tira 1 ponto, sem drama 🙈</span>
       </div>
     </div>`;
 
@@ -431,11 +452,87 @@ function setGameToast(text) {
   if (toast) toast.textContent = text;
 }
 
-/** Pula a carta sem culpa e segue o jogo. */
-function skipCard() {
-  if (navigator.vibrate) navigator.vibrate([20, 40, 20]);
-  setGameToast('Passou! Sem nota, sem drama 🙈');
+/** Atualiza o placar e a sequência na tela de jogo. */
+function updateScoreHUD(gs = loadGameState()) {
+  const score = Number(gs.score) || 0;
+  const streak = Number(gs.streak) || 0;
+  const scoreEl = document.getElementById('score-display');
+  const streakEl = document.getElementById('streak-display');
+
+  if (scoreEl) {
+    scoreEl.textContent = `⭐ ${score} ${Math.abs(score) === 1 ? 'pt' : 'pts'}`;
+    scoreEl.classList.toggle('is-negative', score < 0);
+    scoreEl.classList.toggle('is-positive', score > 0);
+  }
+  if (streakEl) {
+    streakEl.textContent = `🔥 ${streak} seq`;
+    streakEl.classList.toggle('is-hot', streak >= 3);
+  }
+}
+
+/** Animação curta no placar quando muda. */
+function bumpScoreHud(id) {
+  const el = document.getElementById(id);
+  if (!el) return;
+  el.classList.remove('score-bump');
+  void el.offsetWidth;
+  el.classList.add('score-bump');
+}
+
+/** Marca a carta como cumprida: +1 ponto e aumenta a sequência. */
+function completeCard() {
+  if (currentCardIndex < 0) return;
+  const gs = loadGameState();
+  gs.score = (Number(gs.score) || 0) + 1;
+  gs.done = (Number(gs.done) || 0) + 1;
+  gs.streak = (Number(gs.streak) || 0) + 1;
+  gs.bestStreak = Math.max(Number(gs.bestStreak) || 0, gs.streak);
+  saveGameState(gs);
+  updateScoreHUD(gs);
+  bumpScoreHud('score-display');
+  bumpScoreHud('streak-display');
   drawNextCard();
+  setGameToast(gs.streak >= 3 ? `Boa! +1 ponto · sequência ${gs.streak} 🔥` : 'Boa! +1 ponto');
+}
+
+/** Pular carta pesa no placar: -1 ponto e zera a sequência. */
+function skipCard() {
+  if (currentCardIndex < 0) return;
+  if (navigator.vibrate) navigator.vibrate([20, 40, 20]);
+  const gs = loadGameState();
+  gs.score = (Number(gs.score) || 0) - 1;
+  gs.skipped = (Number(gs.skipped) || 0) + 1;
+  gs.streak = 0;
+  saveGameState(gs);
+  updateScoreHUD(gs);
+  bumpScoreHud('score-display');
+  drawNextCard();
+  setGameToast(`Passou! -1 ponto · placar ${gs.score} 🙈`);
+}
+
+/** Resumo do placar exibido no fim de jogo. */
+function updateResultSummary(gs = loadGameState()) {
+  const score = Number(gs.score) || 0;
+  const done = Number(gs.done) || 0;
+  const skipped = Number(gs.skipped) || 0;
+  const bestStreak = Number(gs.bestStreak) || 0;
+
+  const scoreEl = document.getElementById('result-score');
+  const breakdownEl = document.getElementById('result-breakdown');
+  const rankEl = document.getElementById('result-rank');
+  if (scoreEl) scoreEl.textContent = `Placar final: ${score} ${Math.abs(score) === 1 ? 'ponto' : 'pontos'}`;
+  if (breakdownEl) {
+    breakdownEl.textContent = `${done} ${done === 1 ? 'feita' : 'feitas'} · ${skipped} ${skipped === 1 ? 'passada' : 'passadas'} · melhor sequência: ${bestStreak}`;
+  }
+  if (rankEl) {
+    rankEl.textContent = done > 0 && skipped === 0
+      ? 'Sem passar nenhuma! Mesa lendária 🏆'
+      : score > 0
+        ? 'No lucro! 😎'
+        : score === 0
+          ? 'Empate técnico! 🤝'
+          : 'Faltou coragem, mas valeu a experiência 🙈';
+  }
 }
 
 /** Atualiza a barra de progresso em blocos. */
@@ -461,9 +558,15 @@ function startRound(categoryIndices) {
     activeCategories: categoryIndices.slice(),
     round: 0,
     seed,
-    deck
+    deck,
+    score: 0,
+    streak: 0,
+    bestStreak: 0,
+    done: 0,
+    skipped: 0
   });
 
+  updateScoreHUD({ score: 0, streak: 0 });
   setGameToast('Sorteando a primeira carta… 🎴');
   updateProgress(0, deck.length);
   drawNextCard();
@@ -565,6 +668,7 @@ function drawNextCard() {
   const deck = Array.isArray(gs.deck) ? gs.deck : [];
   if (currentCardIndex + 1 >= deck.length) {
     if (navigator.vibrate) navigator.vibrate([40, 60, 90]);
+    updateResultSummary(gs);
     showScreen('result');
     return;
   }
@@ -642,7 +746,7 @@ document.getElementById('btn-go-categories').addEventListener('click', startGame
 document.getElementById('btn-play-selected').addEventListener('click', startSelectedCategories);
 document.getElementById('btn-select-all').addEventListener('click', toggleAllCategories);
 document.getElementById('btn-random-category').addEventListener('click', randomCategory);
-document.getElementById('btn-next-card').addEventListener('click', drawNextCard);
+document.getElementById('btn-next-card').addEventListener('click', completeCard);
 document.getElementById('btn-skip-card').addEventListener('click', skipCard);
 document.getElementById('btn-reset-game').addEventListener('click', resetGame);
 document.getElementById('btn-back-categories').addEventListener('click', goToCategories);

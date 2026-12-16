@@ -431,6 +431,33 @@ select:focus-visible {
   text-align: right;
 }
 
+.score-hud {
+  display: flex;
+  gap: 10px;
+  width: 100%;
+}
+.score-pill {
+  flex: 1;
+  padding: 8px 6px;
+  font-family: var(--px-font-pixel);
+  font-size: 8px;
+  line-height: 1.5;
+  text-align: center;
+  color: var(--px-ink);
+  background: var(--px-surface);
+  border: 2px solid var(--px-line);
+  box-shadow: 3px 3px 0 var(--px-line);
+}
+.score-pill.is-positive { background: var(--px-success); }
+.score-pill.is-negative { background: #F6C6CF; }
+.score-pill.is-hot { background: var(--px-primary); }
+.score-bump { animation: score-bump .22s steps(2, end); }
+@keyframes score-bump {
+  0% { transform: translateY(0); }
+  50% { transform: translateY(-4px) scale(1.04); }
+  100% { transform: translateY(0); }
+}
+
 .progress-wrap { width: 100%; }
 .progress-meta {
   display: flex;
@@ -479,6 +506,15 @@ select:focus-visible {
 }
 .card.is-past { transform: translateY(10px) scale(.95); opacity: .45; }
 .card.is-dealing { animation: card-shake .5s steps(4, end); }
+.card.card-theme-knights.is-dealing { animation: card-deal-knights .55s steps(5, end); }
+.card.card-theme-dames.is-dealing { animation: card-deal-dames .55s steps(5, end); }
+.card.card-theme-adventure.is-dealing { animation: card-deal-adventure .6s steps(6, end); }
+.card.card-theme-romance.is-dealing { animation: card-deal-romance .6s steps(5, end); }
+.card.card-theme-challenge.is-dealing { animation: card-deal-challenge .55s steps(5, end); }
+.card.card-theme-spicy.is-dealing { animation: card-deal-spicy .6s steps(4, end); }
+.card.card-theme-fetish.is-dealing { animation: card-deal-fetish .55s steps(5, end); }
+.card.card-theme-explicit.is-dealing { animation: card-deal-explicit .55s steps(5, end); }
+.card.card-theme-group.is-dealing { animation: card-deal-group .6s steps(5, end); }
 
 @keyframes card-shake {
   0%   { transform: translate(0, 0) rotate(0deg); }
@@ -486,6 +522,69 @@ select:focus-visible {
   50%  { transform: translate(-3px, 2px) rotate(2deg); }
   75%  { transform: translate(2px, 1px) rotate(-1deg); }
   100% { transform: translate(0, 0) rotate(0deg); }
+}
+@keyframes card-deal-knights {
+  0% { transform: translateY(-90px) scale(.92); opacity: 0; }
+  65% { transform: translateY(6px) scale(1.02); opacity: 1; }
+  100% { transform: translateY(0) scale(1); opacity: 1; }
+}
+@keyframes card-deal-dames {
+  0% { transform: translateX(-70px) rotate(-9deg) scale(.9); opacity: 0; }
+  60% { transform: translateX(5px) rotate(3deg) scale(1.01); opacity: 1; }
+  100% { transform: translateX(0) rotate(0) scale(1); opacity: 1; }
+}
+@keyframes card-deal-adventure {
+  0% { transform: rotate(-160deg) scale(.65); opacity: 0; }
+  100% { transform: rotate(0) scale(1); opacity: 1; }
+}
+@keyframes card-deal-romance {
+  0% { transform: translateY(60px) rotate(5deg) scale(.92); opacity: 0; }
+  60% { transform: translateY(-5px) rotate(-2deg) scale(1.01); opacity: 1; }
+  100% { transform: translateY(0) rotate(0) scale(1); opacity: 1; }
+}
+@keyframes card-deal-challenge {
+  0% { transform: scale(1.1) rotate(5deg); opacity: 0; }
+  25% { transform: translate(-6px, 3px) rotate(-4deg); opacity: 1; }
+  50% { transform: translate(5px, -3px) rotate(3deg); }
+  75% { transform: translate(-3px, 1px) rotate(-1deg); }
+  100% { transform: none; }
+}
+@keyframes card-deal-spicy {
+  0% { transform: scale(.82) rotate(-4deg); opacity: 0; filter: brightness(1.4); }
+  55% { transform: scale(1.06) rotate(2deg); opacity: 1; filter: brightness(1); }
+  100% { transform: scale(1) rotate(0); opacity: 1; }
+}
+@keyframes card-deal-fetish {
+  0% { transform: translateX(70px) rotate(12deg) scale(.9); opacity: 0; }
+  60% { transform: translateX(-5px) rotate(-2deg) scale(1.01); opacity: 1; }
+  100% { transform: translateX(0) rotate(0) scale(1); opacity: 1; }
+}
+@keyframes card-deal-explicit {
+  0% { transform: scale(.72); opacity: 0; }
+  60% { transform: scale(1.07); opacity: 1; }
+  100% { transform: scale(1); opacity: 1; }
+}
+@keyframes card-deal-group {
+  0% { transform: translateY(50px) scale(.65) rotate(-3deg); opacity: 0; }
+  60% { transform: translateY(-6px) scale(1.05) rotate(2deg); opacity: 1; }
+  100% { transform: translateY(0) scale(1) rotate(0); opacity: 1; }
+}
+
+@keyframes emoji-beat {
+  0%, 100% { transform: scale(1); }
+  50% { transform: scale(1.12); }
+}
+@keyframes emoji-spin {
+  from { transform: rotate(0deg); }
+  to { transform: rotate(360deg); }
+}
+@keyframes emoji-flicker {
+  0%, 100% { transform: scale(1); filter: brightness(1); }
+  50% { transform: scale(1.08); filter: brightness(1.25); }
+}
+@keyframes emoji-pop {
+  0%, 100% { transform: translateY(0) scale(1); }
+  50% { transform: translateY(-4px) scale(1.08); }
 }
 
 .card-inner {
@@ -511,8 +610,66 @@ select:focus-visible {
   -webkit-backface-visibility: hidden;
 }
 
-.card-front { background: var(--card-accent, var(--px-secondary)); }
+/* ===== TEMAS DE CATEGORIA DAS CARTAS ===== */
+.card-theme-knights {
+  --theme-front: #A7C7E7;
+  --theme-pattern: repeating-linear-gradient(135deg, rgba(255,255,255,.28) 0 10px, transparent 10px 20px);
+  --theme-back-pattern: repeating-linear-gradient(45deg, #5b4a630c 0 6px, transparent 6px 12px);
+  border-style: double;
+  border-width: 5px;
+}
+.card-theme-dames {
+  --theme-front: #F4A6B8;
+  --theme-pattern: radial-gradient(circle, rgba(255,255,255,.34) 2px, transparent 3px) 0 0 / 16px 16px;
+  --theme-back-pattern: radial-gradient(circle, #f4a6b81c 2px, transparent 3px) 0 0 / 16px 16px;
+}
+.card-theme-adventure {
+  --theme-front: #A9C484;
+  --theme-pattern: repeating-linear-gradient(0deg, rgba(255,255,255,.25) 0 2px, transparent 2px 16px), repeating-linear-gradient(90deg, rgba(255,255,255,.25) 0 2px, transparent 2px 16px);
+  --theme-back-pattern: repeating-linear-gradient(90deg, #a9c48418 0 2px, transparent 2px 16px);
+}
+.card-theme-romance {
+  --theme-front: #E7D3DF;
+  --theme-pattern: linear-gradient(180deg, rgba(255,255,255,.4), transparent 58%), radial-gradient(circle at 20% 20%, rgba(244,166,184,.35) 0 14px, transparent 15px);
+  --theme-back-pattern: linear-gradient(135deg, #f4a6b812 0 25%, transparent 25% 75%, #f4a6b812 75%) 0 0 / 20px 20px;
+}
+.card-theme-challenge {
+  --theme-front: #FCDFE1;
+  --theme-pattern: repeating-linear-gradient(135deg, rgba(255,255,255,.34) 0 10px, transparent 10px 20px);
+  --theme-back-pattern: repeating-linear-gradient(135deg, #fcdfe122 0 8px, transparent 8px 16px);
+}
+.card-theme-spicy {
+  --theme-front: #D9B8E8;
+  --theme-pattern: radial-gradient(circle, rgba(255,255,255,.36) 2px, transparent 3px) 0 0 / 14px 14px, radial-gradient(circle, rgba(255,255,255,.24) 2px, transparent 3px) 7px 7px / 14px 14px;
+  --theme-back-pattern: radial-gradient(circle, #d9b8e81f 2px, transparent 3px) 0 0 / 14px 14px;
+}
+.card-theme-fetish {
+  --theme-front: #B8D8D8;
+  --theme-pattern: repeating-linear-gradient(45deg, rgba(255,255,255,.3) 0 8px, transparent 8px 16px);
+  --theme-back-pattern: repeating-linear-gradient(45deg, #5b4a630b 0 5px, transparent 5px 10px);
+}
+.card-theme-explicit {
+  --theme-front: #F2C9A0;
+  --theme-pattern: radial-gradient(circle at 30% 30%, rgba(255,255,255,.38) 0 3px, transparent 4px) 0 0 / 16px 16px;
+  --theme-back-pattern: radial-gradient(circle, #f2c9a020 2px, transparent 3px) 0 0 / 18px 18px;
+}
+.card-theme-group {
+  --theme-front: #E7A9C4;
+  --theme-pattern: repeating-conic-gradient(rgba(255,255,255,.25) 0 25%, transparent 0 50%) 0 0 / 18px 18px;
+  --theme-back-pattern: repeating-conic-gradient(#e7a9c418 0 25%, transparent 0 50%) 0 0 / 18px 18px;
+}
+
+.card-front {
+  background-color: var(--theme-front, var(--card-accent, var(--px-secondary)));
+  background-image: var(--theme-pattern, none);
+}
 .card-emoji { font-size: 64px; line-height: 1; }
+.card-theme-adventure .card-emoji { animation: emoji-spin 3s steps(8, end) infinite; }
+.card-theme-dames .card-emoji,
+.card-theme-romance .card-emoji { animation: emoji-beat 1.3s steps(2, end) infinite; }
+.card-theme-spicy .card-emoji,
+.card-theme-explicit .card-emoji { animation: emoji-flicker .9s steps(2, end) infinite; }
+.card-theme-group .card-emoji { animation: emoji-pop 1.5s steps(3, end) infinite; }
 .card-front-label {
   font-family: var(--px-font-pixel);
   font-size: 12px;
@@ -521,7 +678,8 @@ select:focus-visible {
 .card-front-hint { font-size: 13px; color: var(--px-ink-soft); }
 
 .card-back {
-  background: var(--px-surface);
+  background-color: var(--px-surface);
+  background-image: var(--theme-back-pattern, none);
   transform: rotateY(180deg);
   justify-content: space-between;
   padding: 26px 20px;
@@ -582,6 +740,30 @@ select:focus-visible {
 }
 .result-emoji { font-size: 72px; margin-bottom: 20px; }
 .result-content .subtitle { max-width: 360px; }
+.result-score {
+  margin-bottom: 8px;
+  padding: 8px 12px;
+  font-family: var(--px-font-pixel);
+  font-size: 10px;
+  line-height: 1.6;
+  color: var(--px-ink);
+  background: var(--px-primary);
+  border: 3px solid var(--px-line);
+  box-shadow: 3px 3px 0 var(--px-line);
+}
+.result-breakdown {
+  margin-bottom: 8px;
+  font-size: 14px;
+  line-height: 1.4;
+  color: var(--px-ink);
+}
+.result-rank {
+  margin-bottom: 8px;
+  font-size: 15px;
+  font-weight: 700;
+  line-height: 1.4;
+  color: var(--px-ink);
+}
 
 /* ===== MODAL PIXEL ===== */
 body.modal-open { overflow: hidden; }

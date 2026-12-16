@@ -111,6 +111,11 @@
           <span id="game-category-name" class="game-category-name">Desafio</span>
         </div>
 
+        <div class="score-hud" aria-live="polite">
+          <span id="score-display" class="score-pill">⭐ 0 pts</span>
+          <span id="streak-display" class="score-pill">🔥 0 seq</span>
+        </div>
+
         <div class="progress-wrap">
           <div class="progress-meta">
             <span id="round-counter" class="progress-round">Rodada 1</span>
@@ -137,6 +142,9 @@
         <span class="result-emoji">🏆</span>
         <h1>Fim de jogo!</h1>
         <p class="subtitle">Vocês terminaram a categoria e se divertiram demais. Outra rodada?</p>
+        <p id="result-score" class="result-score">Placar final: 0 pontos</p>
+        <p id="result-breakdown" class="result-breakdown"></p>
+        <p id="result-rank" class="result-rank"></p>
         <button class="btn btn-primary btn-wide" type="button" onclick="goToCategories()">🎲 Jogar de novo</button>
         <button class="btn btn-ghost btn-wide" type="button" onclick="showScreen('register')">👥 Trocar a galera</button>
       </div>
