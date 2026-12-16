@@ -2,9 +2,10 @@
 let players = loadPlayers();
 const CHALLENGES_DATA = loadChallenges();
 const MAX_CARDS_ON_STACK = 5;
+const MAX_PLAYERS = 10;
 
 // Paleta "Doce Ameixa" (cores claras, contraste AA com tinta escura).
-const CATEGORY_COLORS = ['#A7C7E7', '#F4A6B8', '#A9C484', '#D3CDD1', '#FCDFE1'];
+const CATEGORY_COLORS = ['#A7C7E7', '#F4A6B8', '#A9C484', '#D3CDD1', '#FCDFE1', '#D9B8E8', '#B8D8D8', '#F2C9A0'];
 const CATEGORY_ICONS = ['🛡️', '💖', '🧭', '💌', '⭐'];
 
 let currentCardIndex = -1;
@@ -36,7 +37,7 @@ function renderRegistration() {
   }
 
   document.getElementById('player-count-display').textContent =
-    `${players.length} jogador${players.length === 1 ? '' : 'es'}`;
+    `${players.length}/${MAX_PLAYERS} jogador${players.length === 1 ? '' : 'es'}`;
 
   const goBtn = document.getElementById('btn-go-categories');
   if (goBtn) goBtn.disabled = players.length < 2;
@@ -57,6 +58,10 @@ function removePlayer(idx) {
 function addPlayer(name, gender, orientation) {
   if (!name.trim()) {
     alert('Digite um nome!');
+    return false;
+  }
+  if (players.length >= MAX_PLAYERS) {
+    alert(`Máximo de ${MAX_PLAYERS} jogadores para caberem todas as combinações.`);
     return false;
   }
   players.push({ id: Date.now(), name: name.trim(), gender, orientation });
@@ -161,7 +166,7 @@ function renderCategories() {
 
 /** Sorteia participantes distintos para {p1}..{pN}, sem depender de vínculo ou gênero. */
 function participantsForTemplate(template, random) {
-  const found = [...String(template).matchAll(/\{p([1-9])\}/g)].map(m => Number(m[1]));
+  const found = [...String(template).matchAll(/\{p(10|[1-9])\}/g)].map(m => Number(m[1]));
   const count = found.length ? Math.max(...found) : 0;
   if (!count || !players.length) return [];
 
@@ -265,14 +270,18 @@ function createCardElement(card, displayNumber) {
 
   const raw = CHALLENGES_DATA[categoryIndex].cards[card.index];
   const participantNames = [...new Set(card.participants || [])];
-  const labelNames = participantNames.length
+  const rawLabelNames = participantNames.length
     ? participantNames
     : (card.usesAll ? players.map(p => p.name) : []);
-  const playersLabel = labelNames.filter(Boolean).map(escapeHtml).join(' + ');
+  const labelNames = rawLabelNames.filter(Boolean);
+  const playersLabel = labelNames.length > 4
+    ? `${labelNames.slice(0, 3).map(escapeHtml).join(' + ')} + ${labelNames.length - 3}`
+    : labelNames.map(escapeHtml).join(' + ');
 
   const req = raw && raw.requires;
   const reqLabel = req && req.minPlayers ? ` · 🔒 ${req.minPlayers}+ pessoas` : '';
 
+  if (card.text.length > 220) cardEl.classList.add('card-long-text');
   cardEl.classList.add('is-dealing');
   cardEl.innerHTML = `
     <div class="card-inner">

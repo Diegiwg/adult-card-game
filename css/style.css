@@ -469,16 +469,21 @@ select:focus-visible {
 }
 .challenge-text {
   flex: 1;
+  min-height: 0;
   display: flex;
   align-items: center;
   justify-content: center;
+  padding: 4px;
   font-family: var(--px-font-body);
   font-size: 19px;
   font-weight: 700;
   line-height: 1.5;
   color: var(--px-ink);
   overflow-wrap: anywhere;
+  overflow-y: auto;
+  scrollbar-width: thin;
 }
+.card.card-long-text .challenge-text { font-size: 16px; line-height: 1.4; }
 .card-players {
   padding: 6px 8px;
   font-size: 13px;
@@ -526,6 +531,7 @@ select:focus-visible {
   .category-desc { font-size: 11px; }
   .card-stack { width: min(100%, 300px); }
   .challenge-text { font-size: 18px; }
+  .card.card-long-text .challenge-text { font-size: 14px; }
   .game-controls { grid-template-columns: 1fr; }
 }
 

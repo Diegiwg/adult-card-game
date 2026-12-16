@@ -4,11 +4,11 @@ Jogo de cartas web para casal e amigos, em português do Brasil. É uma SPA est�
 
 > Jogo online: https://diegiwg.github.io/adult-card-game/ · Repositório: https://github.com/Diegiwg/adult-card-game
 >
-> **Aviso:** contém conteúdo adulto (18+), consensual e sem nudez. Não é adequado para menores.
+> **Aviso:** contém conteúdo adulto explícito (18+), linguagem sexual explícita e fetiches, sempre consensual e com direito de passar, pausar ou usar palavra de segurança. Não é adequado para menores.
 
 ## Como jogar
 
-1. **Cadastre jogadores** (nome, gênero, orientação) — mínimo 2.
+1. **Cadastre jogadores** (nome, gênero, orientação) — mínimo 2, máximo 10.
 2. **Escolha as categorias**: selecione uma, várias para montar um mix ou todas de uma vez. O botão "Surpresa!" sorteia uma categoria disponível.
 3. **Toque na carta** para revelar o desafio. Use **"Fiz, próxima"** ou **"Passo essa"** — pular não tem penalidade.
 4. Ao terminar o baralho, tela de fim de jogo com opção de jogar de novo.
@@ -18,11 +18,14 @@ Tudo fica salvo no `localStorage` (`cardgame_players`, `cardgame_gamestate`, `ca
 ## Conteúdo
 
 - **251 desafios** nas 5 categorias clássicas (Cavaleiros, Damas, Aventureiros, Românticos, Desafiadores).
-- **150 desafios** em **um único deck adulto (18+)**, com cartas para **1, 2, 3, 4 ou N pessoas**.
-- **Total: 401 cartas únicas**, todas com nomes reais substituídos nos templates `{p1}` a `{p4}` e `{todos}`.
-- Cada carta adulta tem apenas um requisito de quantidade (`requires.minPlayers`). Não existe filtro de relação, gênero ou orientação: qualquer combinação de jogadores pode cair, desde que haja pessoas suficientes.
+- **150 desafios** no deck **Picantes 18+** (o deck adulto original).
+- **72 desafios** no deck **Fetiches 18+**: cuckold, cuckqueen, exibição, voyeurismo, massagens, dominação leve, podolatria e brinquedos.
+- **72 desafios** no deck **Explícitos 18+**: oral, masturbação, dedos, penetração, anal, edging e gozadas.
+- **60 desafios** no deck **Grupal & Sem Limites 18+**: correntes de oral, orgias, DP, gangue, troca de casais, chuva dourada opcional e rodízios.
+- **Total: 605 cartas únicas**, para **2 a 10 pessoas**, com nomes reais substituídos nos templates `{p1}` a `{p10}` e `{todos}`.
+- Cada carta tem apenas requisito de quantidade (`requires.minPlayers`). Não existe filtro de relação, gênero ou orientação: qualquer combinação de jogadores pode cair, desde que haja pessoas suficientes.
 - Os participantes de cada carta são sorteados de forma independente pela seed da partida.
-- O deck adulto tem aviso de consentimento antes de iniciar; qualquer pessoa pode passar, baixar o tom ou parar quando quiser.
+- Os decks adultos têm aviso de consentimento antes de iniciar; qualquer pessoa pode passar, baixar o tom, pausar ou parar quando quiser.
 
 ## Baralho sem repetição
 
@@ -41,11 +44,12 @@ Tema pixel art claro "Doce Ameixa" — fundo `#FFF7F2`, superfície `#FFFDFB`, c
 | `js/storage.js` | localStorage, substituição de placeholders e histórico |
 | `js/app.js` | Navegação, cadastro, categorias, mix, baralho e cartas |
 | `data/challenges.js` | 251 desafios clássicos |
-| `data/challenges-adulto.js` | 150 desafios adultos para 1..N pessoas, com `requires.minPlayers` por carta |
+| `data/challenges-adulto.js` | 150 desafios adultos (`Picantes 18+`) |
+| `data/challenges-fetiches.js` | 204 desafios adultos (`Fetiches`, `Explícitos` e `Grupal & Sem Limites`) |
 
 ## Testes
 
-O fluxo completo foi verificado localmente no Chromium (cadastro de 2 e 4 jogadores, 6 categorias, seleção múltipla/mix/todas, filtro por `minPlayers`, combinações independentes de participantes, seed com timestamp, persistência do deck, revelação, próxima, skip, fim de jogo e jogar de novo), sem erros de console. O layout responsivo foi conferido visualmente em desktop e mobile.
+O fluxo completo foi verificado localmente no Chromium (cadastro de 2 e 10 jogadores, limite de 10, 9 categorias, seleção múltipla/mix/todas, filtro por `minPlayers`, combinações independentes de participantes, suporte a `{p10}`, seed com timestamp, persistência do deck, revelação, próxima, skip, fim de jogo e jogar de novo), sem erros de console. O layout responsivo foi conferido visualmente em desktop e mobile.
 
 ## Deploy
 
