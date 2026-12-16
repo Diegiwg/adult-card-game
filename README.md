@@ -42,6 +42,7 @@ Tema pixel art claro "Doce Ameixa" — fundo `#FFF7F2`, superfície `#FFFDFB`, c
 | `index.html` | Shell SPA com as telas e os scripts |
 | `css/style.css` | Tema pixel art responsivo, seleção de categorias e animação de flip |
 | `js/storage.js` | localStorage, substituição de placeholders e histórico |
+| `js/modal.js` | Modal pixel art de avisos e confirmações (sem `alert`/`confirm` nativos) |
 | `js/app.js` | Navegação, cadastro, categorias, mix, baralho e cartas |
 | `data/challenges.js` | 251 desafios clássicos |
 | `data/challenges-adulto.js` | 150 desafios adultos (`Picantes 18+`) |
@@ -49,7 +50,7 @@ Tema pixel art claro "Doce Ameixa" — fundo `#FFF7F2`, superfície `#FFFDFB`, c
 
 ## Testes
 
-O fluxo completo foi verificado localmente no Chromium (cadastro de 2 e 10 jogadores, limite de 10, 9 categorias, seleção múltipla/mix/todas, filtro por `minPlayers`, combinações independentes de participantes, suporte a `{p10}`, seed com timestamp, persistência do deck, revelação, próxima, skip, fim de jogo e jogar de novo), sem erros de console. O layout responsivo foi conferido visualmente em desktop e mobile.
+O fluxo completo foi verificado localmente no Chromium (cadastro de 2 e 10 jogadores, limite de 10, 9 categorias, seleção múltipla/mix/todas, filtro por `minPlayers`, combinações independentes de participantes, suporte a `{p10}`, seed com timestamp, persistência do deck, revelação, próxima, skip, fim de jogo e jogar de novo), sem erros de console. O modal pixel art substitui `alert`/`confirm` nativos em avisos, consentimento 18+, remoção de jogador e reinício. O layout responsivo foi conferido visualmente em desktop e mobile.
 
 ## Deploy
 

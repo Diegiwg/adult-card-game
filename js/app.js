@@ -44,24 +44,36 @@ function renderRegistration() {
 }
 
 /** Remove um jogador do jogo. */
-function removePlayer(idx) {
+async function removePlayer(idx) {
   const p = players[idx];
-  if (!p || !confirm(`Remover ${p.name} do jogo?`)) return;
+  if (!p) return;
+  const ok = await uiConfirm(
+    'Remover jogador?',
+    `${p.name} sairá da rodada e não aparecerá mais nas cartas.`,
+    { confirmText: 'Remover', cancelText: 'Deixar' }
+  );
+  if (!ok) return;
 
-  players.splice(idx, 1);
+  const removeIdx = players.indexOf(p);
+  if (removeIdx === -1) return;
+  players.splice(removeIdx, 1);
   savePlayers(players);
   renderRegistration();
   renderCategories();
 }
 
 /** Adiciona um novo jogador. */
-function addPlayer(name, gender, orientation) {
+async function addPlayer(name, gender, orientation) {
   if (!name.trim()) {
-    alert('Digite um nome!');
+    await uiAlert('Faltou o nome', 'Digite um nome para cadastrar o jogador.', 'Beleza');
     return false;
   }
   if (players.length >= MAX_PLAYERS) {
-    alert(`Máximo de ${MAX_PLAYERS} jogadores para caberem todas as combinações.`);
+    await uiAlert(
+      'Limite de jogadores',
+      `O jogo suporta no máximo ${MAX_PLAYERS} jogadores para caberem todas as combinações.`,
+      'Entendi'
+    );
     return false;
   }
   players.push({ id: Date.now(), name: name.trim(), gender, orientation });
@@ -71,9 +83,9 @@ function addPlayer(name, gender, orientation) {
 }
 
 /** Entra na tela de categorias. */
-function startGame() {
+async function startGame() {
   if (players.length < 2) {
-    alert('Cadastre pelo menos 2 jogadores!');
+    await uiAlert('Bora completar a mesa?', 'Cadastre pelo menos 2 jogadores para começar.', 'Ok');
     return;
   }
   renderCategories();
@@ -387,15 +399,15 @@ function gameTitleFor(categoryIndices) {
 }
 
 /** Inicia uma ou mais categorias (mix ou todas). */
-function startGameCategories(categoryIndices) {
+async function startGameCategories(categoryIndices) {
   const active = [...new Set(categoryIndices)]
     .filter(idx => typeof idx === 'number' && CHALLENGES_DATA[idx]);
   if (!active.length) {
-    alert('Escolha pelo menos uma categoria.');
+    await uiAlert('Escolha uma categoria', 'Selecione pelo menos uma categoria para começar.', 'Ok');
     return;
   }
   if (players.length < 2) {
-    alert('Precisa de pelo menos 2 jogadores!');
+    await uiAlert('Faltam jogadores', 'Precisa de pelo menos 2 jogadores para jogar.', 'Ok');
     return;
   }
 
@@ -403,20 +415,32 @@ function startGameCategories(categoryIndices) {
     const cat = CHALLENGES_DATA[idx];
     const min = cat.minPlayers || 2;
     if (players.length < min) {
-      alert(`Esse deck precisa de pelo menos ${min} jogadores.`);
+      await uiAlert(
+        'Faltam jogadores',
+        `O deck ${cat.name} precisa de pelo menos ${min} jogadores. Chame mais gente ou escolha outra categoria.`,
+        'Entendi'
+      );
       return;
     }
     if (!getEligibleCards(idx).length) {
-      alert('Nenhuma carta liberada nessa categoria. Cadastre mais jogadores ou escolha outra.');
+      await uiAlert(
+        'Categoria bloqueada',
+        'Nenhuma carta liberada nessa categoria. Cadastre mais jogadores ou escolha outra.',
+        'Entendi'
+      );
       return;
     }
   }
 
   const hasConsent = active.some(idx => CHALLENGES_DATA[idx].consent);
-  if (hasConsent && !confirm(
-    'Deck 18+: todo mundo aqui está de boa com desafios ousados? ' +
-    'Qualquer pessoa pode passar, baixar o tom ou parar quando quiser, sem explicação.'
-  )) return;
+  if (hasConsent) {
+    const ok = await uiConfirm(
+      'Desafios 18+',
+      'Todo mundo aqui está de boa com desafios ousados? Qualquer pessoa pode passar, baixar o tom ou parar quando quiser, sem explicação.',
+      { confirmText: 'Tô de boa, bora!', cancelText: 'Voltar' }
+    );
+    if (!ok) return;
+  }
 
   document.getElementById('game-category-name').textContent = gameTitleFor(active);
   document.getElementById('btn-reset-game').classList.remove('hidden');
@@ -425,23 +449,23 @@ function startGameCategories(categoryIndices) {
 }
 
 /** Joga com as categorias selecionadas (uma, um mix ou todas). */
-function startSelectedCategories() {
+async function startSelectedCategories() {
   const available = new Set(availableCategoryIndices());
   const selected = [...selectedCategories]
     .filter(idx => available.has(idx))
     .sort((a, b) => a - b);
   if (!selected.length) {
-    alert('Escolha pelo menos uma categoria.');
+    await uiAlert('Escolha uma categoria', 'Selecione pelo menos uma categoria para começar.', 'Ok');
     return;
   }
-  startGameCategories(selected);
+  await startGameCategories(selected);
 }
 
 /** Escolhe uma categoria aleatória. */
-function randomCategory() {
+async function randomCategory() {
   const available = availableCategoryIndices();
   if (!available.length) return;
-  startGameCategories([available[Math.floor(Math.random() * available.length)]]);
+  await startGameCategories([available[Math.floor(Math.random() * available.length)]]);
 }
 
 /** Desenha a próxima carta do stack. */
@@ -506,16 +530,21 @@ function goToCategories() {
 }
 
 /** Reinicia a partida atual, mantendo os jogadores. */
-function resetGame() {
-  if (confirm('Reiniciar a partida? Os jogadores serão mantidos.')) goToCategories();
+async function resetGame() {
+  const ok = await uiConfirm(
+    'Reiniciar partida?',
+    'A partida atual será encerrada. Os jogadores cadastrados serão mantidos.',
+    { confirmText: 'Reiniciar', cancelText: 'Continuar' }
+  );
+  if (ok) goToCategories();
 }
 
 // ===== EVENTOS =====
-document.getElementById('btn-add-player').addEventListener('click', () => {
+document.getElementById('btn-add-player').addEventListener('click', async () => {
   const nameInput = document.getElementById('input-name');
   const gender = document.getElementById('select-gender').value;
   const orientation = document.getElementById('select-orientation').value;
-  if (addPlayer(nameInput.value, gender, orientation)) {
+  if (await addPlayer(nameInput.value, gender, orientation)) {
     nameInput.value = '';
     document.getElementById('select-gender').value = '';
     document.getElementById('select-orientation').value = '';

@@ -518,6 +518,78 @@ select:focus-visible {
 .result-emoji { font-size: 72px; margin-bottom: 20px; }
 .result-content .subtitle { max-width: 360px; }
 
+/* ===== MODAL PIXEL ===== */
+body.modal-open { overflow: hidden; }
+
+.modal-root {
+  position: fixed;
+  inset: 0;
+  z-index: 1200;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+}
+
+.modal-backdrop {
+  position: absolute;
+  inset: 0;
+  background: rgba(58, 46, 58, .58);
+}
+
+.modal-panel {
+  position: relative;
+  z-index: 1;
+  width: min(100%, 420px);
+  padding: 0 20px 20px;
+  background: var(--px-surface);
+  border: 4px solid var(--px-line);
+  box-shadow: 8px 8px 0 var(--px-line);
+  animation: modal-pop .14s steps(3, end);
+}
+
+.modal-panel::before {
+  content: '';
+  display: block;
+  height: 10px;
+  margin: 0 -20px 18px;
+  background: repeating-linear-gradient(90deg, var(--px-primary) 0 12px, var(--px-surface) 12px 24px);
+  border-bottom: 3px solid var(--px-line);
+}
+
+@keyframes modal-pop {
+  0% { transform: translate(6px, 6px); opacity: .5; }
+  100% { transform: translate(0, 0); opacity: 1; }
+}
+
+.modal-title {
+  margin-bottom: 12px;
+  font-family: var(--px-font-pixel);
+  font-size: 11px;
+  line-height: 1.7;
+  color: var(--px-ink);
+}
+
+.modal-message {
+  margin-bottom: 20px;
+  font-size: 15px;
+  line-height: 1.55;
+  color: var(--px-ink);
+  overflow-wrap: anywhere;
+}
+
+.modal-actions {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+}
+.modal-actions.single { grid-template-columns: 1fr; }
+.modal-actions .btn {
+  min-height: 44px;
+  padding: 10px 12px;
+  font-size: 13px;
+}
+
 /* ===== UTILITÁRIO ===== */
 .hidden { display: none !important; }
 
