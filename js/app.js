@@ -40,7 +40,23 @@ function renderRegistration() {
     `${players.length}/${MAX_PLAYERS} jogador${players.length === 1 ? '' : 'es'}`;
 
   const goBtn = document.getElementById('btn-go-categories');
-  if (goBtn) goBtn.disabled = players.length < 2;
+  const hint = document.getElementById('register-hint');
+  const locked = players.length < 2;
+  const hintText = locked
+    ? players.length === 0
+      ? 'Cadastre pelo menos 2 jogadores para liberar as categorias.'
+      : `Falta 1 jogador: o jogo precisa de pelo menos 2 para começar.`
+    : `Mesa pronta com ${players.length} jogador${players.length === 1 ? '' : 'es'}! Toque para escolher as categorias.`;
+
+  if (goBtn) {
+    goBtn.disabled = locked;
+    goBtn.title = locked ? hintText : 'Escolher categorias';
+  }
+  if (hint) {
+    hint.textContent = hintText;
+    hint.classList.toggle('is-warning', locked);
+    hint.classList.toggle('is-ready', !locked);
+  }
 }
 
 /** Remove um jogador do jogo. */

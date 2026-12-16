@@ -231,6 +231,19 @@ select:focus-visible {
 .btn-small { min-height: 40px; padding: 8px 10px; font-size: 12px; }
 .btn:disabled { opacity: .5; cursor: not-allowed; box-shadow: none; transform: translate(4px, 4px); }
 
+.register-hint {
+  margin-top: 10px;
+  padding: 10px 12px;
+  font-size: 13px;
+  line-height: 1.45;
+  text-align: center;
+  color: var(--px-ink);
+  background: var(--px-surface);
+  border: 2px dashed var(--px-line);
+}
+.register-hint.is-warning { background: var(--px-primary); }
+.register-hint.is-ready { background: var(--px-success); }
+
 /* ===== LISTA DE JOGADORES ===== */
 .list-header {
   display: flex;
