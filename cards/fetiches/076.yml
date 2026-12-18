@@ -2,3 +2,4 @@ id: fetiches-076
 text: "{p1} dá 3 socos leves {p2:saco_em}, usando um pano dobrado ou luva se quiser; {p2} controla a intensidade."
 minPlayers: 2
 contact: [[1,2]]
+roles: {"2":"homem"}

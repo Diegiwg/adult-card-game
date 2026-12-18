@@ -21,7 +21,7 @@ As categorias e a quantidade de cartas são definidas em `cards/` e o build most
 
 - **Clássicos**: Cavaleiros, Damas, Aventureiros, Românticos e Desafiadores.
 - **Picantes 18+**: o deck adulto original.
-- **Fetiches 18+**: cuckold, cuckqueen, **ballbusting em níveis** (com direito de negar/passar em cada carta), exibição, voyeurismo, massagens, dominação leve, podolatria e brinquedos.
+- **Fetiches 18+**: cuckold, cuckqueen, **ballbusting em níveis** (alvo masculino; com direito de negar/passar em cada carta), exibição, voyeurismo, massagens, dominação leve, podolatria e brinquedos.
 - **Explícitos 18+**: oral, masturbação, dedos, penetração, anal, edging e gozadas.
 - **Grupal & Sem Limites 18+**: correntes de oral, orgias, DP, gangue, troca de casais, chuva dourada opcional e rodízios.
 - Cartas para **2 a 10 pessoas**, com nomes reais substituídos nos templates `{p1}` a `{p10}` e `{todos}`.
@@ -35,7 +35,7 @@ As categorias e a quantidade de cartas são definidas em `cards/` e o build most
 ## YAML e build
 
 - Fonte de conteúdo: `cards/categories.yml` + `cards/<slug>/NNN.yml` (uma carta por arquivo).
-- `bun run build` valida todos os YAMLs e gera `data/challenges.generated.js`.
+- `bun run build` valida todos os YAMLs, gera `data/challenges.generated.js` e aplica cache busting (`?v=<hash>`) nos assets do `index.html`.
 - O jogo publicado continua estático: `index.html` + CSS + JS + arquivo gerado.
 
 ## Baralho sem repetição

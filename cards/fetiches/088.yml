@@ -2,3 +2,4 @@ id: fetiches-088
 text: "{p1} usa uma escova de cabelo ou objeto macio para dar 5 tapas de nível 2 {p2:saco_em}; {p2} escolhe a força de cada um e pode negar os próximos."
 minPlayers: 2
 contact: [[1,2]]
+roles: {"2":"homem"}

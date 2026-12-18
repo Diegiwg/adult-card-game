@@ -178,5 +178,14 @@ describe('integração: app estático com happy-dom', () => {
       ['Maria', 'Ana']
     );
     expect(ballFF).toContain('no clitóris de Ana');
+
+    const ballCard = window.challenges.flatMap((c: any) => c.cards).find((c: any) => c.id === 'fetiches-086');
+    const stored = getPlayers();
+    const assignment = window.GameCompatibility.findAssignment(ballCard, stored);
+    expect(assignment).not.toBeNull();
+    expect(assignment[1].gender).toBe('homem');
+    const rendered = window.substituteChallenge(ballCard.text, assignment, stored.map((p: any) => p.name));
+    expect(rendered).not.toContain('{');
+    expect(rendered).toContain('no saco de');
   });
 });

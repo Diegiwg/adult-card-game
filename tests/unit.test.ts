@@ -63,6 +63,19 @@ describe('motor de contatos', () => {
     requires: { minPlayers, contact }
   });
 
+  test('papéis de gênero restringem o slot (ex.: ballbusting só em homem)', () => {
+    const raw = card('{p1} dá um tapa {p2:saco_em}.', [[1, 2]]);
+    raw.requires.roles = { '2': 'homem' };
+    const info = cardInfo(raw);
+    expect(compatibility.validateRoles(raw.requires.roles, info)).toEqual([]);
+    expect(hasValidAssignment(raw, [person('homem', 'gay', 'A'), person('homem', 'gay', 'B')])).toBe(true);
+    expect(hasValidAssignment(raw, [person('mulher', 'bixo', 'A'), person('mulher', 'bixo', 'B')])).toBe(false);
+    const assignment = findAssignment(raw, [person('mulher', 'bixo', 'A'), person('homem', 'bixo', 'B')]);
+    expect(assignment).not.toBeNull();
+    expect(assignment[1].gender).toBe('homem');
+    expect(compatibility.validateRoles({ '9': 'homem' }, info).length).toBeGreaterThan(0);
+  });
+
   test('valida todas as formas de regra', () => {
     expect(validateContactRule([], cardInfo(card('{p1}', [])))).toEqual([]);
     expect(validateContactRule([[1, 2]], cardInfo(card('{p1} e {p2}', [[1, 2]])))).toEqual([]);
@@ -216,6 +229,12 @@ describe('dados YAML e build', () => {
     const fetiches = data.find((cat: any) => cat.name === 'Fetiches 18+');
     const ballbusting = fetiches.cards.filter((c: any) => /ballbusting|saco/i.test(c.text));
     expect(ballbusting.length).toBeGreaterThanOrEqual(25);
+    for (const raw of ballbusting) {
+      const info = cardInfo(raw);
+      for (const m of raw.text.matchAll(/\{p(\d+):saco_(?:em|de)\}/g)) {
+        expect(info.roles[m[1]]).toBe('homem');
+      }
+    }
   });
 
   test('todas as cartas usam placeholders contíguos a partir de p1', () => {

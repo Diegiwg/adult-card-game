@@ -2,3 +2,4 @@ id: fetiches-092
 text: "{p1} passa uma faixa ou cinto {p2:saco_em} e aperta de leve por 10 segundos; {p2} controla o limite e pode negar quando quiser."
 minPlayers: 2
 contact: [[1,2]]
+roles: {"2":"homem"}

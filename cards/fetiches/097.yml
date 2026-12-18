@@ -2,3 +2,4 @@ id: fetiches-097
 text: "{p1} orienta {p2} a dar tapas em {p3:saco_em} em 4 níveis, aumentando só se {p3} disser 'sim' e {p1} aprovar; {p3} pode negar ou passar a qualquer momento."
 minPlayers: 3
 contact: [[2,3]]
+roles: {"3":"homem"}

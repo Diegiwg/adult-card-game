@@ -2,3 +2,4 @@ id: fetiches-093
 text: "{p1} dá um tapa de nível 4 {p2:saco_em} com a mão aberta e depois beija o pescoço de {p2}; {p2} só recebe se pedir e pode negar."
 minPlayers: 2
 contact: [[1,2]]
+roles: {"2":"homem"}

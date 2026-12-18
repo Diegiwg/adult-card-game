@@ -4822,7 +4822,10 @@ window.challenges = [
               1,
               2
             ]
-          ]
+          ],
+          "roles": {
+            "2": "homem"
+          }
         }
       },
       {
@@ -4835,7 +4838,10 @@ window.challenges = [
               1,
               2
             ]
-          ]
+          ],
+          "roles": {
+            "2": "homem"
+          }
         }
       },
       {
@@ -4848,7 +4854,10 @@ window.challenges = [
               1,
               2
             ]
-          ]
+          ],
+          "roles": {
+            "2": "homem"
+          }
         }
       },
       {
@@ -4861,7 +4870,10 @@ window.challenges = [
               1,
               2
             ]
-          ]
+          ],
+          "roles": {
+            "2": "homem"
+          }
         }
       },
       {
@@ -4874,7 +4886,10 @@ window.challenges = [
               1,
               2
             ]
-          ]
+          ],
+          "roles": {
+            "2": "homem"
+          }
         }
       },
       {
@@ -4887,7 +4902,10 @@ window.challenges = [
               1,
               2
             ]
-          ]
+          ],
+          "roles": {
+            "2": "homem"
+          }
         }
       },
       {
@@ -4900,7 +4918,11 @@ window.challenges = [
               1,
               2
             ]
-          ]
+          ],
+          "roles": {
+            "1": "homem",
+            "2": "homem"
+          }
         }
       },
       {
@@ -4921,7 +4943,10 @@ window.challenges = [
               1,
               4
             ]
-          ]
+          ],
+          "roles": {
+            "1": "homem"
+          }
         }
       },
       {
@@ -4931,6 +4956,9 @@ window.challenges = [
           "minPlayers": 4,
           "contact": {
             "star": 1
+          },
+          "roles": {
+            "1": "homem"
           }
         }
       },
@@ -4944,7 +4972,10 @@ window.challenges = [
               2,
               3
             ]
-          ]
+          ],
+          "roles": {
+            "3": "homem"
+          }
         }
       },
       {
@@ -4957,7 +4988,10 @@ window.challenges = [
               1,
               2
             ]
-          ]
+          ],
+          "roles": {
+            "2": "homem"
+          }
         }
       },
       {
@@ -4970,7 +5004,10 @@ window.challenges = [
               1,
               2
             ]
-          ]
+          ],
+          "roles": {
+            "2": "homem"
+          }
         }
       },
       {
@@ -4983,7 +5020,10 @@ window.challenges = [
               1,
               2
             ]
-          ]
+          ],
+          "roles": {
+            "2": "homem"
+          }
         }
       },
       {
@@ -4996,7 +5036,10 @@ window.challenges = [
               1,
               2
             ]
-          ]
+          ],
+          "roles": {
+            "2": "homem"
+          }
         }
       },
       {
@@ -5009,7 +5052,10 @@ window.challenges = [
               1,
               2
             ]
-          ]
+          ],
+          "roles": {
+            "2": "homem"
+          }
         }
       },
       {
@@ -5022,7 +5068,10 @@ window.challenges = [
               1,
               2
             ]
-          ]
+          ],
+          "roles": {
+            "2": "homem"
+          }
         }
       },
       {
@@ -5035,7 +5084,10 @@ window.challenges = [
               1,
               2
             ]
-          ]
+          ],
+          "roles": {
+            "2": "homem"
+          }
         }
       },
       {
@@ -5048,7 +5100,10 @@ window.challenges = [
               1,
               2
             ]
-          ]
+          ],
+          "roles": {
+            "2": "homem"
+          }
         }
       },
       {
@@ -5061,7 +5116,10 @@ window.challenges = [
               1,
               2
             ]
-          ]
+          ],
+          "roles": {
+            "2": "homem"
+          }
         }
       },
       {
@@ -5074,7 +5132,10 @@ window.challenges = [
               1,
               2
             ]
-          ]
+          ],
+          "roles": {
+            "2": "homem"
+          }
         }
       },
       {
@@ -5087,7 +5148,10 @@ window.challenges = [
               1,
               2
             ]
-          ]
+          ],
+          "roles": {
+            "2": "homem"
+          }
         }
       },
       {
@@ -5100,7 +5164,10 @@ window.challenges = [
               1,
               2
             ]
-          ]
+          ],
+          "roles": {
+            "2": "homem"
+          }
         }
       },
       {
@@ -5110,6 +5177,9 @@ window.challenges = [
           "minPlayers": 3,
           "contact": {
             "star": 1
+          },
+          "roles": {
+            "1": "homem"
           }
         }
       },
@@ -5120,6 +5190,9 @@ window.challenges = [
           "minPlayers": 4,
           "contact": {
             "star": 1
+          },
+          "roles": {
+            "1": "homem"
           }
         }
       },
@@ -5133,7 +5206,10 @@ window.challenges = [
               2,
               3
             ]
-          ]
+          ],
+          "roles": {
+            "3": "homem"
+          }
         }
       }
     ],

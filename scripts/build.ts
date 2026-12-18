@@ -1,4 +1,5 @@
 // Build estático: cards/*.yml -> data/challenges.generated.js
+import { createHash } from 'node:crypto';
 import { readdirSync, readFileSync, writeFileSync } from 'node:fs';
 import { join } from 'node:path';
 
@@ -17,6 +18,7 @@ type CardDef = {
   text: string;
   minPlayers: number;
   contact: any;
+  roles?: Record<string, string>;
 };
 
 function fail(message: string): never {
@@ -58,16 +60,20 @@ for (const category of categories) {
       fail(`${dir}/${file}: minPlayers fora de 2..10`);
     }
     if (!('contact' in card)) fail(`${dir}/${file}: contact ausente`);
-    const info = compatibility.cardInfo({ text: card.text, requires: { minPlayers: card.minPlayers, contact: card.contact } });
+    const rawRequires: any = { minPlayers: card.minPlayers, contact: card.contact };
+    if (card.roles !== undefined) rawRequires.roles = card.roles;
+    const info = compatibility.cardInfo({ text: card.text, requires: rawRequires });
     if (info.placeholderCount > card.minPlayers) {
       fail(`${dir}/${file}: usa {p${info.placeholderCount}} mas minPlayers=${card.minPlayers}`);
     }
     const ruleErrors = compatibility.validateContactRule(card.contact, info);
     if (ruleErrors.length) fail(`${dir}/${file}: contact inválido: ${ruleErrors.join('; ')}`);
+    const roleErrors = compatibility.validateRoles(card.roles, info);
+    if (roleErrors.length) fail(`${dir}/${file}: roles inválido: ${roleErrors.join('; ')}`);
     cards.push({
       id: card.id,
       text: card.text,
-      requires: { minPlayers: card.minPlayers, contact: card.contact }
+      requires: rawRequires
     });
   });
 
@@ -88,4 +94,14 @@ const header = [
   ''
 ].join('\n');
 writeFileSync('data/challenges.generated.js', `${header}window.challenges = ${JSON.stringify(output, null, 2)};\n`);
-console.log(`[build] ${categories.length} categorias, ${totalCards} cartas -> data/challenges.generated.js`);
+
+// Cache busting estável: os assets mudam de URL quando qualquer fonte muda.
+const hash = createHash('sha256');
+for (const file of ['css/style.css', 'js/app.js', 'js/compatibility.js', 'js/modal.js', 'js/storage.js', 'data/challenges.generated.js']) {
+  hash.update(file).update(readFileSync(file));
+}
+const version = hash.digest('hex').slice(0, 12);
+const indexFile = readFileSync('index.html', 'utf8');
+const nextIndex = indexFile.replace(/\?v=(?:__BUILD__|[a-f0-9]+)/g, `?v=${version}`);
+if (nextIndex !== indexFile) writeFileSync('index.html', nextIndex);
+console.log(`[build] ${categories.length} categorias, ${totalCards} cartas -> data/challenges.generated.js (v=${version})`);

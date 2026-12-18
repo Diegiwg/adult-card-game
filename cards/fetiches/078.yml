@@ -2,3 +2,4 @@ id: fetiches-078
 text: "{p1} dá um chute de leve {p2:saco_em} com a parte macia do pé; repete mais duas vezes se {p2} pedir."
 minPlayers: 2
 contact: [[1,2]]
+roles: {"2":"homem"}

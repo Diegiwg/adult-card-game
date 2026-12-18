@@ -36,12 +36,14 @@
     const text = typeof rawCard === 'string' ? rawCard : String((rawCard && rawCard.text) || '');
     const req = rawCard && typeof rawCard === 'object' && rawCard.requires ? rawCard.requires : {};
     const contact = req.contact === undefined ? [] : req.contact;
+    const roles = req.roles && typeof req.roles === 'object' ? req.roles : {};
     const referenced = getPlaceholders(text);
     const placeholderCount = referenced.length ? Math.max(...referenced) : 0;
     const info = {
       text,
       minPlayers: Number(req.minPlayers) || 2,
       contact,
+      roles,
       referenced,
       placeholderCount,
       usesAll: text.includes('{todos}')
@@ -58,6 +60,34 @@
   }
 
   /** Valida a estrutura de uma regra de contato. Retorna lista de erros. */
+  function validateRoles(roles, info) {
+    const errors = [];
+    if (roles === undefined || roles === null) return errors;
+    if (typeof roles !== 'object' || Array.isArray(roles)) {
+      errors.push('roles precisa ser objeto');
+      return errors;
+    }
+    for (const [slot, gender] of Object.entries(roles)) {
+      const n = Number(slot);
+      if (!Number.isInteger(n) || n < 1 || n > info.placeholderCount) {
+        errors.push(`role inválido para p${slot}`);
+      }
+      if (gender !== 'homem' && gender !== 'mulher') {
+        errors.push(`gênero inválido em p${slot}: ${JsonString(gender)}`);
+      }
+    }
+    return errors;
+  }
+
+  function JsonString(value) {
+    return typeof value === 'string' ? value : String(value);
+  }
+
+  function roleGenderFor(info, slot) {
+    const roles = info.roles || {};
+    return roles[slot] || roles[String(slot)] || null;
+  }
+
   function validateContactRule(rule, info) {
     const errors = [];
     const maxP = info.placeholderCount;
@@ -560,6 +590,8 @@
     const used = new Set();
 
     function validCandidate(slot, candidate) {
+      const requiredGender = roleGenderFor(info, slot + 1);
+      if (requiredGender && candidate.gender !== requiredGender) return false;
       assignment[slot] = candidate;
       const ok = partialValid(rule, count, assignment, players, info);
       assignment[slot] = null;
@@ -608,6 +640,7 @@
     areMutuallyCompatible,
     getPlaceholders,
     cardInfo,
+    validateRoles,
     validateContactRule,
     evaluateRule,
     findAssignment,

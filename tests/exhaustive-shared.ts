@@ -56,7 +56,7 @@ export function buildSignatures() {
   const signatures = new Map<string, { raw: any; info: any }>();
   for (const raw of allCards) {
     const info = cardInfo(raw);
-    const key = JSON.stringify([info.minPlayers, info.placeholderCount, info.usesAll, info.contact]);
+    const key = JSON.stringify([info.minPlayers, info.placeholderCount, info.usesAll, info.contact, info.roles]);
     if (!signatures.has(key)) signatures.set(key, { raw, info });
   }
   return { allCards, signatures: [...signatures.values()] };

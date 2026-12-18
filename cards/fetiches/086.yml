@@ -2,3 +2,4 @@ id: fetiches-086
 text: "{p1} dá 3 tapas de nível 3 {p2:saco_em}, alternando as mãos, e pergunta depois de cada um se {p2} quer continuar; se {p2} negar, o desafio acaba."
 minPlayers: 2
 contact: [[1,2]]
+roles: {"2":"homem"}

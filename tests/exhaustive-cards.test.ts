@@ -23,12 +23,16 @@ test('exaustivo: cada uma das 605 cartas tem atribuição válida e texto 100% s
     const info = cardInfo(raw);
     const size = Math.max(2, info.minPlayers, info.placeholderCount);
     expect(size).toBeLessThanOrEqual(10);
-    const team = Array.from({ length: size }, (_, i) => ({
-      id: i + 1,
-      name: `Pessoa${i + 1}`,
-      gender: 'mulher',
-      orientation: 'bixo'
-    }));
+    const team = Array.from({ length: size }, (_, i) => {
+      const slot = String(i + 1);
+      const required = (info.roles && (info.roles[slot] || info.roles[i + 1])) || null;
+      return {
+        id: i + 1,
+        name: `Pessoa${i + 1}`,
+        gender: required || 'mulher',
+        orientation: 'bixo'
+      };
+    });
     const assignment = findAssignment(raw, team);
     expect(assignment).not.toBeNull();
     expect(evaluateRule(info.contact, assignment || [], team, info)).toBe(true);

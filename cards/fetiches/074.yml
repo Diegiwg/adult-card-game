@@ -2,3 +2,4 @@ id: fetiches-074
 text: "{p1} aperta {p2:saco_de} com a mão fechada em 3 níveis de força, 5 segundos cada; {p2} escolhe se quer mais ou diz 'chega'."
 minPlayers: 2
 contact: [[1,2]]
+roles: {"2":"homem"}
