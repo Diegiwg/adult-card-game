@@ -1,4 +1,4 @@
 id: desafiadores-047
-text: "{p1} faz uma careta de felicidade extrema por 15 segundos."
+text: "{p1} mantém uma careta de felicidade extrema por 15 segundos enquanto {p2} tenta adivinhar qual foi a \"notícia\" imaginária que causou isso."
 minPlayers: 2
 contact: []

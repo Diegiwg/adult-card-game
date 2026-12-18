@@ -1,4 +1,4 @@
 id: aventureiros-003
-text: "{p1} faz um discurso solene de 45 segundos como se fosse rei."
+text: "{p1} faz um discurso solene de 30 segundos como se tivesse acabado de assumir o trono e convida {p2} para ser a nova pessoa de confiança do reino."
 minPlayers: 2
 contact: []

@@ -1,4 +1,4 @@
 id: explicitos-018
-text: "{p1} usa os dedos para dedar {p2} por 30 segundos enquanto beija o pescoço de {p2}; {p2} pode guiar a mão de {p1}."
+text: "{p1} deda {p2:receber} de {p2} por 30 segundos enquanto beija o pescoço de {p2}; {p2} guia a mão de {p1} e pode pedir para parar quando quiser."
 minPlayers: 2
 contact: [[1,2]]

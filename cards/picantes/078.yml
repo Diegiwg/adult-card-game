@@ -1,4 +1,4 @@
 id: picantes-078
-text: "Escolha quem beija quem, versão secreta: {p1} e {p2} escrevem num papel o nome de quem gostariam de beijar. Os papéis só aparecem se os dois escolherem um ao outro; se não, ninguém fica sabendo."
+text: "Escolha quem beija quem, versão secreta: {p1} e {p2} escrevem num papel 'sim' ou 'não' se querem se beijar. Os dois abrem os papéis ao mesmo tempo, e o beijo só acontece se os dois escreverem 'sim'; se não, ninguém precisa explicar nada."
 minPlayers: 2
-contact: []
+contact: [[1,2]]

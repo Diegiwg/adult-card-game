@@ -1,4 +1,4 @@
 id: desafiadores-007
-text: "{p1} faz uma careta de pânico ao ouvir {p2} gritar."
+text: "{p1} faz uma careta de pânico assim que {p2} soltar um rugido de monstro engraçado, e congela na pose por 10 segundos."
 minPlayers: 2
 contact: []

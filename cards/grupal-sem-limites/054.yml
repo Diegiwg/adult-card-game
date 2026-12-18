@@ -1,4 +1,4 @@
 id: grupal-sem-limites-054
-text: "{p1} fica de joelhos e {p2}, {p3}, {p4} e {p5} devem elogiar e provocar {p1} em voz alta por 1 minuto, sem tocar."
+text: "{p1} fica de joelhos e {p2}, {p3}, {p4} e {p5} podem elogiar e provocar de leve {p1} em voz alta por 1 minuto, sem tocar; quem não quiser passa a vez, e {p1} pode encerrar antes."
 minPlayers: 5
-contact: {"star":1}
+contact: []

@@ -1129,6 +1129,7 @@ body.secret-open { overflow: hidden; }
   scrollbar-width: thin;
 }
 .card.card-long-text .challenge-text { font-size: 16px; line-height: 1.4; }
+.card.card-xlong-text .challenge-text { font-size: 14px; line-height: 1.35; }
 .card-players {
   padding: 6px 8px;
   font-size: 13px;
@@ -1432,6 +1433,7 @@ body.modal-open { overflow: hidden; }
   .card-stack { width: min(100%, 300px, calc((100dvh - 330px) * 0.75)); }
   .challenge-text { font-size: 18px; }
   .card.card-long-text .challenge-text { font-size: 14px; }
+  .card.card-xlong-text .challenge-text { font-size: 12px; line-height: 1.3; }
   .game-dock .btn { font-size: 12px; padding: 8px 6px; }
 }
 

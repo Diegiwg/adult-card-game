@@ -1,4 +1,4 @@
 id: damas-028
-text: "{p1} diz 5 coisas que admira em {p2} em voz alta."
+text: "{p1} diz 5 coisas que admira em {p2}; depois, {p2} tenta repetir todas de memória."
 minPlayers: 2
 contact: []

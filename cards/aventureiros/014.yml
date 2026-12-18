@@ -1,4 +1,4 @@
 id: aventureiros-014
-text: "{p1} faz uma careta de medo ao ver {p2}."
+text: "{p1} finge que {p2} é um monstro gigante e reage com um susto teatral de 10 segundos — grito ou careta, você escolhe."
 minPlayers: 2
 contact: []

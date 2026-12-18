@@ -1,4 +1,4 @@
 id: fetiches-072
-text: "Com {todos} em fila, cada pessoa dá um beijo em {p1} e diz um elogio em voz alta antes de passar a vez."
+text: "Com {todos} em fila, os demais dão um beijo em {p1} e dizem um elogio em voz alta antes de passar a vez; quem não quiser beijar pode só elogiar e {p1} pode passar."
 minPlayers: 10
 contact: {"star":1}

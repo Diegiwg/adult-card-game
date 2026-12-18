@@ -1,4 +1,4 @@
 id: desafiadores-050
-text: "{p1} encerra a rodada com a frase mais engraçada que conseguir."
+text: "{p1} tenta fazer {p2} rir com a frase mais engraçada que conseguir, usando só uma frase e sem fazer caretas."
 minPlayers: 2
 contact: []

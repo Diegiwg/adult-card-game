@@ -1,4 +1,4 @@
 id: explicitos-055
-text: "{p1} e {p2} fodem enquanto {p3} e {p4} fazem o mesmo ao lado, olhando um para o outro; cada dupla escolhe se quer trocar no final."
+text: "Só se todos toparem: {p1} e {p2} fodem enquanto {p3} e {p4} fazem o mesmo ao lado; se as duplas quiserem se olhar, tudo bem, e no final cada dupla escolhe se troca (só se rolar atração) ou para."
 minPlayers: 4
 contact: [[1,2],[3,4]]

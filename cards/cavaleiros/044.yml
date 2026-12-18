@@ -1,4 +1,4 @@
 id: cavaleiros-044
-text: "{p1} segura o ombro de {p2} e olha nos olhos por 15 segundos."
+text: "{p1} pergunta a {p2} se pode segurar o ombro de {p2}; se {p2} topar, segura e olha nos olhos por 15 segundos."
 minPlayers: 2
 contact: [[1,2]]

@@ -1,4 +1,4 @@
 id: picantes-097
 text: "{p1} e {p2} trocam uma frase de flerte sussurrada no ouvido, cada um com 10 segundos, e {p2} escolhe qual foi mais ousada."
 minPlayers: 2
-contact: [[1,2]]
+contact: []

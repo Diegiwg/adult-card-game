@@ -1,5 +1,5 @@
 id: fetiches-084
-text: "{p1} dá um tapa de nível 2 {p2:saco_em} e depois massageia ao redor por 10 segundos; {p2} escolhe se quer o próximo tapa ou para aqui."
+text: "{p1} dá um tapa moderado {p2:saco_em} e depois massageia ao redor por 10 segundos; {p2} escolhe se quer o próximo tapa ou para aqui."
 minPlayers: 2
 contact: [[1,2]]
 roles: {"2":"homem"}

@@ -1,4 +1,4 @@
 id: cavaleiros-025
-text: "{p1} segura a cadeira para {p2} sentar, com cerimônia."
+text: "{p1} anuncia a chegada de {p2} à mesa com voz de cerimônia e puxa uma cadeira imaginária para {p2} sentar."
 minPlayers: 2
 contact: []

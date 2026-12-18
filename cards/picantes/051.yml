@@ -1,4 +1,4 @@
 id: picantes-051
 text: "{p3} dança 15 segundos com {p1} e depois 15 segundos com {p2}, enquanto {p4} faz o papel de jurado e anuncia o melhor passo — sem contato se alguém não quiser."
 minPlayers: 4
-contact: [[1,3],[2,3]]
+contact: []

@@ -1,4 +1,4 @@
 id: romanticos-028
-text: "{p1} pede para {p2} escolher entre um abraço ou um elogio."
+text: "{p1} oferece a {p2} um abraço de 10 segundos ou um elogio caprichado; {p2} escolhe o que prefere."
 minPlayers: 2
-contact: []
+contact: [[1,2]]

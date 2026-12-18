@@ -1,4 +1,4 @@
 id: grupal-sem-limites-024
-text: "Cinco pessoas, duas duplas e uma cadeira: {p1} assiste {p2} foder {p3} enquanto {p4} chupa {p5}; quem terminar primeiro troca com {p1}."
+text: "Cinco pessoas, duas duplas e uma cadeira: {p1} assiste {p2} foder {p3} enquanto {p4} chupa {p5}; a primeira pessoa que gozar troca de lugar com {p1}, se {p1} e o par toparem — e todos podem pausar ou passar."
 minPlayers: 5
-contact: [[2,3],[4,5],{"anyOf":[[1,2],[1,3]]}]
+contact: [[2,3],[4,5],[1,2],[1,3],[1,4],[1,5]]

@@ -1,4 +1,4 @@
 id: desafiadores-037
-text: "{p1} obedece a uma ordem engraçada de {p2} sem reclamar."
+text: "{p2} sugere uma tarefa engraçada e leve para {p1}, que pode cumprir ou dizer \"passo\" na hora."
 minPlayers: 2
 contact: []

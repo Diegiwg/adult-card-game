@@ -1,4 +1,4 @@
 id: explicitos-042
-text: "{p1} fode {p2} de frente por 1 minuto sem tirar os olhos de {p3}; {p2} decide se {p3} pode chegar mais perto."
+text: "Só se todos toparem: {p1} fode {p2} de frente por 1 minuto, olhando para {p3} se {p3} aceitar; {p2} decide se {p3} pode chegar mais perto e qualquer um pode pedir para parar."
 minPlayers: 3
 contact: [[1,2]]

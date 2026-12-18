@@ -1,4 +1,4 @@
 id: damas-024
-text: "{p1} pede a {p2} para fechar os olhos e descreve a cena."
+text: "{p1} pede para {p2} fechar os olhos e descreve um lugar tranquilo e bonito para um encontro; {p2} tenta adivinhar qual é."
 minPlayers: 2
 contact: []

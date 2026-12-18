@@ -1,5 +1,5 @@
 id: fetiches-021
-text: "{p1} tira uma foto ousada (sem mostrar o rosto) e mostra só para {p2}, que pode guardar por 1 minuto e depois apagar se quiser."
+text: "{p1} tira uma foto ousada (sem mostrar o rosto) e mostra só para {p2}, que olha por 1 minuto e apaga na frente de {p1}; {p1} pode pedir para apagar antes."
 minPlayers: 2
 contact: [[1,2]]
 secret: 1

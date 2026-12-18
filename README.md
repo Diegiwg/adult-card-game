@@ -18,7 +18,7 @@ Tudo fica salvo no `localStorage` (`cardgame_players`, `cardgame_gamestate`, `ca
 
 ## Conteúdo
 
-As categorias e a quantidade de cartas são definidas em `cards/` e o build mostra o total atual; o README não fixa números para não ficar desatualizado a cada carta nova.
+As categorias e a quantidade de cartas são definidas em `cards/` e o build mostra o total atual; o README não fixa números para não ficar desatualizado a cada carta nova. A revisão cartas a cartas de 2026 (630 → 679 cartas, 410 ajustes e 49 novas) está resumida em [`docs/revisao-conteudo-2026.md`](docs/revisao-conteudo-2026.md).
 
 - **Clássicos**: Cavaleiros, Damas, Aventureiros, Românticos e Desafiadores.
 - **Picantes 18+**: o deck adulto original.

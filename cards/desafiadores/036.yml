@@ -1,4 +1,4 @@
 id: desafiadores-036
-text: "{p1} faz uma entrevista rápida com {p2} e deve manter a seriedade."
+text: "{p1} entrevista {p2} por 30 segundos como repórter de TV, fazendo as perguntas mais bobas; os dois precisam não rir."
 minPlayers: 2
 contact: []

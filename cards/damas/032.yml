@@ -1,4 +1,4 @@
 id: damas-032
-text: "{p1} faz uma serenata com palmas para {p2}."
+text: "{p1} bate palmas no ritmo e canta um trecho de música para {p2}, como uma serenata improvisada."
 minPlayers: 2
 contact: []

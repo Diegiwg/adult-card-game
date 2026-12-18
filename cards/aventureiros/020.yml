@@ -1,4 +1,4 @@
 id: aventureiros-020
-text: "{p1} faz uma pose de estátua e só pode sair quando {p2} rir."
+text: "{p1} faz uma pose de estátua e fica imóvel por até 30 segundos; {p2} pode tentar fazer {p1} rir com caretas — se conseguir, {p1} sai da pose."
 minPlayers: 2
 contact: []

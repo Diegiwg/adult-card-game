@@ -1,4 +1,4 @@
 id: aventureiros-023
-text: "{p1} tenta pular 10 vezes seguidas sem errar."
+text: "{p1} tenta dar 10 pulinhos seguidos no lugar enquanto {p2} conta em voz alta; se perder o ritmo, recomeça uma vez."
 minPlayers: 2
 contact: []

@@ -1,4 +1,4 @@
 id: desafiadores-023
-text: "{p1} fica em silêncio por 30 segundos, mesmo com {p2} provocando."
+text: "{p1} fica em silêncio por 30 segundos enquanto {p2} conta piadas ruins e faz caretas para tentar arrancar uma risada."
 minPlayers: 2
 contact: []

@@ -1,4 +1,4 @@
 id: desafiadores-017
-text: "{p1} faz um discurso solene de 45 segundos como se fosse juiz."
+text: "{p1} faz um discurso solene de 45 segundos anunciando a sentença de {p2} por um crime bobo inventado, com direito a martelada imaginária."
 minPlayers: 2
 contact: []

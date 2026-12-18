@@ -1,4 +1,4 @@
 id: aventureiros-024
-text: "{p1} faz uma careta de surpresa e pede para {p2} adivinhar o motivo."
+text: "{p1} faz cara de surpresa e diz que acabou de ver algo inacreditável; {p2} tem 3 tentativas para adivinhar o que foi — e {p1} confirma se chegou perto."
 minPlayers: 2
 contact: []

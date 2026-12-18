@@ -1,4 +1,4 @@
 id: grupal-sem-limites-046
-text: "{p1} e {p2} comandam uma fila com {todos}: cada pessoa recebe um oral triplo de três bocas por 20 segundos e, ao sair, escolhe a próxima pessoa."
+text: "{p1} e {p2} organizam uma fila com {todos}, combinada entre a mesa: cada pessoa recebe um oral triplo de três bocas por 20 segundos e, ao sair, convida a próxima pessoa (com o aval dela); quem não quiser pode passar ou só assistir."
 minPlayers: 10
 contact: {"eachNeeds":3}

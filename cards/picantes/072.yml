@@ -1,4 +1,4 @@
 id: picantes-072
-text: "Escolha quem beija quem: {p1} aponta para si ou para {p2} para dar o primeiro beijo. Quem for escolhido só age se a outra pessoa confirmar com um sim na hora."
+text: "Escolha quem beija quem: {p1} decide se quer beijar {p2} ou se prefere receber o beijo. Só vale se quem vai receber confirmar com um 'sim' na hora; se não, os dois riem e seguem."
 minPlayers: 2
 contact: [[1,2]]

@@ -1,4 +1,4 @@
 id: cavaleiros-034
-text: "{p1} tenta adivinhar o pensamento de {p2} em 3 tentativas."
+text: "{p1} tem 3 tentativas para adivinhar qual animal seria o cavalo de {p2} em um torneio; {p2} só pode responder \"sim\" ou \"não\"."
 minPlayers: 2
 contact: []

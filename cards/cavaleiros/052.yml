@@ -1,0 +1,4 @@
+id: cavaleiros-052
+text: "{p1} e {p2} disputam a honra de servir {p3}: cada um tem 10 segundos para propor a missão mais heroica que faria por {p3}, e {p3} escolhe a mais convincente."
+minPlayers: 3
+contact: []

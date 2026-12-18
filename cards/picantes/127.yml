@@ -1,4 +1,4 @@
 id: picantes-127
 text: "{p1} passa 10 segundos sussurrando uma confissão leve para {p2}, enquanto {p3} tenta adivinhar o tema pelo sorriso dos dois."
 minPlayers: 3
-contact: [[1,2]]
+contact: []

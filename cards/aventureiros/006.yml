@@ -1,4 +1,4 @@
 id: aventureiros-006
-text: "{p1} faz uma careta de susto quando {p2} bater palmas."
+text: "{p1} finge estar distraído; quando {p2} bater palmas, dá um pulo de susto exagerado e congela por 5 segundos."
 minPlayers: 2
 contact: []

@@ -1,4 +1,4 @@
 id: desafiadores-038
-text: "{p1} tenta lembrar de 10 coisas que {p2} falou hoje."
+text: "{p1} tenta lembrar de 5 coisas que {p2} disse desde que a partida começou; cada acerto rende um elogio bobo de {p2}."
 minPlayers: 2
 contact: []

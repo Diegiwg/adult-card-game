@@ -1,4 +1,4 @@
 id: aventureiros-033
-text: "{p1} tenta soletrar o nome de {p2} de trás para frente."
+text: "{p1} tenta soletrar o nome de {p2} de trás para frente enquanto {p2} conta até 10; cada erro rende um apelido carinhoso inventado por {p2}."
 minPlayers: 2
 contact: []

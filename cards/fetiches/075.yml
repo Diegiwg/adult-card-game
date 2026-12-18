@@ -1,5 +1,5 @@
 id: fetiches-075
-text: "{p1} usa a palma da mão para dar 5 tapas {p2:saco_em}, aumentando a força a cada tapa; {p2} conta em voz alta."
+text: "{p1} usa a palma da mão para dar até 5 tapas leves {p2:saco_em}, começando bem devagar e aumentando só se {p2} pedir; {p2} conta em voz alta e pode dizer 'chega' ou passar quando quiser."
 minPlayers: 2
 contact: [[1,2]]
 roles: {"2":"homem"}

@@ -1,4 +1,4 @@
 id: grupal-sem-limites-055
-text: "{p1} transa com {p3} e {p2} transa com {p4} enquanto {p5} e {p6} fazem o mesmo ao lado; depois todos trocam de par se quiserem."
+text: "{p1} transa com {p3} e {p2} transa com {p4} enquanto {p5} e {p6} fazem o mesmo ao lado; depois as duplas trocam de lugar, mantendo os mesmos pares, se quiserem — todos podem pausar ou passar."
 minPlayers: 6
 contact: [[1,3],[2,4],[5,6]]

@@ -1,4 +1,4 @@
 id: aventureiros-005
-text: "{p1} canta qualquer música e {p2} decide se é boa ou ruim."
+text: "{p1} canta o trecho de uma música que vier à cabeça e {p2} dá uma nota de 0 a 10 com cara de crítico exigente."
 minPlayers: 2
 contact: []

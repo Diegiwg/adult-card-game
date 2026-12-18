@@ -1,4 +1,4 @@
 id: picantes-018
-text: "{p1} coloca uma gota de chocolate no lábio de {p2} e a beija para tirar; {p2} pode pedir uma segunda gota."
+text: "{p1} só coloca uma gota de chocolate no lábio de {p2} se {p2} topar; se topar, {p1} beija para tirar, e {p2} pode pedir uma segunda gota ou passar."
 minPlayers: 2
 contact: [[1,2]]

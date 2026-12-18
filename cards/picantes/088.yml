@@ -1,4 +1,4 @@
 id: picantes-088
 text: "Escolha quem beija quem: {todos} escrevem um nome do grupo e depositam na caixa. Os papéis só são abertos se formarem um par recíproco, e mesmo assim o beijo depende do sim das duas pessoas envolvidas, na hora."
 minPlayers: 2
-contact: "spread"
+contact: "anypair"

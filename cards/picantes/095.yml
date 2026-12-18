@@ -1,4 +1,4 @@
 id: picantes-095
-text: "Rodada coreografada: {todos} em círculo podem dar um beijo rápido na mão de quem estiver ao lado se as duas pessoas envolvidas concordarem."
+text: "Beijo na roda: {todos} em círculo podem dar um beijo rápido na mão de quem estiver ao lado, um de cada vez, só se as duas pessoas envolvidas concordarem — quem não quiser, dá um aceno."
 minPlayers: 2
-contact: "ring"
+contact: []

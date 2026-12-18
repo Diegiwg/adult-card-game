@@ -1,5 +1,5 @@
 id: damas-006
-text: "{p1} entrega um bilhete imaginário com 3 motivos para amar {p2}."
+text: "{p1} confessa em voz baixa uma coisinha que {p2} faz e que acha muito fofa, explicando o porquê."
 minPlayers: 2
 contact: []
 secret: 1

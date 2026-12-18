@@ -1,4 +1,4 @@
 id: picantes-099
-text: "{p1} venda os olhos de {p2} com um lenço por 30 segundos e descreve três coisas que faria se pudesse; {p2} só responde 'sim', 'não' ou 'talvez'."
+text: "{p1} pergunta a {p2} se pode vendar os olhos de {p2} por 30 segundos; se {p2} topar, explica três coisas leves que faria se pudesse, e {p2} responde 'sim', 'não', 'talvez' ou 'passo' — pode pedir para tirar a venda quando quiser."
 minPlayers: 2
 contact: [[1,2]]

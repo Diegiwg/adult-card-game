@@ -1,4 +1,4 @@
 id: desafiadores-009
-text: "{p1} dança em ritmo oposto ao que {p2} bater palmas."
+text: "{p1} dança em ritmo contrário ao das palmas de {p2} por 20 segundos, sem perder o compasso."
 minPlayers: 2
 contact: []

@@ -7,7 +7,7 @@ window.challenges = [
     "cards": [
       {
         "id": "cavaleiros-001",
-        "text": "{p1} faz uma reverência teatral para {p2} e diz \"minha dama\".",
+        "text": "{p1} faz uma reverência teatral para {p2} e diz \"minha realeza\".",
         "requires": {
           "minPlayers": 2,
           "contact": []
@@ -36,7 +36,7 @@ window.challenges = [
       },
       {
         "id": "cavaleiros-004",
-        "text": "{p1} faz um juramento de cavalheiro a {p2} em 20 segundos.",
+        "text": "{p1} faz um juramento de honra para {p2} em 20 segundos.",
         "requires": {
           "minPlayers": 2,
           "contact": []
@@ -52,7 +52,7 @@ window.challenges = [
       },
       {
         "id": "cavaleiros-006",
-        "text": "{p1} coloca a mão no peito e declara lealdade a {p2}.",
+        "text": "{p1} coloca a mão no próprio peito e declara lealdade a {p2}.",
         "requires": {
           "minPlayers": 2,
           "contact": []
@@ -139,7 +139,7 @@ window.challenges = [
       },
       {
         "id": "cavaleiros-015",
-        "text": "{p1} segura o lenço imaginário de {p2} durante toda a rodada.",
+        "text": "{p1} oferece um lenço imaginário a {p2} para enxugar uma lágrima de novela e mantém a pose dramática por 10 segundos.",
         "requires": {
           "minPlayers": 2,
           "contact": []
@@ -147,7 +147,7 @@ window.challenges = [
       },
       {
         "id": "cavaleiros-016",
-        "text": "{p1} faz uma reverência e pede licença para falar com {p2}.",
+        "text": "{p1} faz uma reverência e pede licença para falar com {p2}; só continua depois que {p2} responder \"pois não\".",
         "requires": {
           "minPlayers": 2,
           "contact": []
@@ -172,7 +172,7 @@ window.challenges = [
       },
       {
         "id": "cavaleiros-019",
-        "text": "{p1} caminha 10 passos com postura real ao lado de {p2}.",
+        "text": "{p1} caminha 10 passos com postura de realeza ao lado de {p2}.",
         "requires": {
           "minPlayers": 2,
           "contact": []
@@ -188,7 +188,7 @@ window.challenges = [
       },
       {
         "id": "cavaleiros-021",
-        "text": "{p1} promete a {p2} um desejo qualquer — e deve cumprir agora.",
+        "text": "{p1} dá a {p2} um vale-desejo leve: {p2} escolhe algo simples e {p1} cumpre agora, podendo trocar por outro se não se sentir à vontade.",
         "requires": {
           "minPlayers": 2,
           "contact": []
@@ -196,7 +196,7 @@ window.challenges = [
       },
       {
         "id": "cavaleiros-022",
-        "text": "{p1} pede conselho a {p2} como se fosse um rei sábio.",
+        "text": "{p1} trata {p2} como realeza sábia, pede um conselho e agradece de joelhos.",
         "requires": {
           "minPlayers": 2,
           "contact": []
@@ -204,7 +204,7 @@ window.challenges = [
       },
       {
         "id": "cavaleiros-023",
-        "text": "{p1} faz uma dança de salão improvisada com {p2}.",
+        "text": "{p1} faz uma dança de salão improvisada com {p2} por 20 segundos.",
         "requires": {
           "minPlayers": 2,
           "contact": [
@@ -217,7 +217,7 @@ window.challenges = [
       },
       {
         "id": "cavaleiros-024",
-        "text": "{p1} declama um poema de amor de 4 linhas para {p2}.",
+        "text": "{p1} declama um poema de amor improvisado de 4 linhas para {p2}.",
         "requires": {
           "minPlayers": 2,
           "contact": []
@@ -225,7 +225,7 @@ window.challenges = [
       },
       {
         "id": "cavaleiros-025",
-        "text": "{p1} segura a cadeira para {p2} sentar, com cerimônia.",
+        "text": "{p1} anuncia a chegada de {p2} à mesa com voz de cerimônia e puxa uma cadeira imaginária para {p2} sentar.",
         "requires": {
           "minPlayers": 2,
           "contact": []
@@ -241,7 +241,7 @@ window.challenges = [
       },
       {
         "id": "cavaleiros-027",
-        "text": "{p1} coloca a mão sobre o coração e jura guardar um segredo de {p2}.",
+        "text": "{p1} coloca a mão no próprio peito e jura guardar em segredo tudo o que {p2} lhe contar.",
         "requires": {
           "minPlayers": 2,
           "contact": []
@@ -257,7 +257,7 @@ window.challenges = [
       },
       {
         "id": "cavaleiros-029",
-        "text": "{p1} faz uma careta de admiração exagerada para {p2}.",
+        "text": "{p1} faz uma careta de admiração exagerada para {p2} e congela nela por 5 segundos.",
         "requires": {
           "minPlayers": 2,
           "contact": []
@@ -265,7 +265,7 @@ window.challenges = [
       },
       {
         "id": "cavaleiros-030",
-        "text": "{p1} pede a {p2} para bater palmas e dança no ritmo.",
+        "text": "{p1} dança como se estivesse em um baile real enquanto {p2} bate palmas e anuncia {p1} como atração principal.",
         "requires": {
           "minPlayers": 2,
           "contact": []
@@ -273,7 +273,7 @@ window.challenges = [
       },
       {
         "id": "cavaleiros-031",
-        "text": "{p1} dá um abraço de 45 segundos em {p2}, sem soltar.",
+        "text": "{p1} pergunta se {p2} aceita um abraço de 20 segundos e, se aceitar, agradece como quem foi salvo de um dragão.",
         "requires": {
           "minPlayers": 2,
           "contact": [
@@ -286,7 +286,7 @@ window.challenges = [
       },
       {
         "id": "cavaleiros-032",
-        "text": "{p1} fala como um rei por 30 segundos, com {p2} como plateia.",
+        "text": "{p1} faz um pronunciamento real de 30 segundos nomeando {p2} como a pessoa mais valente do reino.",
         "requires": {
           "minPlayers": 2,
           "contact": []
@@ -294,7 +294,7 @@ window.challenges = [
       },
       {
         "id": "cavaleiros-033",
-        "text": "{p1} oferece um chá imaginário a {p2} com elegância.",
+        "text": "{p1} serve a {p2} um banquete imaginário, apresentando cada prato com nome pomposo e uma colherada de ar.",
         "requires": {
           "minPlayers": 2,
           "contact": []
@@ -302,7 +302,7 @@ window.challenges = [
       },
       {
         "id": "cavaleiros-034",
-        "text": "{p1} tenta adivinhar o pensamento de {p2} em 3 tentativas.",
+        "text": "{p1} tem 3 tentativas para adivinhar qual animal seria o cavalo de {p2} em um torneio; {p2} só pode responder \"sim\" ou \"não\".",
         "requires": {
           "minPlayers": 2,
           "contact": []
@@ -310,7 +310,7 @@ window.challenges = [
       },
       {
         "id": "cavaleiros-035",
-        "text": "{p1} faz uma mesura completa diante de {p2}.",
+        "text": "{p1} faz uma mesura completa diante de {p2}, contando em voz alta até 3 antes de se levantar.",
         "requires": {
           "minPlayers": 2,
           "contact": []
@@ -318,7 +318,7 @@ window.challenges = [
       },
       {
         "id": "cavaleiros-036",
-        "text": "{p1} elogia o sorriso de {p2} por 20 segundos sem parar.",
+        "text": "{p1} elogia o sorriso de {p2} por 20 segundos sem repetir nenhum elogio.",
         "requires": {
           "minPlayers": 2,
           "contact": []
@@ -326,7 +326,15 @@ window.challenges = [
       },
       {
         "id": "cavaleiros-037",
-        "text": "{p1} dança com {p2} sem música por 30 segundos.",
+        "text": "{p1} monta um cavalo imaginário e faz uma volta triunfal pela sala antes de parar diante de {p2} para um cumprimento de 10 segundos.",
+        "requires": {
+          "minPlayers": 2,
+          "contact": []
+        }
+      },
+      {
+        "id": "cavaleiros-038",
+        "text": "{p1} jura lealdade a {p2} até o fim da rodada e sela o acordo com um aperto de mão solene.",
         "requires": {
           "minPlayers": 2,
           "contact": [
@@ -338,16 +346,8 @@ window.challenges = [
         }
       },
       {
-        "id": "cavaleiros-038",
-        "text": "{p1} faz uma promessa solene de nunca abandonar {p2} na rodada.",
-        "requires": {
-          "minPlayers": 2,
-          "contact": []
-        }
-      },
-      {
         "id": "cavaleiros-039",
-        "text": "{p1} escreve no ar o nome de {p2} com o dedo.",
+        "text": "{p1} desenha no ar um escudo imaginário para {p2} e explica contra quais perigos ele protege.",
         "requires": {
           "minPlayers": 2,
           "contact": []
@@ -355,7 +355,7 @@ window.challenges = [
       },
       {
         "id": "cavaleiros-040",
-        "text": "{p1} faz uma pose de príncipe e pede um beijo na mão de {p2}.",
+        "text": "{p1} faz uma pose de realeza e pede licença para dar um beijo cerimonioso na mão de {p2}.",
         "requires": {
           "minPlayers": 2,
           "contact": [
@@ -376,7 +376,7 @@ window.challenges = [
       },
       {
         "id": "cavaleiros-042",
-        "text": "{p1} faz carinho no cabelo de {p2} por 10 segundos.",
+        "text": "{p1} pergunta se {p2} permite e faz um carinho de 10 segundos no cabelo de {p2}, ajeitando-o como se fosse uma coroa.",
         "requires": {
           "minPlayers": 2,
           "contact": [
@@ -389,7 +389,7 @@ window.challenges = [
       },
       {
         "id": "cavaleiros-043",
-        "text": "{p1} diz \"por favor\" e \"obrigado\" a {p2} em todas as frases por 30s.",
+        "text": "{p1} conversa com {p2} por 30 segundos e inclui \"por favor\" e \"obrigado(a)\" em todas as frases.",
         "requires": {
           "minPlayers": 2,
           "contact": []
@@ -397,7 +397,7 @@ window.challenges = [
       },
       {
         "id": "cavaleiros-044",
-        "text": "{p1} segura o ombro de {p2} e olha nos olhos por 15 segundos.",
+        "text": "{p1} pergunta a {p2} se pode segurar o ombro de {p2}; se {p2} topar, segura e olha nos olhos por 15 segundos.",
         "requires": {
           "minPlayers": 2,
           "contact": [
@@ -410,7 +410,7 @@ window.challenges = [
       },
       {
         "id": "cavaleiros-045",
-        "text": "{p1} faz uma careta de \"estou apaixonado\" para {p2}.",
+        "text": "{p1} faz uma careta de quem levou uma flechada de Cupido e congela por 5 segundos.",
         "requires": {
           "minPlayers": 2,
           "contact": []
@@ -418,7 +418,7 @@ window.challenges = [
       },
       {
         "id": "cavaleiros-046",
-        "text": "{p1} improvisa um juramento engraçado a {p2}.",
+        "text": "{p1} improvisa um juramento engraçado para {p2}, começando com \"Eu, {p1}, juro solenemente que...\".",
         "requires": {
           "minPlayers": 2,
           "contact": []
@@ -447,7 +447,7 @@ window.challenges = [
       },
       {
         "id": "cavaleiros-049",
-        "text": "{p1} faz um elogio a {p2} usando apenas uma palavra por vez.",
+        "text": "{p1} faz um elogio a {p2} em câmera lenta, uma palavra por vez, como se estivesse sem sinal de internet.",
         "requires": {
           "minPlayers": 2,
           "contact": []
@@ -458,6 +458,47 @@ window.challenges = [
         "text": "{p1} agradece a {p2} por existir, com voz empolgada.",
         "requires": {
           "minPlayers": 2,
+          "contact": []
+        }
+      },
+      {
+        "id": "cavaleiros-051",
+        "text": "{p1} entrega uma espada imaginária a {p2} e explica em 20 segundos por que {p2} merece empunhá-la.",
+        "requires": {
+          "minPlayers": 2,
+          "contact": []
+        }
+      },
+      {
+        "id": "cavaleiros-052",
+        "text": "{p1} e {p2} disputam a honra de servir {p3}: cada um tem 10 segundos para propor a missão mais heroica que faria por {p3}, e {p3} escolhe a mais convincente.",
+        "requires": {
+          "minPlayers": 3,
+          "contact": []
+        }
+      },
+      {
+        "id": "cavaleiros-053",
+        "text": "{p1} finge ajudar {p2} a vestir uma armadura imaginária, deixa uma peça cair e pede desculpas como se fosse um desastre real.",
+        "requires": {
+          "minPlayers": 2,
+          "contact": []
+        }
+      },
+      {
+        "id": "cavaleiros-054",
+        "text": "{p1} recebe uma missão secreta: durante os próximos 30 segundos, responda a tudo que {p2} disser com uma reverência e a palavra \"excelência\".",
+        "requires": {
+          "minPlayers": 2,
+          "contact": [],
+          "secret": 1
+        }
+      },
+      {
+        "id": "cavaleiros-055",
+        "text": "{todos} formam uma corte real: cada pessoa inventa um título ridículo para quem está à direita e entrega com uma reverência cerimoniosa.",
+        "requires": {
+          "minPlayers": 3,
           "contact": []
         }
       }
@@ -490,7 +531,7 @@ window.challenges = [
       },
       {
         "id": "damas-003",
-        "text": "{p1} faz um sorriso sedutor por 5 segundos para {p2}.",
+        "text": "{p1} dá um sorriso sedutor para {p2} por 5 segundos.",
         "requires": {
           "minPlayers": 2,
           "contact": []
@@ -511,7 +552,7 @@ window.challenges = [
       },
       {
         "id": "damas-005",
-        "text": "{p1} faz uma careta de amor exagerada em direção a {p2}.",
+        "text": "{p1} faz uma careta exagerada de amor, como num desenho animado, para {p2}.",
         "requires": {
           "minPlayers": 2,
           "contact": []
@@ -519,7 +560,7 @@ window.challenges = [
       },
       {
         "id": "damas-006",
-        "text": "{p1} entrega um bilhete imaginário com 3 motivos para amar {p2}.",
+        "text": "{p1} confessa em voz baixa uma coisinha que {p2} faz e que acha muito fofa, explicando o porquê.",
         "requires": {
           "minPlayers": 2,
           "contact": [],
@@ -536,7 +577,7 @@ window.challenges = [
       },
       {
         "id": "damas-008",
-        "text": "{p1} faz um discurso romântico de 45 segundos só para {p2}.",
+        "text": "{p1} faz um discurso romântico de 45 segundos para {p2} sem usar a palavra \"amor\".",
         "requires": {
           "minPlayers": 2,
           "contact": []
@@ -565,7 +606,7 @@ window.challenges = [
       },
       {
         "id": "damas-011",
-        "text": "{p1} sussurra uma frase carinhosa no ouvido de {p2}.",
+        "text": "{p1} sussurra no ouvido de {p2} uma coisa boba que sempre quis dizer e pede segredo.",
         "requires": {
           "minPlayers": 2,
           "contact": []
@@ -586,7 +627,7 @@ window.challenges = [
       },
       {
         "id": "damas-013",
-        "text": "{p1} elogia o olhar de {p2} por 20 segundos sem respirar fundo.",
+        "text": "{p1} elogia o olhar de {p2} por 20 segundos sem piscar.",
         "requires": {
           "minPlayers": 2,
           "contact": []
@@ -594,7 +635,7 @@ window.challenges = [
       },
       {
         "id": "damas-014",
-        "text": "{p1} desenha um coração no ar com o dedo olhando para {p2}.",
+        "text": "{p1} desenha um coração no ar com o dedo, olhando para {p2}.",
         "requires": {
           "minPlayers": 2,
           "contact": []
@@ -615,7 +656,7 @@ window.challenges = [
       },
       {
         "id": "damas-016",
-        "text": "{p1} dá um beijo na bochecha de {p2} e diz obrigado(a).",
+        "text": "{p1} dá um beijo na bochecha de {p2} e diz \"muito obrigado\" ou \"muito obrigada\", como preferir.",
         "requires": {
           "minPlayers": 2,
           "contact": [
@@ -649,7 +690,7 @@ window.challenges = [
       },
       {
         "id": "damas-019",
-        "text": "{p1} faz uma pose de estátua romântica por 20 segundos.",
+        "text": "{p1} faz uma pose de estátua com cara de quem está apaixonado para {p2} por 20 segundos, sem rir.",
         "requires": {
           "minPlayers": 2,
           "contact": []
@@ -686,7 +727,7 @@ window.challenges = [
       },
       {
         "id": "damas-023",
-        "text": "{p1} faz uma reverência de cavalheiro, mas trocando os papéis com {p2}.",
+        "text": "{p1} e {p2} trocam uma reverência de baile, cada um imitando o jeito exagerado do outro.",
         "requires": {
           "minPlayers": 2,
           "contact": []
@@ -694,7 +735,7 @@ window.challenges = [
       },
       {
         "id": "damas-024",
-        "text": "{p1} pede a {p2} para fechar os olhos e descreve a cena.",
+        "text": "{p1} pede para {p2} fechar os olhos e descreve um lugar tranquilo e bonito para um encontro; {p2} tenta adivinhar qual é.",
         "requires": {
           "minPlayers": 2,
           "contact": []
@@ -710,7 +751,7 @@ window.challenges = [
       },
       {
         "id": "damas-026",
-        "text": "{p1} faz uma careta fofa e segura por 5 segundos.",
+        "text": "{p1} faz uma careta fofa para {p2} e mantém a careta por 5 segundos, sem rir.",
         "requires": {
           "minPlayers": 2,
           "contact": []
@@ -718,7 +759,7 @@ window.challenges = [
       },
       {
         "id": "damas-027",
-        "text": "{p1} segura a mão de {p2} e a leva ao coração.",
+        "text": "{p1} segura a mão de {p2} e a leva até o próprio peito.",
         "requires": {
           "minPlayers": 2,
           "contact": [
@@ -731,7 +772,7 @@ window.challenges = [
       },
       {
         "id": "damas-028",
-        "text": "{p1} diz 5 coisas que admira em {p2} em voz alta.",
+        "text": "{p1} diz 5 coisas que admira em {p2}; depois, {p2} tenta repetir todas de memória.",
         "requires": {
           "minPlayers": 2,
           "contact": []
@@ -739,7 +780,7 @@ window.challenges = [
       },
       {
         "id": "damas-029",
-        "text": "{p1} faz um \"chá romântico\" imaginário para {p2}.",
+        "text": "{p1} serve um chá romântico imaginário para {p2}, com direito a xícara, torradinha e declaração.",
         "requires": {
           "minPlayers": 2,
           "contact": []
@@ -773,7 +814,7 @@ window.challenges = [
       },
       {
         "id": "damas-032",
-        "text": "{p1} faz uma serenata com palmas para {p2}.",
+        "text": "{p1} bate palmas no ritmo e canta um trecho de música para {p2}, como uma serenata improvisada.",
         "requires": {
           "minPlayers": 2,
           "contact": []
@@ -797,7 +838,7 @@ window.challenges = [
       },
       {
         "id": "damas-035",
-        "text": "{p1} faz carinho nas costas da mão de {p2} por 20 segundos.",
+        "text": "{p1} faz um carinho leve nas costas da mão de {p2} enquanto elogia algo que reparou em {p2}.",
         "requires": {
           "minPlayers": 2,
           "contact": [
@@ -810,7 +851,7 @@ window.challenges = [
       },
       {
         "id": "damas-036",
-        "text": "{p1} elogia o estilo de {p2} com um exemplo concreto.",
+        "text": "{p1} elogia o estilo de {p2} e cita uma roupa ou acessório que combina com a pessoa.",
         "requires": {
           "minPlayers": 2,
           "contact": []
@@ -818,7 +859,7 @@ window.challenges = [
       },
       {
         "id": "damas-037",
-        "text": "{p1} pede para {p2} sorrir e então sorri de volta por 10s.",
+        "text": "{p1} pede para {p2} sorrir e retribui o sorriso por 10 segundos.",
         "requires": {
           "minPlayers": 2,
           "contact": []
@@ -826,7 +867,7 @@ window.challenges = [
       },
       {
         "id": "damas-038",
-        "text": "{p1} faz uma promessa carinhosa a {p2} para a próxima rodada.",
+        "text": "{p1} faz uma promessa carinhosa a {p2} e se compromete a cumpri-la até a próxima rodada.",
         "requires": {
           "minPlayers": 2,
           "contact": []
@@ -842,7 +883,7 @@ window.challenges = [
       },
       {
         "id": "damas-040",
-        "text": "{p1} esconde o rosto nas mãos e revela devagar para {p2}.",
+        "text": "{p1} esconde o rosto nas mãos e depois espia {p2} devagar, com cara de vergonha.",
         "requires": {
           "minPlayers": 2,
           "contact": []
@@ -850,7 +891,7 @@ window.challenges = [
       },
       {
         "id": "damas-041",
-        "text": "{p1} agradece em voz alta algo que {p2} fez hoje.",
+        "text": "{p1} agradece a {p2} em voz alta por algo que {p2} fez por você recentemente.",
         "requires": {
           "minPlayers": 2,
           "contact": [],
@@ -859,7 +900,7 @@ window.challenges = [
       },
       {
         "id": "damas-042",
-        "text": "{p1} faz uma massagem de 30 segundos nos dedos de {p2}.",
+        "text": "{p1} faz uma massagem leve com as pontas dos dedos nas têmporas de {p2} por 30 segundos.",
         "requires": {
           "minPlayers": 2,
           "contact": [
@@ -880,7 +921,7 @@ window.challenges = [
       },
       {
         "id": "damas-044",
-        "text": "{p1} segura a cadeira de {p2} e ajuda a sentar com elegância.",
+        "text": "{p1} ergue um copo imaginário e faz um brinde em voz alta dedicando uma palavra carinhosa a {p2}.",
         "requires": {
           "minPlayers": 2,
           "contact": []
@@ -904,7 +945,7 @@ window.challenges = [
       },
       {
         "id": "damas-047",
-        "text": "{p1} entrega uma rosa imaginária a {p2} com uma frase.",
+        "text": "{p1} entrega uma rosa imaginária a {p2} com uma frase de efeito bem caprichada.",
         "requires": {
           "minPlayers": 2,
           "contact": []
@@ -912,7 +953,7 @@ window.challenges = [
       },
       {
         "id": "damas-048",
-        "text": "{p1} faz uma careta de timidez quando {p2} olhar.",
+        "text": "{p1} olha para {p2} e faz uma careta de timidez, como quem ficou sem graça.",
         "requires": {
           "minPlayers": 2,
           "contact": []
@@ -920,7 +961,7 @@ window.challenges = [
       },
       {
         "id": "damas-049",
-        "text": "{p1} abraça {p2} por trás por 10 segundos, com cuidado.",
+        "text": "{p1} pergunta se pode abraçar {p2} por trás e, se {p2} topar, segura por 10 segundos, com cuidado.",
         "requires": {
           "minPlayers": 2,
           "contact": [
@@ -938,6 +979,60 @@ window.challenges = [
           "minPlayers": 2,
           "contact": []
         }
+      },
+      {
+        "id": "damas-051",
+        "text": "{p1} faz um elogio sincero para {p2}, {p2} faz um elogio sincero para {p3} e {p3} fecha elogiando {p1} com uma palavra que defina o trio.",
+        "requires": {
+          "minPlayers": 3,
+          "contact": []
+        }
+      },
+      {
+        "id": "damas-052",
+        "text": "{p1} estende o dedo mindinho para {p2} e os dois fecham uma promessa carinhosa para cumprir até a próxima rodada.",
+        "requires": {
+          "minPlayers": 2,
+          "contact": [
+            [
+              1,
+              2
+            ]
+          ]
+        }
+      },
+      {
+        "id": "damas-053",
+        "text": "{p1} escolhe uma música que lembra {p2} e explica em uma frase por que ela combina com a pessoa; {p2} pode cantar um trechinho se quiser.",
+        "requires": {
+          "minPlayers": 2,
+          "contact": []
+        }
+      },
+      {
+        "id": "damas-054",
+        "text": "{p1} monta um cardápio romântico imaginário para {p2}: entrada, prato principal e sobremesa, cada um com um gesto carinhoso.",
+        "requires": {
+          "minPlayers": 2,
+          "contact": []
+        }
+      },
+      {
+        "id": "damas-055",
+        "text": "{p1} escolhe uma pessoa da mesa e guarda um elogio para dizer a ela no momento mais dramático da próxima rodada.",
+        "requires": {
+          "minPlayers": 2,
+          "contact": [],
+          "secret": 1
+        }
+      },
+      {
+        "id": "damas-056",
+        "text": "{todos} inventam juntos um final de novela romântica: cada pessoa acrescenta uma frase, na ordem da mesa.",
+        "requires": {
+          "minPlayers": 2,
+          "contact": []
+        }
       }
     ]
   },
@@ -947,7 +1042,7 @@ window.challenges = [
     "cards": [
       {
         "id": "aventureiros-001",
-        "text": "{p1} conta até 20 em voz alta e fala a primeira coisa que lembrou de {p2}.",
+        "text": "{p1} conta até 20 em voz alta enquanto {p2} escolhe um tema aleatório; ao chegar em 20, {p1} elogia {p2} usando esse tema.",
         "requires": {
           "minPlayers": 2,
           "contact": []
@@ -955,7 +1050,7 @@ window.challenges = [
       },
       {
         "id": "aventureiros-002",
-        "text": "{p1} fica em pé sobre uma perna enquanto {p2} conta até 30.",
+        "text": "{p1} tenta equilibrar-se em uma perna só enquanto {p2} conta até 30 — se cansar, pode trocar de perna.",
         "requires": {
           "minPlayers": 2,
           "contact": []
@@ -963,7 +1058,7 @@ window.challenges = [
       },
       {
         "id": "aventureiros-003",
-        "text": "{p1} faz um discurso solene de 45 segundos como se fosse rei.",
+        "text": "{p1} faz um discurso solene de 30 segundos como se tivesse acabado de assumir o trono e convida {p2} para ser a nova pessoa de confiança do reino.",
         "requires": {
           "minPlayers": 2,
           "contact": []
@@ -971,7 +1066,7 @@ window.challenges = [
       },
       {
         "id": "aventureiros-004",
-        "text": "{p1} tenta adivinhar o que {p2} está pensando em 3 tentativas.",
+        "text": "{p2} pensa em um objeto ou pessoa e {p1} tenta adivinhar em 3 tentativas, fazendo perguntas de \"sim\" ou \"não\".",
         "requires": {
           "minPlayers": 2,
           "contact": []
@@ -979,7 +1074,7 @@ window.challenges = [
       },
       {
         "id": "aventureiros-005",
-        "text": "{p1} canta qualquer música e {p2} decide se é boa ou ruim.",
+        "text": "{p1} canta o trecho de uma música que vier à cabeça e {p2} dá uma nota de 0 a 10 com cara de crítico exigente.",
         "requires": {
           "minPlayers": 2,
           "contact": []
@@ -987,7 +1082,7 @@ window.challenges = [
       },
       {
         "id": "aventureiros-006",
-        "text": "{p1} faz uma careta de susto quando {p2} bater palmas.",
+        "text": "{p1} finge estar distraído; quando {p2} bater palmas, dá um pulo de susto exagerado e congela por 5 segundos.",
         "requires": {
           "minPlayers": 2,
           "contact": []
@@ -995,7 +1090,7 @@ window.challenges = [
       },
       {
         "id": "aventureiros-007",
-        "text": "{p1} obedece 3 pedidos de {p2} com os olhos fechados.",
+        "text": "{p1} atende a 3 pedidos simples e engraçados de {p2} — só gestos, caretas ou sons, sem sair do lugar — com os olhos fechados; pode passar se achar estranho.",
         "requires": {
           "minPlayers": 2,
           "contact": []
@@ -1003,7 +1098,7 @@ window.challenges = [
       },
       {
         "id": "aventureiros-008",
-        "text": "{p1} fala somente em onomatopeias por 30 segundos.",
+        "text": "{p2} faz perguntas rápidas e {p1} responde só com onomatopeias por 30 segundos — sem usar palavras de verdade.",
         "requires": {
           "minPlayers": 2,
           "contact": []
@@ -1011,7 +1106,7 @@ window.challenges = [
       },
       {
         "id": "aventureiros-009",
-        "text": "{p1} faz uma pose de super-herói por 20 segundos sem rir.",
+        "text": "{p1} faz uma pose de super-herói por 20 segundos sem rir, enquanto {p2} inventa o nome e o poder do super-herói.",
         "requires": {
           "minPlayers": 2,
           "contact": []
@@ -1019,7 +1114,7 @@ window.challenges = [
       },
       {
         "id": "aventureiros-010",
-        "text": "{p1} tenta fazer 10 flexões sem parar enquanto {p2} conta.",
+        "text": "{p1} tenta fazer 10 flexões (ou 10 apoios na parede, como preferir) enquanto {p2} conta em voz alta como locutor de campeonato.",
         "requires": {
           "minPlayers": 2,
           "contact": []
@@ -1027,7 +1122,7 @@ window.challenges = [
       },
       {
         "id": "aventureiros-011",
-        "text": "{p1} dança ao som da música que {p2} cantarolar.",
+        "text": "{p1} dança no ritmo da música que {p2} cantarolar — e precisa acompanhar quando {p2} mudar o ritmo.",
         "requires": {
           "minPlayers": 2,
           "contact": []
@@ -1043,7 +1138,7 @@ window.challenges = [
       },
       {
         "id": "aventureiros-013",
-        "text": "{p1} caminha em linha reta com os olhos fechados até {p2} dizer pare.",
+        "text": "{p1} dá 5 passos lentos em linha reta com os olhos fechados em um espaço livre, com {p2} por perto para avisar \"pare\" se houver algo no caminho.",
         "requires": {
           "minPlayers": 2,
           "contact": []
@@ -1051,7 +1146,7 @@ window.challenges = [
       },
       {
         "id": "aventureiros-014",
-        "text": "{p1} faz uma careta de medo ao ver {p2}.",
+        "text": "{p1} finge que {p2} é um monstro gigante e reage com um susto teatral de 10 segundos — grito ou careta, você escolhe.",
         "requires": {
           "minPlayers": 2,
           "contact": []
@@ -1059,7 +1154,7 @@ window.challenges = [
       },
       {
         "id": "aventureiros-015",
-        "text": "{p1} balança o corpo em um ritmo diferente do que {p2} escolher.",
+        "text": "{p1} inventa uma coreografia de 3 movimentos e ensina a {p2} em 20 segundos; no final, os dois apresentam juntos como se fossem um show.",
         "requires": {
           "minPlayers": 2,
           "contact": []
@@ -1083,7 +1178,7 @@ window.challenges = [
       },
       {
         "id": "aventureiros-018",
-        "text": "{p1} descreve uma aventura imaginária com {p2} como herói.",
+        "text": "{p1} descreve uma aventura imaginária de 30 segundos com {p2} como protagonista — e inclui um objeto escolhido por {p2} no meio da história.",
         "requires": {
           "minPlayers": 2,
           "contact": [],
@@ -1092,7 +1187,7 @@ window.challenges = [
       },
       {
         "id": "aventureiros-019",
-        "text": "{p1} finge que é um robô e obedece {p2} em voz mecanizada.",
+        "text": "{p1} finge que é um robô e cumpre 3 ordens simples de {p2} — gestos, poses ou sons, sem sair do lugar — em voz mecanizada; pode passar quando quiser.",
         "requires": {
           "minPlayers": 2,
           "contact": []
@@ -1100,7 +1195,7 @@ window.challenges = [
       },
       {
         "id": "aventureiros-020",
-        "text": "{p1} faz uma pose de estátua e só pode sair quando {p2} rir.",
+        "text": "{p1} faz uma pose de estátua e fica imóvel por até 30 segundos; {p2} pode tentar fazer {p1} rir com caretas — se conseguir, {p1} sai da pose.",
         "requires": {
           "minPlayers": 2,
           "contact": []
@@ -1124,7 +1219,7 @@ window.challenges = [
       },
       {
         "id": "aventureiros-023",
-        "text": "{p1} tenta pular 10 vezes seguidas sem errar.",
+        "text": "{p1} tenta dar 10 pulinhos seguidos no lugar enquanto {p2} conta em voz alta; se perder o ritmo, recomeça uma vez.",
         "requires": {
           "minPlayers": 2,
           "contact": []
@@ -1132,7 +1227,7 @@ window.challenges = [
       },
       {
         "id": "aventureiros-024",
-        "text": "{p1} faz uma careta de surpresa e pede para {p2} adivinhar o motivo.",
+        "text": "{p1} faz cara de surpresa e diz que acabou de ver algo inacreditável; {p2} tem 3 tentativas para adivinhar o que foi — e {p1} confirma se chegou perto.",
         "requires": {
           "minPlayers": 2,
           "contact": []
@@ -1140,7 +1235,7 @@ window.challenges = [
       },
       {
         "id": "aventureiros-025",
-        "text": "{p1} anda de costas 5 passos seguindo as instruções de {p2}.",
+        "text": "{p1} dá 5 passos lentos de costas em um espaço livre enquanto {p2} orienta o caminho e avisa se tiver algo por perto.",
         "requires": {
           "minPlayers": 2,
           "contact": []
@@ -1156,7 +1251,7 @@ window.challenges = [
       },
       {
         "id": "aventureiros-027",
-        "text": "{p1} imita a voz de {p2} por 20 segundos, com permissão.",
+        "text": "{p1} pede permissão a {p2} e imita a voz de {p2} por 20 segundos — {p2} pode escolher uma frase para {p1} repetir.",
         "requires": {
           "minPlayers": 2,
           "contact": []
@@ -1164,7 +1259,7 @@ window.challenges = [
       },
       {
         "id": "aventureiros-028",
-        "text": "{p1} conta uma história de \"era uma vez\" envolvendo {p2}.",
+        "text": "{p1} conta em 30 segundos uma história que começa com \"era uma vez\" e tem {p2} como personagem principal — mas precisa terminar com \"e viveram felizes para sempre\".",
         "requires": {
           "minPlayers": 2,
           "contact": []
@@ -1172,7 +1267,7 @@ window.challenges = [
       },
       {
         "id": "aventureiros-029",
-        "text": "{p1} tenta equilibrar um objeto imaginário na cabeça por 15s.",
+        "text": "{p1} tenta equilibrar na cabeça um objeto imaginário escolhido por {p2} por 15 segundos — sem deixar cair no chão de mentira.",
         "requires": {
           "minPlayers": 2,
           "contact": []
@@ -1180,7 +1275,7 @@ window.challenges = [
       },
       {
         "id": "aventureiros-030",
-        "text": "{p1} faz uma dança de 20 segundos sem tirar os pés do lugar.",
+        "text": "{p1} dubla uma cena imaginária de 20 segundos que {p2} descreve, inventando uma voz diferente para cada personagem.",
         "requires": {
           "minPlayers": 2,
           "contact": []
@@ -1188,7 +1283,7 @@ window.challenges = [
       },
       {
         "id": "aventureiros-031",
-        "text": "{p1} descreve o que faria se fosse o dia mais engraçado do ano.",
+        "text": "{p1} conta a {p2} como seria o dia mais engraçado do ano, começando pelo momento em que acorda — em 30 segundos.",
         "requires": {
           "minPlayers": 2,
           "contact": []
@@ -1196,7 +1291,7 @@ window.challenges = [
       },
       {
         "id": "aventureiros-032",
-        "text": "{p1} pede 3 conselhos engraçados a {p2} e deve seguir um.",
+        "text": "{p1} pede 3 conselhos engraçados e leves a {p2} e segue um — só se topar; se nenhum rolar, vale inventar um elogio para {p2}.",
         "requires": {
           "minPlayers": 2,
           "contact": []
@@ -1204,7 +1299,7 @@ window.challenges = [
       },
       {
         "id": "aventureiros-033",
-        "text": "{p1} tenta soletrar o nome de {p2} de trás para frente.",
+        "text": "{p1} tenta soletrar o nome de {p2} de trás para frente enquanto {p2} conta até 10; cada erro rende um apelido carinhoso inventado por {p2}.",
         "requires": {
           "minPlayers": 2,
           "contact": []
@@ -1212,7 +1307,7 @@ window.challenges = [
       },
       {
         "id": "aventureiros-034",
-        "text": "{p1} faz uma careta de \"eu sei tudo\" e explica nada.",
+        "text": "{p1} faz cara de quem sabe tudo e explica, com muita segurança, um assunto completamente sem sentido escolhido por {p2} — em 20 segundos.",
         "requires": {
           "minPlayers": 2,
           "contact": []
@@ -1228,7 +1323,7 @@ window.challenges = [
       },
       {
         "id": "aventureiros-036",
-        "text": "{p1} fica em silêncio por 20 segundos, mesmo se {p2} gritar.",
+        "text": "{p1} fica em silêncio por 20 segundos enquanto {p2} tenta fazer {p1} rir com caretas e sons — sem tocar nem gritar; se aguentar firme, ganha um aplauso dramático de {p2}.",
         "requires": {
           "minPlayers": 2,
           "contact": [],
@@ -1245,7 +1340,7 @@ window.challenges = [
       },
       {
         "id": "aventureiros-038",
-        "text": "{p1} simula uma entrevista com {p2} por 30 segundos.",
+        "text": "{p1} entrevista {p2} por 30 segundos como se {p2} fosse uma celebridade recém-chegada de uma expedição espacial.",
         "requires": {
           "minPlayers": 2,
           "contact": []
@@ -1253,7 +1348,7 @@ window.challenges = [
       },
       {
         "id": "aventureiros-039",
-        "text": "{p1} corre no lugar por 15 segundos e depois fala normal.",
+        "text": "{p1} corre no lugar por 15 segundos (ou marcha no ritmo, como preferir) e depois responde a uma pergunta de {p2} como se não estivesse ofegante.",
         "requires": {
           "minPlayers": 2,
           "contact": []
@@ -1261,7 +1356,7 @@ window.challenges = [
       },
       {
         "id": "aventureiros-040",
-        "text": "{p1} faz uma pose de detetive e investiga {p2}.",
+        "text": "{p1} faz uma pose de detetive e interroga {p2} com 3 perguntas para descobrir um \"crime\" imaginário — {p2} pode responder o que quiser.",
         "requires": {
           "minPlayers": 2,
           "contact": []
@@ -1301,7 +1396,7 @@ window.challenges = [
       },
       {
         "id": "aventureiros-045",
-        "text": "{p1} conta uma piada e, se ninguém rir, deve contar outra.",
+        "text": "{p1} conta uma piada; se ninguém rir, ganha uma segunda tentativa com outra piada — e depois {p2} aplaude por educação, de qualquer jeito.",
         "requires": {
           "minPlayers": 2,
           "contact": []
@@ -1309,7 +1404,7 @@ window.challenges = [
       },
       {
         "id": "aventureiros-046",
-        "text": "{p1} finge que está em um filme de ação com {p2}.",
+        "text": "{p1} narra e encena uma cena de filme de ação de 20 segundos com {p2} na mesma equipe — vale explosão imaginária e fuga em câmera lenta.",
         "requires": {
           "minPlayers": 2,
           "contact": []
@@ -1317,7 +1412,7 @@ window.challenges = [
       },
       {
         "id": "aventureiros-047",
-        "text": "{p1} faz 10 agachamentos enquanto {p2} faz a contagem.",
+        "text": "{p1} faz 10 agachamentos (ou 10 elevações de joelho, como preferir) enquanto {p2} conta em voz alta como narrador de campeonato.",
         "requires": {
           "minPlayers": 2,
           "contact": []
@@ -1325,7 +1420,7 @@ window.challenges = [
       },
       {
         "id": "aventureiros-048",
-        "text": "{p1} pede a {p2} para escolher entre 3 desafios e faz um deles.",
+        "text": "{p1} propõe 3 tarefas leves e engraçadas para {p2} — como um som, uma pose e uma imitação — e faz a que {p2} escolher.",
         "requires": {
           "minPlayers": 2,
           "contact": []
@@ -1341,7 +1436,47 @@ window.challenges = [
       },
       {
         "id": "aventureiros-050",
-        "text": "{p1} faz uma careta de vitória e comemora como se tivesse ganho.",
+        "text": "{p2} inventa um campeonato absurdamente específico e {p1} comemora como se tivesse vencido — com direito a careta de vitória e discurso de 10 segundos.",
+        "requires": {
+          "minPlayers": 2,
+          "contact": []
+        }
+      },
+      {
+        "id": "aventureiros-051",
+        "text": "{p1} e {p2} disputam um cabo de guerra imaginário em câmera lenta por 15 segundos, cada um puxando uma corda invisível do seu lugar; no final, {p2} anuncia quem venceu e a vitória vale uma comemoração dramática.",
+        "requires": {
+          "minPlayers": 2,
+          "contact": []
+        }
+      },
+      {
+        "id": "aventureiros-052",
+        "text": "{p2} escolhe um animal e {p1} inventa o nome científico, o hábitat e um talento secreto para ele, apresentando como se fosse uma descoberta revolucionária.",
+        "requires": {
+          "minPlayers": 2,
+          "contact": []
+        }
+      },
+      {
+        "id": "aventureiros-053",
+        "text": "{p1} inventa uma invenção maluca em 15 segundos e tenta vendê-la a {p2} no estilo de anúncio de TV; {p2} decide se compra e explica o porquê.",
+        "requires": {
+          "minPlayers": 2,
+          "contact": []
+        }
+      },
+      {
+        "id": "aventureiros-054",
+        "text": "{p1} narra uma missão de resgate em 30 segundos; {p2} é quem salva o dia e {p3} inventa um obstáculo novo a cada 10 segundos — o final feliz fica por conta de {p2}.",
+        "requires": {
+          "minPlayers": 3,
+          "contact": []
+        }
+      },
+      {
+        "id": "aventureiros-055",
+        "text": "{p1} inventa um feriado novo em 15 segundos — com nome, motivo e comemoração — e tenta convencer {p2} a celebrar; {p2} só aceita se a comemoração for divertida.",
         "requires": {
           "minPlayers": 2,
           "contact": []
@@ -1355,7 +1490,7 @@ window.challenges = [
     "cards": [
       {
         "id": "romanticos-001",
-        "text": "{p1} sussurra uma frase romântica no ouvido de {p2}.",
+        "text": "{p1} sussurra no ouvido de {p2} a frase de filme romântico mais cafona que conseguir.",
         "requires": {
           "minPlayers": 2,
           "contact": []
@@ -1405,7 +1540,7 @@ window.challenges = [
       },
       {
         "id": "romanticos-006",
-        "text": "{p1} faz um beijo de 30 segundos na mão de {p2}.",
+        "text": "{p1} beija a mão de {p2} com carinho por 30 segundos, sem pressa.",
         "requires": {
           "minPlayers": 2,
           "contact": [
@@ -1418,7 +1553,7 @@ window.challenges = [
       },
       {
         "id": "romanticos-007",
-        "text": "{p1} entrega um bilhete com 3 motivos para amar {p2}.",
+        "text": "{p1} lista 3 motivos para amar {p2} como se estivesse escrevendo um roteiro de cinema, com direito a trilha imaginária.",
         "requires": {
           "minPlayers": 2,
           "contact": []
@@ -1434,7 +1569,7 @@ window.challenges = [
       },
       {
         "id": "romanticos-009",
-        "text": "{p1} faz um discurso romântico de 45 segundos para {p2}.",
+        "text": "{p1} faz um discurso de 45 segundos para {p2} como se fosse o final de um filme romântico, terminando com uma frase de efeito.",
         "requires": {
           "minPlayers": 2,
           "contact": []
@@ -1450,7 +1585,7 @@ window.challenges = [
       },
       {
         "id": "romanticos-011",
-        "text": "{p1} tenta um beijo perfeito com as bochechas encostadas nas de {p2}.",
+        "text": "{p1} tenta dar um beijo de cinema na bochecha de {p2} sem usar as mãos.",
         "requires": {
           "minPlayers": 2,
           "contact": [
@@ -1463,7 +1598,7 @@ window.challenges = [
       },
       {
         "id": "romanticos-012",
-        "text": "{p1} faz uma reverência de cavalheiro trocando os papéis com {p2}.",
+        "text": "{p1} faz uma reverência teatral para {p2}, como num filme de época, e espera aplausos.",
         "requires": {
           "minPlayers": 2,
           "contact": []
@@ -1484,7 +1619,7 @@ window.challenges = [
       },
       {
         "id": "romanticos-014",
-        "text": "{p1} conta o nome de todos os planetas antes que {p2} pisque.",
+        "text": "{p1} lista de memória o nome de todos os planetas antes que {p2} pisque.",
         "requires": {
           "minPlayers": 2,
           "contact": []
@@ -1492,7 +1627,7 @@ window.challenges = [
       },
       {
         "id": "romanticos-015",
-        "text": "{p1} faz uma pose dramática de estátua por 30 segundos.",
+        "text": "{p1} faz uma pose dramática de estátua por 30 segundos enquanto {p2} tenta fazer {p1} rir com caretas.",
         "requires": {
           "minPlayers": 2,
           "contact": []
@@ -1500,7 +1635,7 @@ window.challenges = [
       },
       {
         "id": "romanticos-016",
-        "text": "{p1} canta \"ah, ah, ah\" em tom baixo por 20 segundos para {p2}.",
+        "text": "{p1} improvisa uma serenata dramática cantando só \"ah, ah, ah\" em tom baixo para {p2} por 20 segundos.",
         "requires": {
           "minPlayers": 2,
           "contact": []
@@ -1508,7 +1643,7 @@ window.challenges = [
       },
       {
         "id": "romanticos-017",
-        "text": "{p1} coloca um lenço no cabelo de {p2}.",
+        "text": "{p1} amarra um lenço imaginário no cabelo de {p2} com carinho e faz uma pose de cinema.",
         "requires": {
           "minPlayers": 2,
           "contact": [
@@ -1521,7 +1656,7 @@ window.challenges = [
       },
       {
         "id": "romanticos-018",
-        "text": "{p1} diz 5 coisas que ama em {p2} em voz alta.",
+        "text": "{p1} conta 3 momentos em que ficou com vontade de ficar perto de {p2}.",
         "requires": {
           "minPlayers": 2,
           "contact": []
@@ -1529,7 +1664,7 @@ window.challenges = [
       },
       {
         "id": "romanticos-019",
-        "text": "{p1} faz um discurso de 30 segundos sobre o amor verdadeiro.",
+        "text": "{p1} faz um discurso de 30 segundos sobre o amor verdadeiro olhando apenas nos olhos de {p2}.",
         "requires": {
           "minPlayers": 2,
           "contact": []
@@ -1537,7 +1672,7 @@ window.challenges = [
       },
       {
         "id": "romanticos-020",
-        "text": "{p1} fecha os olhos e pede para {p2} guiar seus passos por 15s.",
+        "text": "{p1} fecha os olhos e pede para {p2} guiar seus passos bem devagar pela sala por 15 segundos, com cuidado.",
         "requires": {
           "minPlayers": 2,
           "contact": [
@@ -1600,7 +1735,7 @@ window.challenges = [
       },
       {
         "id": "romanticos-026",
-        "text": "{p1} faz uma promessa de guardar um segredo de {p2}.",
+        "text": "{p1} promete solenemente a {p2} guardar para sempre o próximo segredo que {p2} contar.",
         "requires": {
           "minPlayers": 2,
           "contact": []
@@ -1608,7 +1743,7 @@ window.challenges = [
       },
       {
         "id": "romanticos-027",
-        "text": "{p1} escreve no ar o nome de {p2} com letras grandes.",
+        "text": "{p1} desenha no ar um coração grandão e escreve o nome de {p2} dentro dele.",
         "requires": {
           "minPlayers": 2,
           "contact": []
@@ -1616,10 +1751,15 @@ window.challenges = [
       },
       {
         "id": "romanticos-028",
-        "text": "{p1} pede para {p2} escolher entre um abraço ou um elogio.",
+        "text": "{p1} oferece a {p2} um abraço de 10 segundos ou um elogio caprichado; {p2} escolhe o que prefere.",
         "requires": {
           "minPlayers": 2,
-          "contact": []
+          "contact": [
+            [
+              1,
+              2
+            ]
+          ]
         }
       },
       {
@@ -1632,7 +1772,7 @@ window.challenges = [
       },
       {
         "id": "romanticos-030",
-        "text": "{p1} encosta a mão na mão de {p2} e não solta por 30 segundos.",
+        "text": "{p1} segura a mão de {p2} e desenha um coração com o polegar nas costas da mão, por 30 segundos.",
         "requires": {
           "minPlayers": 2,
           "contact": [
@@ -1645,7 +1785,7 @@ window.challenges = [
       },
       {
         "id": "romanticos-031",
-        "text": "{p1} descreve o beijo mais carinhoso que pode imaginar.",
+        "text": "{p1} descreve para {p2} o beijo mais carinhoso que consegue imaginar, como numa cena de filme.",
         "requires": {
           "minPlayers": 2,
           "contact": []
@@ -1661,7 +1801,7 @@ window.challenges = [
       },
       {
         "id": "romanticos-033",
-        "text": "{p1} faz uma serenata de 15 segundos com palmas suaves.",
+        "text": "{p1} faz uma serenata de 15 segundos para {p2}, com palmas suaves e voz de novela.",
         "requires": {
           "minPlayers": 2,
           "contact": []
@@ -1678,7 +1818,7 @@ window.challenges = [
       },
       {
         "id": "romanticos-035",
-        "text": "{p1} sussurra o apelido carinhoso de {p2}.",
+        "text": "{p1} sussurra no ouvido de {p2} uma confissão boba e fofa, dessas de comédia romântica.",
         "requires": {
           "minPlayers": 2,
           "contact": []
@@ -1686,7 +1826,7 @@ window.challenges = [
       },
       {
         "id": "romanticos-036",
-        "text": "{p1} abraça {p2} pela frente e balança devagar por 20s.",
+        "text": "{p1} abraça {p2} de frente e balança devagar por 20 segundos.",
         "requires": {
           "minPlayers": 2,
           "contact": [
@@ -1699,7 +1839,7 @@ window.challenges = [
       },
       {
         "id": "romanticos-037",
-        "text": "{p1} pede para {p2} fechar os olhos e descreve o céu.",
+        "text": "{p1} pede para {p2} fechar os olhos e descreve o céu como se vocês estivessem deitados num campo estrelado.",
         "requires": {
           "minPlayers": 2,
           "contact": []
@@ -1707,7 +1847,7 @@ window.challenges = [
       },
       {
         "id": "romanticos-038",
-        "text": "{p1} faz um elogio do jeito que {p2} gosta de ouvir.",
+        "text": "{p1} pergunta a {p2} como prefere receber elogios e faz um elogio caprichado na hora.",
         "requires": {
           "minPlayers": 2,
           "contact": []
@@ -1715,7 +1855,7 @@ window.challenges = [
       },
       {
         "id": "romanticos-039",
-        "text": "{p1} entrega uma estrela imaginária a {p2}.",
+        "text": "{p1} aponta para uma estrela imaginária, entrega a {p2} e explica por que ela é a mais brilhante do céu.",
         "requires": {
           "minPlayers": 2,
           "contact": []
@@ -1732,7 +1872,7 @@ window.challenges = [
       },
       {
         "id": "romanticos-041",
-        "text": "{p1} faz uma careta de apaixonado e segura por 5 segundos.",
+        "text": "{p1} faz uma careta romântica exagerada para {p2} e segura o olhar por 5 segundos.",
         "requires": {
           "minPlayers": 2,
           "contact": []
@@ -1748,7 +1888,7 @@ window.challenges = [
       },
       {
         "id": "romanticos-043",
-        "text": "{p1} dança com {p2} bem devagar, sem música.",
+        "text": "{p1} dança uma valsa improvisada com {p2} pela sala, sem música, como num baile de época.",
         "requires": {
           "minPlayers": 2,
           "contact": [
@@ -1761,7 +1901,7 @@ window.challenges = [
       },
       {
         "id": "romanticos-044",
-        "text": "{p1} pergunta a {p2} qual foi o melhor momento da noite.",
+        "text": "{p1} pergunta a {p2} qual foi o melhor momento da noite e conta também o seu.",
         "requires": {
           "minPlayers": 2,
           "contact": []
@@ -1769,7 +1909,7 @@ window.challenges = [
       },
       {
         "id": "romanticos-045",
-        "text": "{p1} faz carinho nos cabelos de {p2} por 15 segundos.",
+        "text": "{p1} faz um cafuné bem devagar nos cabelos de {p2} por 15 segundos.",
         "requires": {
           "minPlayers": 2,
           "contact": [
@@ -1803,7 +1943,7 @@ window.challenges = [
       },
       {
         "id": "romanticos-048",
-        "text": "{p1} faz um \"contrato\" de 3 cláusulas com {p2} em voz alta.",
+        "text": "{p1} inventa com {p2} um \"contrato de filme romântico\" com 3 cláusulas engraçadas e anuncia cada uma em voz alta.",
         "requires": {
           "minPlayers": 2,
           "contact": []
@@ -1811,7 +1951,7 @@ window.challenges = [
       },
       {
         "id": "romanticos-049",
-        "text": "{p1} inventa um apelido para {p2} e o usa até o fim da rodada.",
+        "text": "{p1} inventa um apelido de filme para {p2} e passa a chamar {p2} assim até o fim da rodada.",
         "requires": {
           "minPlayers": 2,
           "contact": []
@@ -1819,7 +1959,7 @@ window.challenges = [
       },
       {
         "id": "romanticos-050",
-        "text": "{p1} olha nos olhos de {p2} e diz \"obrigado por isso\".",
+        "text": "{p1} olha nos olhos de {p2} e diz, com um sorriso: \"que bom ter você por perto hoje\".",
         "requires": {
           "minPlayers": 2,
           "contact": []
@@ -1827,7 +1967,7 @@ window.challenges = [
       },
       {
         "id": "romanticos-051",
-        "text": "{p1} termina com um abraço apertado e prolongado em {p2}.",
+        "text": "{p1} dá um abraço bem apertado e prolongado em {p2}, daqueles de filme.",
         "requires": {
           "minPlayers": 2,
           "contact": [
@@ -1836,6 +1976,51 @@ window.challenges = [
               2
             ]
           ]
+        }
+      },
+      {
+        "id": "romanticos-052",
+        "text": "{p1} e {p2} encenam um reencontro de aeroporto em câmera lenta: caminham rápido um para o outro e param a um passo do abraço, como numa cena de filme.",
+        "requires": {
+          "minPlayers": 2,
+          "contact": []
+        }
+      },
+      {
+        "id": "romanticos-053",
+        "text": "{p1} e {p2} dividem um balde de pipoca imaginário no cinema e disputam o último grão com um olhar dramático de novela.",
+        "requires": {
+          "minPlayers": 2,
+          "contact": []
+        }
+      },
+      {
+        "id": "romanticos-054",
+        "text": "{p1} convida {p2} para a dança dos créditos finais: giram devagar pela sala, sem música, como se o filme estivesse terminando.",
+        "requires": {
+          "minPlayers": 2,
+          "contact": [
+            [
+              1,
+              2
+            ]
+          ]
+        }
+      },
+      {
+        "id": "romanticos-055",
+        "text": "{p1} narra em voz de trailer o 'próximo capítulo' da noite de {p2}, cheio de reviravoltas engraçadas e um final feliz garantido.",
+        "requires": {
+          "minPlayers": 2,
+          "contact": []
+        }
+      },
+      {
+        "id": "romanticos-056",
+        "text": "{p1} e {p2} posam para uma foto imaginária de capa de filme romântico e inventam um título bem cafona para a história.",
+        "requires": {
+          "minPlayers": 2,
+          "contact": []
         }
       }
     ]
@@ -1846,7 +2031,7 @@ window.challenges = [
     "cards": [
       {
         "id": "desafiadores-001",
-        "text": "{p1} fica na ponta dos pés enquanto {p2} conta até 30.",
+        "text": "{p1} fica na ponta dos pés por 20 segundos sem apoiar os calcanhares, enquanto {p2} conta até 20 bem devagar.",
         "requires": {
           "minPlayers": 2,
           "contact": []
@@ -1854,7 +2039,7 @@ window.challenges = [
       },
       {
         "id": "desafiadores-002",
-        "text": "{p1} segue 3 instruções engraçadas dadas por {p2}.",
+        "text": "{p1} segue 3 instruções engraçadas e leves dadas por {p2}, sem sair do lugar.",
         "requires": {
           "minPlayers": 2,
           "contact": []
@@ -1862,7 +2047,7 @@ window.challenges = [
       },
       {
         "id": "desafiadores-003",
-        "text": "{p1} fala só em onomatopeias por 30 segundos.",
+        "text": "{p1} conversa só com onomatopeias por 30 segundos e {p2} tenta adivinhar o assunto.",
         "requires": {
           "minPlayers": 2,
           "contact": []
@@ -1870,7 +2055,7 @@ window.challenges = [
       },
       {
         "id": "desafiadores-004",
-        "text": "{p1} faz uma pose de vilão dramático por 20 segundos sem rir.",
+        "text": "{p1} faz uma pose de vilão dramático e precisa manter a cara séria enquanto {p2} tenta fazê-lo rir com elogios exagerados.",
         "requires": {
           "minPlayers": 2,
           "contact": []
@@ -1878,7 +2063,7 @@ window.challenges = [
       },
       {
         "id": "desafiadores-005",
-        "text": "{p1} tenta um beijo perfeito com o nariz encostado no de {p2}.",
+        "text": "{p1} encosta o nariz no de {p2} por 10 segundos e tenta não rir, num beijo de esquimó.",
         "requires": {
           "minPlayers": 2,
           "contact": [
@@ -1891,7 +2076,7 @@ window.challenges = [
       },
       {
         "id": "desafiadores-006",
-        "text": "{p1} dá um abraço bem apertado em {p2} por 45 segundos.",
+        "text": "{p1} dá um abraço bem apertado em {p2} por 45 segundos enquanto {p2} tenta fazer {p1} rir com uma história boba.",
         "requires": {
           "minPlayers": 2,
           "contact": [
@@ -1904,7 +2089,7 @@ window.challenges = [
       },
       {
         "id": "desafiadores-007",
-        "text": "{p1} faz uma careta de pânico ao ouvir {p2} gritar.",
+        "text": "{p1} faz uma careta de pânico assim que {p2} soltar um rugido de monstro engraçado, e congela na pose por 10 segundos.",
         "requires": {
           "minPlayers": 2,
           "contact": []
@@ -1912,7 +2097,7 @@ window.challenges = [
       },
       {
         "id": "desafiadores-008",
-        "text": "{p1} lista 5 motivos para admirar {p2} em voz alta.",
+        "text": "{p1} lista 5 motivos para admirar {p2} em voz alta em 15 segundos, como um locutor de comercial de TV empolgado.",
         "requires": {
           "minPlayers": 2,
           "contact": []
@@ -1920,7 +2105,7 @@ window.challenges = [
       },
       {
         "id": "desafiadores-009",
-        "text": "{p1} dança em ritmo oposto ao que {p2} bater palmas.",
+        "text": "{p1} dança em ritmo contrário ao das palmas de {p2} por 20 segundos, sem perder o compasso.",
         "requires": {
           "minPlayers": 2,
           "contact": []
@@ -1928,7 +2113,7 @@ window.challenges = [
       },
       {
         "id": "desafiadores-010",
-        "text": "{p1} tenta um beijo perfeito com a bochecha encostada na de {p2}.",
+        "text": "{p1} dá um beijo estalado na bochecha de {p2} e congela na pose por 10 segundos, sem rir.",
         "requires": {
           "minPlayers": 2,
           "contact": [
@@ -1941,7 +2126,7 @@ window.challenges = [
       },
       {
         "id": "desafiadores-011",
-        "text": "{p1} faz um discurso de 30 segundos sobre amizade verdadeira.",
+        "text": "{p1} faz um discurso de 30 segundos sobre amizade verdadeira dedicado a {p2}, como se fosse um brinde de casamento.",
         "requires": {
           "minPlayers": 2,
           "contact": []
@@ -1949,7 +2134,7 @@ window.challenges = [
       },
       {
         "id": "desafiadores-012",
-        "text": "{p1} fecha os olhos e segue a voz de {p2} por 15 segundos.",
+        "text": "{p1} fecha os olhos e aponta para {p2} cada vez que {p2} chamar; {p2} muda de lugar até 3 vezes.",
         "requires": {
           "minPlayers": 2,
           "contact": []
@@ -1957,7 +2142,7 @@ window.challenges = [
       },
       {
         "id": "desafiadores-013",
-        "text": "{p1} faz 20 agachamentos sem parar enquanto {p2} conta.",
+        "text": "{p1} tenta ensinar {p2} a amarrar o sapato usando só gestos e sons, sem falar palavra alguma; {p2} pode exagerar nas dúvidas.",
         "requires": {
           "minPlayers": 2,
           "contact": []
@@ -1973,7 +2158,7 @@ window.challenges = [
       },
       {
         "id": "desafiadores-015",
-        "text": "{p1} dança ao som da música mental que {p2} escolher.",
+        "text": "{p1} descreve o dia de hoje como se fosse o trailer de um filme épico, com narração e tudo, em 30 segundos.",
         "requires": {
           "minPlayers": 2,
           "contact": []
@@ -1989,7 +2174,7 @@ window.challenges = [
       },
       {
         "id": "desafiadores-017",
-        "text": "{p1} faz um discurso solene de 45 segundos como se fosse juiz.",
+        "text": "{p1} faz um discurso solene de 45 segundos anunciando a sentença de {p2} por um crime bobo inventado, com direito a martelada imaginária.",
         "requires": {
           "minPlayers": 2,
           "contact": []
@@ -1997,7 +2182,7 @@ window.challenges = [
       },
       {
         "id": "desafiadores-018",
-        "text": "{p1} equilibra uma perna no ar enquanto {p2} conta até 25.",
+        "text": "{p1} canta o alfabeto de A a Z no ritmo de uma música escolhida por {p2}; se errar, recomeça uma vez.",
         "requires": {
           "minPlayers": 2,
           "contact": []
@@ -2005,7 +2190,7 @@ window.challenges = [
       },
       {
         "id": "desafiadores-019",
-        "text": "{p1} conta até 20, fecha os olhos e fala a primeira coisa que lembrou de {p2}.",
+        "text": "{p1} fecha os olhos e tem 20 segundos para descrever três detalhes do que {p2} está usando agora, sem espiar.",
         "requires": {
           "minPlayers": 2,
           "contact": []
@@ -2021,7 +2206,7 @@ window.challenges = [
       },
       {
         "id": "desafiadores-021",
-        "text": "{p1} tenta fazer 15 flexões seguidas sem parar.",
+        "text": "{p1} imita 5 personagens de desenho animado, um por vez, e {p2} tem 10 segundos para adivinhar cada um.",
         "requires": {
           "minPlayers": 2,
           "contact": []
@@ -2029,7 +2214,7 @@ window.challenges = [
       },
       {
         "id": "desafiadores-022",
-        "text": "{p1} imita {p2} por 30 segundos, sem imitar a voz.",
+        "text": "{p1} imita o jeito de {p2} andar e gesticular por 30 segundos, sem imitar a voz.",
         "requires": {
           "minPlayers": 2,
           "contact": []
@@ -2037,7 +2222,7 @@ window.challenges = [
       },
       {
         "id": "desafiadores-023",
-        "text": "{p1} fica em silêncio por 30 segundos, mesmo com {p2} provocando.",
+        "text": "{p1} fica em silêncio por 30 segundos enquanto {p2} conta piadas ruins e faz caretas para tentar arrancar uma risada.",
         "requires": {
           "minPlayers": 2,
           "contact": []
@@ -2045,7 +2230,7 @@ window.challenges = [
       },
       {
         "id": "desafiadores-024",
-        "text": "{p1} caminha de costas 10 passos com {p2} dando as direções.",
+        "text": "{p1} vira o espelho de {p2} por 30 segundos e precisa copiar cada gesto e careta na hora, sem atrasar.",
         "requires": {
           "minPlayers": 2,
           "contact": []
@@ -2061,7 +2246,7 @@ window.challenges = [
       },
       {
         "id": "desafiadores-026",
-        "text": "{p1} faz uma pose de estátua até {p2} dizer \"pode sair\".",
+        "text": "{p1} faz uma pose de estátua e só se mexe quando {p2} disser \"pode se mexer\"; {p2} pode demorar até 20 segundos.",
         "requires": {
           "minPlayers": 2,
           "contact": []
@@ -2069,7 +2254,7 @@ window.challenges = [
       },
       {
         "id": "desafiadores-027",
-        "text": "{p1} tenta acertar 3 arremessos imaginários de cesta.",
+        "text": "{p1} tenta acertar 3 arremessos imaginários de cesta e {p2} comemora (ou vaia) cada um como torcida de estádio.",
         "requires": {
           "minPlayers": 2,
           "contact": []
@@ -2077,7 +2262,7 @@ window.challenges = [
       },
       {
         "id": "desafiadores-028",
-        "text": "{p1} soletra o nome completo de {p2} de trás para frente.",
+        "text": "{p1} tenta dizer o nome de {p2} em 5 estilos diferentes (ópera, sussurro, vilão, locutor e robô) sem repetir.",
         "requires": {
           "minPlayers": 2,
           "contact": []
@@ -2101,7 +2286,7 @@ window.challenges = [
       },
       {
         "id": "desafiadores-031",
-        "text": "{p1} faz uma careta diferente a cada 3 segundos por 30s.",
+        "text": "{p1} faz uma careta diferente a cada 3 segundos por 30 segundos, enquanto {p2} aponta o tema de cada careta.",
         "requires": {
           "minPlayers": 2,
           "contact": []
@@ -2109,7 +2294,7 @@ window.challenges = [
       },
       {
         "id": "desafiadores-032",
-        "text": "{p1} canta em voz alta sem usar as palavras da música.",
+        "text": "{p1} canta 20 segundos de uma música conhecida trocando todas as palavras por \"blá-blá-blá\"; {p2} tenta adivinhar qual é.",
         "requires": {
           "minPlayers": 2,
           "contact": []
@@ -2117,7 +2302,7 @@ window.challenges = [
       },
       {
         "id": "desafiadores-033",
-        "text": "{p1} tenta equilibrar 3 objetos imaginários nas mãos.",
+        "text": "{p1} tenta equilibrar 3 objetos imaginários nas mãos por 15 segundos enquanto {p2} tenta fazê-lo rir descrevendo os objetos.",
         "requires": {
           "minPlayers": 2,
           "contact": []
@@ -2125,7 +2310,7 @@ window.challenges = [
       },
       {
         "id": "desafiadores-034",
-        "text": "{p1} descreve {p2} com apenas 5 adjetivos em 15 segundos.",
+        "text": "{p1} descreve {p2} com 5 adjetivos que comecem com a mesma letra, em 15 segundos, sem repetir.",
         "requires": {
           "minPlayers": 2,
           "contact": []
@@ -2133,7 +2318,7 @@ window.challenges = [
       },
       {
         "id": "desafiadores-035",
-        "text": "{p1} dança 30 segundos sem tirar os pés do chão.",
+        "text": "{p1} tenta cantar o refrão de 3 músicas diferentes emendando uma na outra sem pausa; {p2} conta quantas conseguiu reconhecer.",
         "requires": {
           "minPlayers": 2,
           "contact": []
@@ -2141,7 +2326,7 @@ window.challenges = [
       },
       {
         "id": "desafiadores-036",
-        "text": "{p1} faz uma entrevista rápida com {p2} e deve manter a seriedade.",
+        "text": "{p1} entrevista {p2} por 30 segundos como repórter de TV, fazendo as perguntas mais bobas; os dois precisam não rir.",
         "requires": {
           "minPlayers": 2,
           "contact": []
@@ -2149,7 +2334,7 @@ window.challenges = [
       },
       {
         "id": "desafiadores-037",
-        "text": "{p1} obedece a uma ordem engraçada de {p2} sem reclamar.",
+        "text": "{p2} sugere uma tarefa engraçada e leve para {p1}, que pode cumprir ou dizer \"passo\" na hora.",
         "requires": {
           "minPlayers": 2,
           "contact": []
@@ -2157,7 +2342,7 @@ window.challenges = [
       },
       {
         "id": "desafiadores-038",
-        "text": "{p1} tenta lembrar de 10 coisas que {p2} falou hoje.",
+        "text": "{p1} tenta lembrar de 5 coisas que {p2} disse desde que a partida começou; cada acerto rende um elogio bobo de {p2}.",
         "requires": {
           "minPlayers": 2,
           "contact": []
@@ -2174,7 +2359,7 @@ window.challenges = [
       },
       {
         "id": "desafiadores-040",
-        "text": "{p1} aguenta rir sem fazer barulho por 20 segundos.",
+        "text": "{p2} tenta fazer {p1} rir com caretas e piadas por 20 segundos; {p1} só pode rir sem fazer barulho.",
         "requires": {
           "minPlayers": 2,
           "contact": []
@@ -2198,7 +2383,7 @@ window.challenges = [
       },
       {
         "id": "desafiadores-043",
-        "text": "{p1} faz 3 poses dramáticas seguidas para {p2}.",
+        "text": "{p1} faz 3 poses dramáticas seguidas para {p2}, que precisa dar nome e nota de 0 a 10 para cada uma.",
         "requires": {
           "minPlayers": 2,
           "contact": []
@@ -2206,7 +2391,7 @@ window.challenges = [
       },
       {
         "id": "desafiadores-044",
-        "text": "{p1} tenta adivinhar a idade que {p2} tem em 3 tentativas.",
+        "text": "{p1} tenta adivinhar o filme favorito de {p2} com até 3 perguntas de \"sim ou não\".",
         "requires": {
           "minPlayers": 2,
           "contact": []
@@ -2222,7 +2407,7 @@ window.challenges = [
       },
       {
         "id": "desafiadores-046",
-        "text": "{p1} segura a respiração por 20 segundos e depois elogia {p2}.",
+        "text": "{p1} conta até 20 bem devagar, sem rir, e depois elogia {p2} com a voz mais dramática possível.",
         "requires": {
           "minPlayers": 2,
           "contact": []
@@ -2230,7 +2415,7 @@ window.challenges = [
       },
       {
         "id": "desafiadores-047",
-        "text": "{p1} faz uma careta de felicidade extrema por 15 segundos.",
+        "text": "{p1} mantém uma careta de felicidade extrema por 15 segundos enquanto {p2} tenta adivinhar qual foi a \"notícia\" imaginária que causou isso.",
         "requires": {
           "minPlayers": 2,
           "contact": []
@@ -2252,7 +2437,7 @@ window.challenges = [
       },
       {
         "id": "desafiadores-049",
-        "text": "{p1} cria um desafio extra para {p2} e aceita o resultado.",
+        "text": "{p1} inventa um desafio engraçado e leve de até 15 segundos para {p2}, que pode aceitar ou dizer \"passo\" na hora.",
         "requires": {
           "minPlayers": 2,
           "contact": []
@@ -2260,10 +2445,63 @@ window.challenges = [
       },
       {
         "id": "desafiadores-050",
-        "text": "{p1} encerra a rodada com a frase mais engraçada que conseguir.",
+        "text": "{p1} tenta fazer {p2} rir com a frase mais engraçada que conseguir, usando só uma frase e sem fazer caretas.",
         "requires": {
           "minPlayers": 2,
           "contact": []
+        }
+      },
+      {
+        "id": "desafiadores-051",
+        "text": "{p1} tem 20 segundos para vender {p2} como se fosse um produto de TV, com nome, slogan e garantia.",
+        "requires": {
+          "minPlayers": 2,
+          "contact": []
+        }
+      },
+      {
+        "id": "desafiadores-052",
+        "text": "{p1} e {p2} disputam quem fala \"três pratos de trigo para três tigres tristes\" três vezes seguidas, cada vez mais rápido, sem errar; quem errar primeiro imita um animal escolhido pelo outro.",
+        "requires": {
+          "minPlayers": 2,
+          "contact": []
+        }
+      },
+      {
+        "id": "desafiadores-053",
+        "text": "{p1} narra os movimentos de {p2} por 30 segundos como locutor de futebol, sem rir; {p2} pode dificultar com gestos bobos.",
+        "requires": {
+          "minPlayers": 2,
+          "contact": []
+        }
+      },
+      {
+        "id": "desafiadores-054",
+        "text": "{todos} improvisam uma cena de novela de 30 segundos; cada pessoa precisa entrar, dizer uma frase bem dramática e sair, e a cena só acaba quando alguém disser \"não me deixe, meu amor!\".",
+        "requires": {
+          "minPlayers": 3,
+          "contact": []
+        }
+      },
+      {
+        "id": "desafiadores-055",
+        "text": "{todos} se dividem em duas equipes e disputam uma batalha de mímica de filmes: a cada rodada, uma equipe escolhe o filme e a outra tenta adivinhar em 30 segundos.",
+        "requires": {
+          "minPlayers": 4,
+          "contact": []
+        }
+      },
+      {
+        "id": "desafiadores-056",
+        "text": "{p1} e {p2} caminham 10 passos de mãos dadas pela sala, cada um mantendo a pose de manequim mais dramática que conseguir; quem rir primeiro faz uma reverência para o outro.",
+        "requires": {
+          "minPlayers": 2,
+          "contact": [
+            [
+              1,
+              2
+            ]
+          ]
         }
       }
     ]
@@ -2290,18 +2528,13 @@ window.challenges = [
         "text": "{p1}, sussurre no ouvido de {p2} a frase mais ousada que você consegue dizer sem rir; se rir, repita uma vez.",
         "requires": {
           "minPlayers": 2,
-          "contact": [
-            [
-              1,
-              2
-            ]
-          ],
+          "contact": [],
           "secret": 1
         }
       },
       {
         "id": "picantes-003",
-        "text": "{p1}, retire uma peça de roupa sua e a transforme em acessório da rodada, com direito a uma pose de novela.",
+        "text": "{p1}, se sentir à vontade, retire uma peça leve de roupa sua e a transforme em acessório da rodada, com direito a uma pose de novela — pode passar se preferir.",
         "requires": {
           "minPlayers": 2,
           "contact": []
@@ -2322,7 +2555,7 @@ window.challenges = [
       },
       {
         "id": "picantes-005",
-        "text": "{p1}, descreva em uma frase o melhor beijo da noite sem usar a palavra beijo, e depois mostre a {p2} com um selinho de 5 segundos.",
+        "text": "{p1}, descreva em uma frase o melhor beijo da noite sem usar a palavra beijo, e depois mostre a {p2}; se {p2} topar, fechem com um selinho de 5 segundos.",
         "requires": {
           "minPlayers": 2,
           "contact": [
@@ -2335,7 +2568,7 @@ window.challenges = [
       },
       {
         "id": "picantes-006",
-        "text": "{p1}, coloque sua música mais romântica e dance sozinho por 20 segundos, convidando {p2} só com o olhar.",
+        "text": "{p1}, coloque sua música mais romântica e dance por 20 segundos como se ninguém mais existisse, convidando {p2} só com o olhar.",
         "requires": {
           "minPlayers": 2,
           "contact": []
@@ -2359,7 +2592,7 @@ window.challenges = [
       },
       {
         "id": "picantes-009",
-        "text": "{p1}, sente no colo de {p2} por 15 segundos como se fosse um trono e agradeça com um selinho.",
+        "text": "{p1}, se {p2} topar, sente no colo de {p2} por 15 segundos como se fosse um trono e agradeça com um selinho — ou com uma reverência se alguém preferir.",
         "requires": {
           "minPlayers": 2,
           "contact": [
@@ -2372,7 +2605,7 @@ window.challenges = [
       },
       {
         "id": "picantes-010",
-        "text": "{p1}, escolha uma peça de roupa de {p2}, vista por cima da sua e desfile 10 segundos como se fosse passarela.",
+        "text": "{p1}, peça a {p2} uma peça de roupa emprestada que {p2} topar ceder, vista por cima da sua e desfile 10 segundos como se fosse passarela.",
         "requires": {
           "minPlayers": 2,
           "contact": [
@@ -2424,7 +2657,7 @@ window.challenges = [
       },
       {
         "id": "picantes-015",
-        "text": "{p1}, faça sua melhor cara de apaixonado, tire uma foto e peça a {p2} para dar uma nota de 0 a 10.",
+        "text": "{p1}, faça sua melhor cara de quem está apaixonado, tire uma selfie só para {p2} e peça uma nota de 0 a 10 — a foto fica entre vocês.",
         "requires": {
           "minPlayers": 2,
           "contact": [],
@@ -2449,17 +2682,12 @@ window.challenges = [
         "text": "{p1} sussurra algo que faça {p2} corar, e {p2} responde em 5 segundos sem rir; se rir, troca-se a vez.",
         "requires": {
           "minPlayers": 2,
-          "contact": [
-            [
-              1,
-              2
-            ]
-          ]
+          "contact": []
         }
       },
       {
         "id": "picantes-018",
-        "text": "{p1} coloca uma gota de chocolate no lábio de {p2} e a beija para tirar; {p2} pode pedir uma segunda gota.",
+        "text": "{p1} só coloca uma gota de chocolate no lábio de {p2} se {p2} topar; se topar, {p1} beija para tirar, e {p2} pode pedir uma segunda gota ou passar.",
         "requires": {
           "minPlayers": 2,
           "contact": [
@@ -2498,7 +2726,7 @@ window.challenges = [
       },
       {
         "id": "picantes-021",
-        "text": "{p1} escreve a palavra meu nas costas de {p2} com o dedo; {p2} adivinha e ganha um beijo de 10 segundos.",
+        "text": "{p1} escreve a palavra \"meu\" nas costas de {p2} com o dedo, se {p2} topar; se {p2} adivinhar, ganha um beijo de 10 segundos — ou um elogio, se preferir.",
         "requires": {
           "minPlayers": 2,
           "contact": [
@@ -2511,7 +2739,7 @@ window.challenges = [
       },
       {
         "id": "picantes-022",
-        "text": "{p1} escolhe uma peça de roupa de {p2} para vestir até a próxima rodada, e {p2} escolhe uma de {p1} em troca.",
+        "text": "{p1} e {p2} escolhem juntos uma peça que cada um topa emprestar para o outro vestir até a próxima rodada; se ninguém quiser trocar, vale só um acessório.",
         "requires": {
           "minPlayers": 2,
           "contact": [
@@ -2524,7 +2752,7 @@ window.challenges = [
       },
       {
         "id": "picantes-023",
-        "text": "{p1} mostra a {p2} a última foto que tirou de {p2} e explica por que a guardou; {p2} pode pedir uma nova agora.",
+        "text": "{p1} mostra a {p2} a última foto que tirou de {p2}, se tiver, e explica por que a guardou; se não tiver, descreve a foto que gostaria de tirar, e {p2} pode pedir uma nova agora.",
         "requires": {
           "minPlayers": 2,
           "contact": []
@@ -2579,7 +2807,7 @@ window.challenges = [
       },
       {
         "id": "picantes-028",
-        "text": "{p1} e {p2} recriam o primeiro beijo com narração dramática de {p2}, como se fosse o trailer do maior filme romântico.",
+        "text": "{p1} e {p2} recriam um primeiro beijo de novela, só se os dois toparem; antes, {p2} narra a cena como trailer do maior filme romântico e depois vale rir e repetir.",
         "requires": {
           "minPlayers": 2,
           "contact": [
@@ -2600,7 +2828,7 @@ window.challenges = [
       },
       {
         "id": "picantes-030",
-        "text": "{p1} e {p2} montam juntos uma playlist chamada depois que a luz baixa com três músicas, e {p1} escolhe a última.",
+        "text": "{p1} e {p2} montam juntos uma playlist chamada \"Depois que a luz baixa\", com três músicas, e {p1} escolhe a última.",
         "requires": {
           "minPlayers": 2,
           "contact": []
@@ -2608,7 +2836,7 @@ window.challenges = [
       },
       {
         "id": "picantes-031",
-        "text": "{p1} escolhe entre {p2} e {p3} para receber um beijo na bochecha.",
+        "text": "{p1} escolhe entre {p2} e {p3} quem quer beijar na bochecha; a pessoa escolhida pode aceitar ou trocar por um aperto de mão.",
         "requires": {
           "minPlayers": 3,
           "contact": [
@@ -2645,12 +2873,7 @@ window.challenges = [
         "text": "{p1} sussurra uma confissão picante no ouvido de {p2}, e {p2} decide se revela o assunto em voz alta para {p3} — revelar só se quiser.",
         "requires": {
           "minPlayers": 3,
-          "contact": [
-            [
-              1,
-              2
-            ]
-          ]
+          "contact": []
         }
       },
       {
@@ -2671,7 +2894,24 @@ window.challenges = [
         "text": "Votação secreta: {p1}, {p2} e {p3} elegem quem do trio tem o sorriso mais contagiante; o eleito recebe um beijo na mão de cada um que topou.",
         "requires": {
           "minPlayers": 3,
-          "contact": []
+          "contact": [
+            {
+              "anyOf": [
+                [
+                  1,
+                  2
+                ],
+                [
+                  1,
+                  3
+                ],
+                [
+                  2,
+                  3
+                ]
+              ]
+            }
+          ]
         }
       },
       {
@@ -2684,7 +2924,7 @@ window.challenges = [
       },
       {
         "id": "picantes-037",
-        "text": "{p1} e {p3} trocam um olhar de 10 segundos em silêncio enquanto {p2} narra a cena como se fosse o trailer de um filme romântico.",
+        "text": "{p1} e {p3} encenam um reencontro de novela em 10 segundos, sem tocar, enquanto {p2} narra a cena como trailer de filme romântico.",
         "requires": {
           "minPlayers": 3,
           "contact": []
@@ -2776,7 +3016,7 @@ window.challenges = [
       },
       {
         "id": "picantes-044",
-        "text": "Cada um dos quatro escreve num papel o nome de quem tem o 'olhar mais perigoso' da roda; {p1} lê os votos em voz alta e ninguém precisa justificar nada.",
+        "text": "Cada pessoa da roda escreve num papel o nome de quem tem o 'olhar mais perigoso'; {p1} lê os votos em voz alta e ninguém precisa justificar nada.",
         "requires": {
           "minPlayers": 4,
           "contact": []
@@ -2784,7 +3024,7 @@ window.challenges = [
       },
       {
         "id": "picantes-045",
-        "text": "{p1} beija a mão de {p2}, {p2} beija a mão de {p3}, {p3} beija a mão de {p4} e {p4} devolve um beijo na bochecha para {p1}.",
+        "text": "{p1} beija a mão de {p2}, {p2} beija a mão de {p3}, {p3} beija a mão de {p4} e {p4} devolve um beijo na bochecha para {p1}; quem não quiser beijar pode trocar por um aperto de mão ou uma reverência.",
         "requires": {
           "minPlayers": 4,
           "contact": "ring"
@@ -2792,7 +3032,7 @@ window.challenges = [
       },
       {
         "id": "picantes-046",
-        "text": "{p4} tira uma peça de roupa de sua escolha e {p1}, {p2} e {p3} têm 15 segundos para criar um elogio em rima.",
+        "text": "{p4} pode tirar uma peça leve de escolha própria, como jaqueta ou chapéu, se quiser, e {p1}, {p2} e {p3} têm 15 segundos para criar um elogio em rima.",
         "requires": {
           "minPlayers": 4,
           "contact": []
@@ -2803,12 +3043,7 @@ window.challenges = [
         "text": "{p1} e {p3} trocam uma confissão picante em voz baixa, e {p2} e {p4} tentam adivinhar o assunto sem ouvir os detalhes.",
         "requires": {
           "minPlayers": 4,
-          "contact": [
-            [
-              1,
-              3
-            ]
-          ]
+          "contact": []
         }
       },
       {
@@ -2857,16 +3092,7 @@ window.challenges = [
         "text": "{p3} dança 15 segundos com {p1} e depois 15 segundos com {p2}, enquanto {p4} faz o papel de jurado e anuncia o melhor passo — sem contato se alguém não quiser.",
         "requires": {
           "minPlayers": 4,
-          "contact": [
-            [
-              1,
-              3
-            ],
-            [
-              2,
-              3
-            ]
-          ]
+          "contact": []
         }
       },
       {
@@ -2874,12 +3100,7 @@ window.challenges = [
         "text": "{p1} sussurra uma frase de flerte para {p4}, que responde com outra frase; {p2} e {p3} aplaudem a performance.",
         "requires": {
           "minPlayers": 4,
-          "contact": [
-            [
-              1,
-              4
-            ]
-          ]
+          "contact": []
         }
       },
       {
@@ -2956,7 +3177,7 @@ window.challenges = [
       },
       {
         "id": "picantes-062",
-        "text": "{todos} fazem uma corrente de elogios: cada pessoa elogia a seguinte, e só se fala depois de agradecer; a roda fecha com um beijo na bochecha para quem topou.",
+        "text": "{todos} fazem uma corrente de elogios: cada pessoa elogia a seguinte, espera um 'obrigado' e passa a vez; no fim, quem quiser dá um beijo na bochecha em quem topar.",
         "requires": {
           "minPlayers": 2,
           "contact": []
@@ -2988,7 +3209,7 @@ window.challenges = [
       },
       {
         "id": "picantes-066",
-        "text": "{p1}, feche os olhos e pense em um elogio que adoraria ouvir hoje. Guarde essa frase: ela pode voltar na rodada de confissões.",
+        "text": "{p1}, feche os olhos e pense em um elogio que adoraria ouvir hoje. Guarde essa frase para usar quando quiser — ou para sussurrar a alguém do grupo depois.",
         "requires": {
           "minPlayers": 2,
           "contact": []
@@ -2996,7 +3217,7 @@ window.challenges = [
       },
       {
         "id": "picantes-067",
-        "text": "{p1}, diga em voz alta qual temperatura combina com você agora: suave, brincalhão, quente ou ousado. Você pode mudar de ideia quando quiser.",
+        "text": "{p1}, diga em voz alta qual clima combina com você agora: suave, brincalhão, quente ou ousado. Você pode mudar de ideia quando quiser.",
         "requires": {
           "minPlayers": 2,
           "contact": []
@@ -3012,7 +3233,7 @@ window.challenges = [
       },
       {
         "id": "picantes-069",
-        "text": "{p1}, conte até dez em silêncio e diga uma coisa que te deixa confortável quando a noite esquenta. Se não quiser responder, diga apenas 'passo'.",
+        "text": "{p1}, respire fundo até dez em silêncio e diga uma coisa que te deixa confortável quando a noite esquenta. Se não quiser responder, diga apenas 'passo'.",
         "requires": {
           "minPlayers": 2,
           "contact": []
@@ -3036,7 +3257,7 @@ window.challenges = [
       },
       {
         "id": "picantes-072",
-        "text": "Escolha quem beija quem: {p1} aponta para si ou para {p2} para dar o primeiro beijo. Quem for escolhido só age se a outra pessoa confirmar com um sim na hora.",
+        "text": "Escolha quem beija quem: {p1} decide se quer beijar {p2} ou se prefere receber o beijo. Só vale se quem vai receber confirmar com um 'sim' na hora; se não, os dois riem e seguem.",
         "requires": {
           "minPlayers": 2,
           "contact": [
@@ -3078,7 +3299,7 @@ window.challenges = [
       },
       {
         "id": "picantes-076",
-        "text": "{p1} pergunta a {p2}: 'O que eu faço que te faz querer se aproximar?'. {p2} responde com uma palavra só.",
+        "text": "{p1} pergunta a {p2}: 'O que eu faço que te dá vontade de chegar mais perto?'. {p2} responde com uma palavra só — ou diz 'passo'.",
         "requires": {
           "minPlayers": 2,
           "contact": []
@@ -3086,7 +3307,7 @@ window.challenges = [
       },
       {
         "id": "picantes-077",
-        "text": "{p1} e {p2} se olham nos olhos em silêncio por dez segundos. Quem rir primeiro escolhe o próximo tema, mas ninguém ganha nem perde pontos.",
+        "text": "{p1} e {p2} se olham nos olhos em silêncio por dez segundos. Quem rir primeiro escolhe uma frase de flerte para a próxima rodada, e ninguém ganha nem perde nada.",
         "requires": {
           "minPlayers": 2,
           "contact": []
@@ -3094,15 +3315,20 @@ window.challenges = [
       },
       {
         "id": "picantes-078",
-        "text": "Escolha quem beija quem, versão secreta: {p1} e {p2} escrevem num papel o nome de quem gostariam de beijar. Os papéis só aparecem se os dois escolherem um ao outro; se não, ninguém fica sabendo.",
+        "text": "Escolha quem beija quem, versão secreta: {p1} e {p2} escrevem num papel 'sim' ou 'não' se querem se beijar. Os dois abrem os papéis ao mesmo tempo, e o beijo só acontece se os dois escreverem 'sim'; se não, ninguém precisa explicar nada.",
         "requires": {
           "minPlayers": 2,
-          "contact": []
+          "contact": [
+            [
+              1,
+              2
+            ]
+          ]
         }
       },
       {
         "id": "picantes-079",
-        "text": "{p1} pede a {p2} um 'sim de teste': {p2} pode responder sim, não, talvez ou 'preciso de mais info'. {p1} agradece qualquer resposta e segue em frente.",
+        "text": "{p1} pede a {p2} um 'sim de teste': {p2} pode responder sim, não, talvez ou 'preciso de mais detalhes'. {p1} agradece qualquer resposta e segue em frente.",
         "requires": {
           "minPlayers": 2,
           "contact": []
@@ -3123,7 +3349,7 @@ window.challenges = [
       },
       {
         "id": "picantes-081",
-        "text": "Escolha quem beija quem: {p1}, {p2} e {p3} escrevem cada um o nome de uma pessoa do grupo. Só se revela o par que se escolheu mutuamente; os outros votos ficam em segredo.",
+        "text": "Escolha quem beija quem: {p1}, {p2} e {p3} escrevem cada um o nome de uma pessoa do grupo. Se houver um par que se escolheu mutuamente, os dois podem se beijar — só com um 'sim' na hora; os outros votos ficam em segredo.",
         "requires": {
           "minPlayers": 3,
           "contact": [
@@ -3148,7 +3374,7 @@ window.challenges = [
       },
       {
         "id": "picantes-082",
-        "text": "{p1} e {p2} decidem juntos um gesto carinhoso curto para {p3}. {p3} dá o veredito: aceita, pula ou pede uma versão mais leve.",
+        "text": "{p1} e {p2} decidem juntos um gesto carinhoso curto para {p3} — como um abraço em dupla ou um elogio com toque no ombro — e {p3} dá o veredito: aceita, pula ou pede uma versão mais leve.",
         "requires": {
           "minPlayers": 3,
           "contact": [
@@ -3181,7 +3407,7 @@ window.challenges = [
       },
       {
         "id": "picantes-085",
-        "text": "{p1} conta a {p2} e a {p3} uma qualidade que ganhou com o tempo. Cada um responde com uma palavra.",
+        "text": "{p1} conta a {p2} e a {p3} uma qualidade que desenvolveu com o tempo e como ela aparece no dia a dia. Cada um responde com uma palavra que resume o que viu.",
         "requires": {
           "minPlayers": 3,
           "contact": []
@@ -3189,7 +3415,7 @@ window.challenges = [
       },
       {
         "id": "picantes-086",
-        "text": "Votação do grupo: {p1}, {p2} e {p3} votam em segredo em quem tem o melhor sorriso. Só o resultado unânime é anunciado; se não houver maioria, os votos continuam anônimos.",
+        "text": "Votação do grupo: {p1}, {p2} e {p3} votam em segredo em quem tem o melhor sorriso. O nome mais votado é anunciado se tiver maioria; em caso de empate, todos recebem um elogio e os votos continuam anônimos.",
         "requires": {
           "minPlayers": 3,
           "contact": []
@@ -3208,7 +3434,7 @@ window.challenges = [
         "text": "Escolha quem beija quem: {todos} escrevem um nome do grupo e depositam na caixa. Os papéis só são abertos se formarem um par recíproco, e mesmo assim o beijo depende do sim das duas pessoas envolvidas, na hora.",
         "requires": {
           "minPlayers": 2,
-          "contact": "spread"
+          "contact": "anypair"
         }
       },
       {
@@ -3229,7 +3455,7 @@ window.challenges = [
       },
       {
         "id": "picantes-091",
-        "text": "Votação do grupo: {todos} escolhem por maioria a temperatura da próxima rodada: suave, brincalhão, quente ou ousado. Quem votou na minoria pode pedir uma versão mais leve, sem precisar explicar.",
+        "text": "Votação do grupo: {todos} escolhem por maioria o clima da próxima rodada: suave, brincalhão, quente ou ousado. Quem votou na minoria pode pedir uma versão mais leve, sem precisar explicar.",
         "requires": {
           "minPlayers": 2,
           "contact": []
@@ -3261,10 +3487,10 @@ window.challenges = [
       },
       {
         "id": "picantes-095",
-        "text": "Rodada coreografada: {todos} em círculo podem dar um beijo rápido na mão de quem estiver ao lado se as duas pessoas envolvidas concordarem.",
+        "text": "Beijo na roda: {todos} em círculo podem dar um beijo rápido na mão de quem estiver ao lado, um de cada vez, só se as duas pessoas envolvidas concordarem — quem não quiser, dá um aceno.",
         "requires": {
           "minPlayers": 2,
-          "contact": "ring"
+          "contact": []
         }
       },
       {
@@ -3285,12 +3511,7 @@ window.challenges = [
         "text": "{p1} e {p2} trocam uma frase de flerte sussurrada no ouvido, cada um com 10 segundos, e {p2} escolhe qual foi mais ousada.",
         "requires": {
           "minPlayers": 2,
-          "contact": [
-            [
-              1,
-              2
-            ]
-          ]
+          "contact": []
         }
       },
       {
@@ -3308,7 +3529,7 @@ window.challenges = [
       },
       {
         "id": "picantes-099",
-        "text": "{p1} venda os olhos de {p2} com um lenço por 30 segundos e descreve três coisas que faria se pudesse; {p2} só responde 'sim', 'não' ou 'talvez'.",
+        "text": "{p1} pergunta a {p2} se pode vendar os olhos de {p2} por 30 segundos; se {p2} topar, explica três coisas leves que faria se pudesse, e {p2} responde 'sim', 'não', 'talvez' ou 'passo' — pode pedir para tirar a venda quando quiser.",
         "requires": {
           "minPlayers": 2,
           "contact": [
@@ -3337,12 +3558,7 @@ window.challenges = [
         "text": "{p1} sussurra no ouvido de {p2} a fantasia mais leve que topa contar; {p2} responde com uma palavra e não precisa justificar.",
         "requires": {
           "minPlayers": 2,
-          "contact": [
-            [
-              1,
-              2
-            ]
-          ]
+          "contact": []
         }
       },
       {
@@ -3368,7 +3584,7 @@ window.challenges = [
       },
       {
         "id": "picantes-104",
-        "text": "{p1} escolhe um acessório seu e coloca em {p2}; {p2} desfila 10 segundos como se fosse passarela e devolve com um elogio.",
+        "text": "{p1} escolhe um acessório seu e pede para colocar em {p2}, só se {p2} topar; {p2} desfila 10 segundos como se fosse passarela e devolve com um elogio.",
         "requires": {
           "minPlayers": 2,
           "contact": [
@@ -3389,7 +3605,7 @@ window.challenges = [
       },
       {
         "id": "picantes-106",
-        "text": "{p1} escreve com o dedo uma palavra picante nas costas de {p2}; {p2} tenta adivinhar e, se acertar, escolhe um elogio para {p1}.",
+        "text": "{p1} desenha com o dedo uma forma nas costas de {p2} — coração, estrela ou raio — se {p2} topar; {p2} tenta adivinhar e, se acertar, escolhe um elogio para {p1}.",
         "requires": {
           "minPlayers": 2,
           "contact": [
@@ -3481,17 +3697,12 @@ window.challenges = [
         "text": "{p1} sussurra uma pergunta picante para {p2}, que responde com 'sim', 'não' ou 'depois'; a resposta vale sem cobrança.",
         "requires": {
           "minPlayers": 2,
-          "contact": [
-            [
-              1,
-              2
-            ]
-          ]
+          "contact": []
         }
       },
       {
         "id": "picantes-115",
-        "text": "{p1} e {p2} criam juntos uma pose de capa de romance e seguram por 15 segundos, com direito a mão boba só se o outro rir junto.",
+        "text": "{p1} e {p2} criam juntos uma pose de capa de romance e seguram por 15 segundos; qualquer carinho só acontece se o outro disser 'sim' na hora, e qualquer um pode encerrar a pose quando quiser.",
         "requires": {
           "minPlayers": 2,
           "contact": [
@@ -3545,7 +3756,7 @@ window.challenges = [
       },
       {
         "id": "picantes-121",
-        "text": "{p1}, {p2} e {p3} escolhem cada um uma pessoa do trio para elogiar com uma frase ousada; quem receber o elogio responde 'gostei', 'quase' ou 'passo'.",
+        "text": "{p1}, {p2} e {p3} escolhem cada um outra pessoa do trio para elogiar com uma frase ousada; quem receber o elogio responde 'gostei', 'quase' ou 'passo'.",
         "requires": {
           "minPlayers": 3,
           "contact": []
@@ -3577,12 +3788,7 @@ window.challenges = [
         "text": "{p1} sussurra uma palavra picante para {p2}; {p2} tenta fazer {p3} adivinhar com mímica, sem falar.",
         "requires": {
           "minPlayers": 3,
-          "contact": [
-            [
-              1,
-              2
-            ]
-          ]
+          "contact": []
         }
       },
       {
@@ -3606,17 +3812,12 @@ window.challenges = [
         "text": "{p1} passa 10 segundos sussurrando uma confissão leve para {p2}, enquanto {p3} tenta adivinhar o tema pelo sorriso dos dois.",
         "requires": {
           "minPlayers": 3,
-          "contact": [
-            [
-              1,
-              2
-            ]
-          ]
+          "contact": []
         }
       },
       {
         "id": "picantes-128",
-        "text": "{p1}, {p2} e {p3} votam em quem tem o olhar mais sedutor do trio; o eleito escolhe um elogio para levar da rodada.",
+        "text": "{p1}, {p2} e {p3} votam em quem tem o olhar mais sedutor do trio; o eleito recebe um elogio de quem quiser participar.",
         "requires": {
           "minPlayers": 3,
           "contact": []
@@ -3674,21 +3875,12 @@ window.challenges = [
         "text": "Em duplas, {p1} com {p2} e {p3} com {p4} disputam quem faz a pose mais sedutora em 10 segundos; o grupo vota por aplauso.",
         "requires": {
           "minPlayers": 4,
-          "contact": [
-            [
-              1,
-              2
-            ],
-            [
-              3,
-              4
-            ]
-          ]
+          "contact": []
         }
       },
       {
         "id": "picantes-133",
-        "text": "{p1} escolhe um elogio picante para {p2}; {p3} faz outro para {p4}; depois cada um diz se prefere manter o elogio em segredo ou revelar.",
+        "text": "{p1} escreve um elogio picante para {p2} e {p3} escreve outro para {p4}; cada um decide se entrega em voz alta ou guarda em segredo, e quem recebe responde 'gostei', 'quase' ou 'passo'.",
         "requires": {
           "minPlayers": 4,
           "contact": []
@@ -3704,7 +3896,7 @@ window.challenges = [
       },
       {
         "id": "picantes-135",
-        "text": "{p1} e {p3} conversam de olhos fechados por 15 segundos enquanto {p2} e {p4} escolhem uma música e observam em silêncio.",
+        "text": "{p1} e {p3} ficam de olhos fechados por 15 segundos e contam um ao outro algo que admiram, em voz baixa, enquanto {p2} e {p4} escolhem uma música e observam em silêncio.",
         "requires": {
           "minPlayers": 4,
           "contact": []
@@ -3712,7 +3904,7 @@ window.challenges = [
       },
       {
         "id": "picantes-136",
-        "text": "{p1} faz uma pergunta ousada para {p2}; {p2} passa a pergunta para {p3}; {p3} passa para {p4}; quem quiser pode simplesmente dizer 'passo'.",
+        "text": "{p1} faz uma pergunta ousada para {p2}; cada pessoa pode responder ou dizer 'passo' e passar a pergunta adiante, primeiro para {p3} e depois para {p4}, que também responde ou passa.",
         "requires": {
           "minPlayers": 4,
           "contact": []
@@ -3720,7 +3912,7 @@ window.challenges = [
       },
       {
         "id": "picantes-137",
-        "text": "{p1} e {p2} propõem um gesto carinhoso para {p3} e {p4}, e os dois escolhem entre aceitar ou criar outro gesto juntos.",
+        "text": "{p1} e {p2} propõem, cada um, um gesto carinhoso leve para {p3} e {p4} — como um elogio, um aperto de mão ou um abraço; {p3} e {p4} podem aceitar, recusar ou criar outro gesto entre si.",
         "requires": {
           "minPlayers": 4,
           "contact": [
@@ -3764,20 +3956,7 @@ window.challenges = [
         "text": "{p1} sussurra para {p2} algo que faria alguém corar; {p2} repassa a frase para {p3}, que repassa para {p4}, e {p4} decide se conta em voz alta.",
         "requires": {
           "minPlayers": 4,
-          "contact": [
-            [
-              1,
-              2
-            ],
-            [
-              2,
-              3
-            ],
-            [
-              3,
-              4
-            ]
-          ]
+          "contact": []
         }
       },
       {
@@ -3795,7 +3974,7 @@ window.challenges = [
       },
       {
         "id": "picantes-141",
-        "text": "Filinha do elogio picante: cada pessoa de {todos} diz uma qualidade sedutora da pessoa à direita, e a roda termina com uma salva de palmas.",
+        "text": "Rodinha do elogio picante: cada pessoa de {todos} diz uma qualidade sedutora da pessoa à direita, e a roda termina com uma salva de palmas.",
         "requires": {
           "minPlayers": 2,
           "contact": []
@@ -3811,7 +3990,7 @@ window.challenges = [
       },
       {
         "id": "picantes-143",
-        "text": "{todos} escrevem uma frase de flerte num papel; os papéis são embaralhados, cada um lê uma frase e o grupo tenta adivinhar quem escreveu.",
+        "text": "{todos} escrevem uma frase de flerte sem assinar num papel; os papéis são embaralhados, cada um lê uma frase em voz alta e o grupo comenta — o autor só se revela se quiser.",
         "requires": {
           "minPlayers": 2,
           "contact": []
@@ -3827,7 +4006,7 @@ window.challenges = [
       },
       {
         "id": "picantes-145",
-        "text": "{todos} dizem uma coisa que os fazem se sentir desejados ou especiais; ninguém precisa elaborar e pode só dizer 'passo'.",
+        "text": "{todos} dizem uma coisa que os faz sentir desejados ou especiais; ninguém precisa detalhar e pode só dizer 'passo'.",
         "requires": {
           "minPlayers": 2,
           "contact": []
@@ -3843,7 +4022,7 @@ window.challenges = [
       },
       {
         "id": "picantes-147",
-        "text": "Roda de 'eu nunca': {todos} levantam uma mão se já deram um beijo de cinema; quem baixar a mão conta só o cenário, sem nomes.",
+        "text": "Roda de 'eu nunca': {todos} levantam uma mão se já deram um beijo de cinema; quem levantar conta só o cenário, sem nomes — quem não quiser contar, abaixa a mão e passa.",
         "requires": {
           "minPlayers": 2,
           "contact": []
@@ -3868,6 +4047,56 @@ window.challenges = [
       {
         "id": "picantes-150",
         "text": "Brinde final: cada pessoa de {todos} diz uma frase picante para brindar, com direito a repetir a de alguém.",
+        "requires": {
+          "minPlayers": 2,
+          "contact": []
+        }
+      },
+      {
+        "id": "picantes-151",
+        "text": "{p1} desliza a ponta dos dedos pelo pescoço de {p2} por 10 segundos, só se {p2} inclinar a cabeça em sinal de sim; {p2} pode dizer 'chega' ou 'passo' quando quiser.",
+        "requires": {
+          "minPlayers": 2,
+          "contact": [
+            [
+              1,
+              2
+            ]
+          ]
+        }
+      },
+      {
+        "id": "picantes-152",
+        "text": "{p1} e {p2} improvisam um quase-beijo de novela, só se os dois toparem, enquanto {p3} grita 'ação', 'close' e 'corta!' quando quiser; se alguém rir, a cena vira um abraço dramático.",
+        "requires": {
+          "minPlayers": 3,
+          "contact": [
+            [
+              1,
+              2
+            ]
+          ]
+        }
+      },
+      {
+        "id": "picantes-153",
+        "text": "{p1} e {p2} escrevem cada um uma prenda leve e picante num papel, trocam e leem em voz alta; cada um pode cumprir ou dizer 'passo' sem justificar — e a prenda precisa caber em 30 segundos.",
+        "requires": {
+          "minPlayers": 2,
+          "contact": []
+        }
+      },
+      {
+        "id": "picantes-154",
+        "text": "Poema picante em dueto: {p1} começa uma frase sensual, {p2} continua sem repetir a última palavra e {p3} fecha com um elogio em tom de brinde.",
+        "requires": {
+          "minPlayers": 3,
+          "contact": []
+        }
+      },
+      {
+        "id": "picantes-155",
+        "text": "{p1} e {p2} ficam frente a frente e, sem se tocar, um imita os movimentos de dança sensual do outro em câmera lenta por 20 segundos; quem guia decide quando parar e depois os papéis trocam — só vale se os dois toparem.",
         "requires": {
           "minPlayers": 2,
           "contact": []
@@ -3934,7 +4163,7 @@ window.challenges = [
       },
       {
         "id": "fetiches-005",
-        "text": "{p1} fica de joelhos na frente de {p2}, beija as coxas de {p3} e agradece por poder só assistir por enquanto; {p3} decide quando libera mais.",
+        "text": "{p1} fica de joelhos na frente de {p2}, beija as coxas de {p3} e agradece por poder chegar só até ali por enquanto; {p3} decide se e quando libera mais, e {p1} pode passar.",
         "requires": {
           "minPlayers": 3,
           "contact": [
@@ -3947,7 +4176,7 @@ window.challenges = [
       },
       {
         "id": "fetiches-006",
-        "text": "{p1} comanda uma dança de 30 segundos entre {p2} e {p3}, dizendo onde cada um pode encostar — e fica proibido de participar até o fim.",
+        "text": "{p1} comanda uma dança de 30 segundos entre {p2} e {p3}, dizendo onde cada um pode encostar — e fica de fora da dança até o fim, podendo passar se não quiser.",
         "requires": {
           "minPlayers": 3,
           "contact": [
@@ -3960,7 +4189,7 @@ window.challenges = [
       },
       {
         "id": "fetiches-007",
-        "text": "{p1} tira uma peça de roupa de {p2} bem devagar enquanto {p3} narra o striptease como locutor de cinema adulto.",
+        "text": "{p1} tira uma peça de roupa de {p2} bem devagar enquanto {p3} narra o striptease como quem narra um filme adulto.",
         "requires": {
           "minPlayers": 3,
           "contact": [
@@ -3990,7 +4219,7 @@ window.challenges = [
       },
       {
         "id": "fetiches-009",
-        "text": "{p2} cobre os olhos de {p1} com as mãos e {p3} beija {p1} na boca; {p1} tenta adivinhar quem beijou antes de abrir os olhos.",
+        "text": "{p2} venda os olhos de {p1} e {p3} beija {p1} na boca; depois {p2} também beija {p1}, e {p1} tenta adivinhar quem beijou por último antes de abrir os olhos.",
         "requires": {
           "minPlayers": 3,
           "contact": [
@@ -4058,7 +4287,7 @@ window.challenges = [
       },
       {
         "id": "fetiches-013",
-        "text": "{p1} sussurra para {p2} o que faria com {p3} se pudesse; {p3} escuta escondido e depois diz o que mais gostou de ouvir.",
+        "text": "{p1} sussurra para {p2} o que faria com {p3} se pudesse; {p3}, que topou ouvir de tocaia, depois diz o que mais gostou — ou passa.",
         "requires": {
           "minPlayers": 3,
           "contact": [
@@ -4071,7 +4300,7 @@ window.challenges = [
       },
       {
         "id": "fetiches-014",
-        "text": "{p1} assiste {p2} e {p3} se beijarem por 20 segundos, com as mãos para trás; se pedir para participar, {p2} decide se deixa.",
+        "text": "{p1} assiste {p2} e {p3} se beijarem por 20 segundos, com as mãos para trás; se pedir para participar, {p2} e {p3} decidem juntos se deixam — e só rola se todos estiverem a fim.",
         "requires": {
           "minPlayers": 3,
           "contact": [
@@ -4110,7 +4339,7 @@ window.challenges = [
       },
       {
         "id": "fetiches-017",
-        "text": "{p2} escolhe uma prenda leve para {p1} só por ter olhado demais para {p3}: {p1} deve beijar os pés ou as mãos de {p3} e agradecer.",
+        "text": "{p2} escolhe uma prenda leve para {p1} só por ter olhado demais para {p3}: {p1} deve beijar os pés ou as mãos de {p3} e agradecer — só se {p1} e {p3} toparem; qualquer um pode passar.",
         "requires": {
           "minPlayers": 3,
           "contact": [
@@ -4123,7 +4352,7 @@ window.challenges = [
       },
       {
         "id": "fetiches-018",
-        "text": "{p1} faz uma pose submissa ao lado de {p2} enquanto {p3} elogia {p2}; {p2} decide se {p1} merece um selinho de consolação.",
+        "text": "{p1} faz uma pose de submissão leve ao lado de {p2} enquanto {p3} elogia {p2}; se {p1} topar, {p2} decide se dá um selinho de consolação.",
         "requires": {
           "minPlayers": 3,
           "contact": [
@@ -4157,7 +4386,7 @@ window.challenges = [
       },
       {
         "id": "fetiches-021",
-        "text": "{p1} tira uma foto ousada (sem mostrar o rosto) e mostra só para {p2}, que pode guardar por 1 minuto e depois apagar se quiser.",
+        "text": "{p1} tira uma foto ousada (sem mostrar o rosto) e mostra só para {p2}, que olha por 1 minuto e apaga na frente de {p1}; {p1} pode pedir para apagar antes.",
         "requires": {
           "minPlayers": 2,
           "contact": [
@@ -4171,24 +4400,15 @@ window.challenges = [
       },
       {
         "id": "fetiches-022",
-        "text": "{p1} e {p2} trocam de roupa na frente de {p3}, de costas um para o outro, enquanto {p3} comenta o que vê sem tocar.",
+        "text": "{p1} e {p2} trocam de roupa na frente de {p3}, de costas entre si, enquanto {p3} comenta o que vê sem tocar.",
         "requires": {
           "minPlayers": 3,
-          "contact": [
-            [
-              1,
-              3
-            ],
-            [
-              2,
-              3
-            ]
-          ]
+          "contact": []
         }
       },
       {
         "id": "fetiches-023",
-        "text": "{p1} grava um áudio gemendo o nome de {p2} por 15 segundos e envia para {p2} ouvir com o grupo em silêncio.",
+        "text": "{p1} grava um áudio gemendo o nome de {p2} por 15 segundos e envia para {p2} ouvir com o grupo em silêncio, combinado antes; {p2} pode passar e o áudio é apagado depois.",
         "requires": {
           "minPlayers": 2,
           "contact": [
@@ -4202,19 +4422,10 @@ window.challenges = [
       },
       {
         "id": "fetiches-024",
-        "text": "{p1} dança de olhos vendados por 30 segundos enquanto {p2} e {p3} circulam sem tocar, só observando e sussurrando elogios.",
+        "text": "{p1} dança de olhos vendados por 30 segundos enquanto {p2} e {p3} circulam sem tocar, só observando e sussurrando elogios; combinado antes, {p1} pode pedir para tirar a venda ou parar quando quiser.",
         "requires": {
           "minPlayers": 3,
-          "contact": [
-            [
-              1,
-              2
-            ],
-            [
-              1,
-              3
-            ]
-          ]
+          "contact": []
         }
       },
       {
@@ -4245,7 +4456,7 @@ window.challenges = [
       },
       {
         "id": "fetiches-027",
-        "text": "{p1} faz uma videochamada de 30 segundos para {p2} mostrando só o que quiser; {p2} assiste sem print e sem gravar.",
+        "text": "{p1} faz uma videochamada de 30 segundos para {p2} mostrando só o que quiser; {p2} assiste sem capturar a tela nem gravar.",
         "requires": {
           "minPlayers": 2,
           "contact": [
@@ -4284,7 +4495,7 @@ window.challenges = [
       },
       {
         "id": "fetiches-030",
-        "text": "{p1} sussurra para o grupo o que faria se fosse {p1:exibido} agora; {p2} escolhe uma parte do corpo de {p1} para ficar à mostra por 1 minuto.",
+        "text": "{p1} sussurra para {p2} o que faria se estivesse se exibindo agora; {p2} sugere uma parte do corpo de {p1} para ficar à mostra por 1 minuto, mas {p1} escolhe se aceita, até onde mostra e pode passar.",
         "requires": {
           "minPlayers": 2,
           "contact": [
@@ -4336,7 +4547,7 @@ window.challenges = [
       },
       {
         "id": "fetiches-034",
-        "text": "{p1} passa gel ou óleo nas costas de {p2} e desliza o próprio corpo por cima por 20 segundos, só de lingerie ou {p1:nu}.",
+        "text": "{p1} passa gel ou óleo nas costas de {p2} e desliza o próprio corpo por cima por 20 segundos, de lingerie, roupa íntima ou {p1:nu}, como {p1} preferir, parando se {p2} pedir.",
         "requires": {
           "minPlayers": 2,
           "contact": [
@@ -4362,7 +4573,7 @@ window.challenges = [
       },
       {
         "id": "fetiches-036",
-        "text": "{p1} massageia a nuca e o pescoço de {p2} enquanto sussurra elogios picantes; {p2} fica de olhos fechados e só responde com gemidos ou palavras.",
+        "text": "{p1} massageia a nuca e o pescoço de {p2} enquanto sussurra elogios picantes; se {p2} quiser, fica de olhos fechados e responde com gemidos ou palavras, podendo pedir para parar quando quiser.",
         "requires": {
           "minPlayers": 2,
           "contact": [
@@ -4375,7 +4586,7 @@ window.challenges = [
       },
       {
         "id": "fetiches-037",
-        "text": "{p1} passa um objeto frio ou morno (gelo, colher, óleo) pelo tronco de {p2} por 30 segundos, longe de zonas íntimas se {p2} preferir.",
+        "text": "{p1} passa um objeto frio ou morno (como gelo embrulhado ou uma colher) ou um pouco de óleo pelo tronco de {p2} por 30 segundos, testando a temperatura antes, longe de zonas íntimas se {p2} preferir, e parando se {p2} pedir.",
         "requires": {
           "minPlayers": 2,
           "contact": [
@@ -4388,7 +4599,7 @@ window.challenges = [
       },
       {
         "id": "fetiches-038",
-        "text": "{p1} faz carinho de 1 minuto na virilha de {p2} por cima da roupa, bem devagar, enquanto {p2} não pode mexer os quadris.",
+        "text": "{p1} faz carinho de 1 minuto na virilha de {p2} por cima da roupa, bem devagar, combinado antes, enquanto {p2} tenta manter os quadris parados; {p2} pode pedir para parar ou passar quando quiser.",
         "requires": {
           "minPlayers": 2,
           "contact": [
@@ -4401,7 +4612,7 @@ window.challenges = [
       },
       {
         "id": "fetiches-039",
-        "text": "{p1} massageia as mãos de {p2} e depois chupa um dedo de cada vez por 15 segundos, olhando nos olhos.",
+        "text": "{p1} massageia as mãos de {p2} e depois chupa um dedo de cada vez, 15 segundos no total ou até {p2} dizer 'chega', olhando nos olhos.",
         "requires": {
           "minPlayers": 2,
           "contact": [
@@ -4427,7 +4638,7 @@ window.challenges = [
       },
       {
         "id": "fetiches-041",
-        "text": "{p1} usa a boca para beijar e mordiscar de leve o pescoço, os ombros e {p2:peito_de} por 1 minuto.",
+        "text": "{p1} usa a boca para beijar e mordiscar de leve o pescoço, os ombros e {p2:peito_de} por 1 minuto, se {p2} quiser e podendo parar quando pedir.",
         "requires": {
           "minPlayers": 2,
           "contact": [
@@ -4482,7 +4693,7 @@ window.challenges = [
       },
       {
         "id": "fetiches-045",
-        "text": "{p1} beija {p2}, {p2} beija {p3}, e {p3} escolhe se beija {p1} ou passa a vez; todos podem rir no meio.",
+        "text": "{p1} beija {p2}, {p2} beija {p3}, e {p3} escolhe se beija {p1} (só se os dois toparem) ou passa a vez; todos podem rir no meio.",
         "requires": {
           "minPlayers": 3,
           "contact": [
@@ -4537,7 +4748,24 @@ window.challenges = [
       },
       {
         "id": "fetiches-049",
-        "text": "{p1} escolhe entre {p2} e {p3} quem beija {p1} por 15 segundos.",
+        "text": "{p1} fica de olhos vendados (com combinado e palavra de segurança) e {p2} e {p3} se revezam massageando seus pés por 20 segundos cada; {p1} pode pedir para parar e tenta adivinhar quem massageou por último.",
+        "requires": {
+          "minPlayers": 3,
+          "contact": [
+            [
+              1,
+              2
+            ],
+            [
+              1,
+              3
+            ]
+          ]
+        }
+      },
+      {
+        "id": "fetiches-050",
+        "text": "{p1} fica no centro e recebe 3 elogios picantes de {p2} e {p3}; se gostar de um dos elogios, pode pedir um brinde leve — ou um beijo de quem elogiou, só se a outra pessoa topar.",
         "requires": {
           "minPlayers": 3,
           "contact": [
@@ -4557,16 +4785,8 @@ window.challenges = [
         }
       },
       {
-        "id": "fetiches-050",
-        "text": "{p1} fica no centro e recebe 3 elogios picantes dos outros participantes; se gostar de um, pode pedir um beijo ou um carinho como recompensa.",
-        "requires": {
-          "minPlayers": 3,
-          "contact": []
-        }
-      },
-      {
         "id": "fetiches-051",
-        "text": "{p1} e {p2} vendam os olhos de {p3} e se revezam beijando o pescoço de {p3} por 20 segundos; {p3} tenta adivinhar quem está beijando.",
+        "text": "{p1} e {p2} vendam os olhos de {p3} (com combinado e palavra de segurança) e se revezam beijando o pescoço de {p3} por 20 segundos cada; {p3} tenta adivinhar quem está beijando e pode pedir para parar quando quiser.",
         "requires": {
           "minPlayers": 3,
           "contact": [
@@ -4583,7 +4803,7 @@ window.challenges = [
       },
       {
         "id": "fetiches-052",
-        "text": "{p1}, {p2}, {p3} e {p4} fazem uma fila de massagem: cada um massageia a cintura e os quadris de quem está à frente por 15 segundos, com roupa por cima.",
+        "text": "{p1}, {p2}, {p3} e {p4} fazem uma roda de massagem: cada um massageia a cintura e os quadris de quem está à direita por 15 segundos, com roupa por cima.",
         "requires": {
           "minPlayers": 4,
           "contact": "ring"
@@ -4591,7 +4811,7 @@ window.challenges = [
       },
       {
         "id": "fetiches-053",
-        "text": "{p1} e {p2} escolhem um segredo picante para contar ao grupo; {p3} decide se a história vale um brinde ou uma prenda leve para o contador.",
+        "text": "{p1} e {p2} escolhem um segredo picante (pode ser inventado ou leve) para contar ao grupo; {p3} decide se a história rende um brinde ao grupo ou uma prenda leve para quem contou, e quem conta pode passar.",
         "requires": {
           "minPlayers": 3,
           "contact": []
@@ -4599,7 +4819,7 @@ window.challenges = [
       },
       {
         "id": "fetiches-054",
-        "text": "{todos} formam duplas por sorteio para 30 segundos de dança coladinha; cada dupla pode escolher a distância e encerrar antes se quiser.",
+        "text": "{todos} formam duplas por sorteio para 30 segundos de dança coladinha (se o número for ímpar, quem sobrar escolhe entre formar um trio ou ficar de jurado); cada dupla pode escolher a distância e encerrar antes se quiser.",
         "requires": {
           "minPlayers": 2,
           "contact": "spread"
@@ -4607,15 +4827,15 @@ window.challenges = [
       },
       {
         "id": "fetiches-055",
-        "text": "{todos} votam em quem tem o sorriso mais safado do grupo; a pessoa eleita escolhe dois participantes para um beijo triplo na bochecha ou na boca.",
+        "text": "{todos} votam em quem tem o sorriso mais safado do grupo; a pessoa eleita escolhe dois participantes que toparem para um beijo triplo na bochecha ou na boca, podendo passar.",
         "requires": {
           "minPlayers": 3,
-          "contact": "spread"
+          "contact": "spread2"
         }
       },
       {
         "id": "fetiches-056",
-        "text": "{todos} escrevem uma ordem picante leve num papel; cada pessoa sorteia uma ordem para cumprir com alguém do grupo, podendo trocar ou passar uma vez.",
+        "text": "{todos} escrevem uma ordem picante leve num papel; cada pessoa sorteia uma ordem para cumprir com alguém do grupo, podendo trocar ou passar quando quiser; ordens valem só se a pessoa sorteada topar.",
         "requires": {
           "minPlayers": 2,
           "contact": "spread"
@@ -4623,7 +4843,7 @@ window.challenges = [
       },
       {
         "id": "fetiches-057",
-        "text": "{p1} escolhe uma palavra proibida para a noite e tenta fazer {p2} dizê-la com sussurros e provocações leves por 30 segundos; quem falar primeiro ganha um pedido leve.",
+        "text": "{p1} escolhe uma palavra proibida para a noite e tenta fazer {p2} dizê-la com sussurros e provocações leves por 30 segundos; se {p2} falar a palavra, {p1} ganha um pedido leve; se {p1} falar primeiro, {p2} ganha.",
         "requires": {
           "minPlayers": 2,
           "contact": [
@@ -4650,7 +4870,7 @@ window.challenges = [
       },
       {
         "id": "fetiches-059",
-        "text": "{p1} usa uma venda em {p2} e passa 30 segundos tocando {p2} com as mãos e a boca por cima da roupa, sem avisar onde vai tocar.",
+        "text": "{p1} coloca uma venda em {p2} (com limites combinados antes e uma palavra de segurança) e passa 30 segundos tocando {p2} com as mãos e a boca por cima da roupa, sem avisar onde vai tocar; {p2} pode mandar parar a qualquer momento.",
         "requires": {
           "minPlayers": 2,
           "contact": [
@@ -4663,7 +4883,7 @@ window.challenges = [
       },
       {
         "id": "fetiches-060",
-        "text": "{p1} escolhe um brinquedo ou acessório erótico (ou os dedos, se não tiver) e usa em {p2} por 1 minuto, no ritmo que {p2} pedir.",
+        "text": "{p1} escolhe um brinquedo ou acessório erótico (ou os dedos, se não tiver) e usa em {p2} por até 1 minuto, com brinquedo limpo e combinado antes, no ritmo que {p2} pedir; {p2} pode mandar parar quando quiser.",
         "requires": {
           "minPlayers": 2,
           "contact": [
@@ -4676,7 +4896,7 @@ window.challenges = [
       },
       {
         "id": "fetiches-061",
-        "text": "{p1} fica no centro enquanto {p2}, {p3}, {p4} e {p5} fazem uma roda de beijos e carinhos por cima da roupa, 15 segundos cada.",
+        "text": "{p1} fica no centro enquanto {p2}, {p3}, {p4} e {p5} fazem uma roda de beijos e carinhos por cima da roupa, 15 segundos cada, se {p1} topar; {p1} pode dizer 'chega' ou passar quando quiser.",
         "requires": {
           "minPlayers": 5,
           "contact": {
@@ -4686,7 +4906,7 @@ window.challenges = [
       },
       {
         "id": "fetiches-062",
-        "text": "{p1} e {p2} se beijam enquanto {p3} beija o pescoço de {p1}, {p4} acaricia as coxas de {p2} e {p5} só assiste e dá ordens.",
+        "text": "{p1} e {p2} se beijam enquanto {p3} beija o pescoço de {p1}, {p4} acaricia as coxas de {p2} e {p5} só assiste e dá ordens dentro do combinado, e qualquer um pode passar ou pausar quando quiser.",
         "requires": {
           "minPlayers": 5,
           "contact": [
@@ -4748,7 +4968,7 @@ window.challenges = [
       },
       {
         "id": "fetiches-065",
-        "text": "{p1} e {p2} comandam uma fila de massagem com {p3}, {p4}, {p5}, {p6} e {p7}; cada pessoa recebe 20 segundos de carinho nos ombros e passa a vez.",
+        "text": "{p1} e {p2} puxam uma roda de massagem com {p3}, {p4}, {p5}, {p6} e {p7}; cada pessoa massageia os ombros de quem está à direita por 20 segundos e passa a vez, podendo passar se não quiser.",
         "requires": {
           "minPlayers": 7,
           "contact": "ring"
@@ -4756,7 +4976,7 @@ window.challenges = [
       },
       {
         "id": "fetiches-066",
-        "text": "{p1} fica de olhos vendados e tenta adivinhar quem {p1:o_a} beijou entre {p2}, {p3}, {p4}, {p5}, {p6} e {p7}; cada um beija uma vez e pode rir.",
+        "text": "{p1} fica de olhos vendados (com combinado e palavra de segurança) e tenta adivinhar quem {p1:o_a} beijou entre {p2}, {p3}, {p4}, {p5}, {p6} e {p7}; cada um beija uma vez, quem não quiser pode passar e todos podem rir.",
         "requires": {
           "minPlayers": 7,
           "contact": {
@@ -4766,7 +4986,7 @@ window.challenges = [
       },
       {
         "id": "fetiches-067",
-        "text": "Batata quente do flerte: {p1}, {p2}, {p3}, {p4}, {p5}, {p6}, {p7} e {p8} passam uma frase picante para quem está à direita; quando {p1} bater palmas, quem estiver com a vez beija quem escolher.",
+        "text": "Batata quente do flerte: {p1}, {p2}, {p3}, {p4}, {p5}, {p6}, {p7} e {p8} passam uma frase picante para quem está à direita; quando {p1} bater palmas, quem estiver com a vez escolhe alguém que tope para beijar — ou passa a vez.",
         "requires": {
           "minPlayers": 8,
           "contact": "spread"
@@ -4782,7 +5002,7 @@ window.challenges = [
       },
       {
         "id": "fetiches-069",
-        "text": "{p1} escolhe {p2} e {p3} para um beijo triplo, enquanto as outras seis pessoas fazem uma roda de elogios; quem não quiser beijar pode só abraçar.",
+        "text": "{p1} escolhe {p2} e {p3} para um beijo triplo, enquanto o restante do grupo faz uma roda de elogios; quem não quiser beijar pode só abraçar.",
         "requires": {
           "minPlayers": 9,
           "contact": [
@@ -4803,7 +5023,7 @@ window.challenges = [
       },
       {
         "id": "fetiches-070",
-        "text": "{p1} passa 1 minuto sendo {p1:provocado} por {p2}, {p3}, {p4}, {p5}, {p6}, {p7}, {p8} e {p9} com beijos e toques por cima da roupa, um de cada vez, sem poder tocar de volta.",
+        "text": "{p1} passa 1 minuto sendo {p1:provocado} por {p2}, {p3}, {p4}, {p5}, {p6}, {p7}, {p8} e {p9} com beijos e toques por cima da roupa, um de cada vez, sem poder tocar de volta — mas com limites combinados antes; {p1} pode pausar, escolher os limites ou encerrar quando quiser.",
         "requires": {
           "minPlayers": 9,
           "contact": {
@@ -4813,7 +5033,7 @@ window.challenges = [
       },
       {
         "id": "fetiches-071",
-        "text": "{todos} formam uma roda de sussurros: cada pessoa tem 10 segundos para contar um fetiche no ouvido de quem está à direita; ninguém é obrigado a revelar depois.",
+        "text": "{todos} formam uma roda de sussurros: cada pessoa tem 10 segundos para contar um fetiche leve, inventar ou passar a vez no ouvido de quem está à direita; ninguém precisa revelar depois.",
         "requires": {
           "minPlayers": 10,
           "contact": "ring"
@@ -4821,7 +5041,7 @@ window.challenges = [
       },
       {
         "id": "fetiches-072",
-        "text": "Com {todos} em fila, cada pessoa dá um beijo em {p1} e diz um elogio em voz alta antes de passar a vez.",
+        "text": "Com {todos} em fila, os demais dão um beijo em {p1} e dizem um elogio em voz alta antes de passar a vez; quem não quiser beijar pode só elogiar e {p1} pode passar.",
         "requires": {
           "minPlayers": 10,
           "contact": {
@@ -4831,7 +5051,7 @@ window.challenges = [
       },
       {
         "id": "fetiches-073",
-        "text": "{p1} propõe um round de ballbusting leve: dá um tapa {p2:saco_em} e segura a mão por 5 segundos, começando devagar; {p2} dita a força.",
+        "text": "{p1} propõe um round de ballbusting leve: dá um tapa {p2:saco_em} e mantém a mão no lugar por 5 segundos, começando bem devagar; {p2} dita a força e pode negar ou passar quando quiser.",
         "requires": {
           "minPlayers": 2,
           "contact": [
@@ -4847,7 +5067,7 @@ window.challenges = [
       },
       {
         "id": "fetiches-074",
-        "text": "{p1} aperta {p2:saco_de} com a mão fechada em 3 níveis de força, 5 segundos cada; {p2} escolhe se quer mais ou diz 'chega'.",
+        "text": "{p1} aperta {p2:saco_de} com a mão fechada em até 3 níveis de força, 5 segundos cada, começando bem de leve; {p2} escolhe se quer mais ou diz 'chega'.",
         "requires": {
           "minPlayers": 2,
           "contact": [
@@ -4863,7 +5083,7 @@ window.challenges = [
       },
       {
         "id": "fetiches-075",
-        "text": "{p1} usa a palma da mão para dar 5 tapas {p2:saco_em}, aumentando a força a cada tapa; {p2} conta em voz alta.",
+        "text": "{p1} usa a palma da mão para dar até 5 tapas leves {p2:saco_em}, começando bem devagar e aumentando só se {p2} pedir; {p2} conta em voz alta e pode dizer 'chega' ou passar quando quiser.",
         "requires": {
           "minPlayers": 2,
           "contact": [
@@ -4879,7 +5099,7 @@ window.challenges = [
       },
       {
         "id": "fetiches-076",
-        "text": "{p1} dá 3 socos leves {p2:saco_em}, usando um pano dobrado ou luva se quiser; {p2} controla a intensidade.",
+        "text": "{p1} dá até 3 socos leves {p2:saco_em}, usando um pano dobrado ou luva se quiser; {p2} controla a intensidade e pode negar ou passar a qualquer momento.",
         "requires": {
           "minPlayers": 2,
           "contact": [
@@ -4911,7 +5131,7 @@ window.challenges = [
       },
       {
         "id": "fetiches-078",
-        "text": "{p1} dá um chute de leve {p2:saco_em} com a parte macia do pé; repete mais duas vezes se {p2} pedir.",
+        "text": "{p1} dá um chute de leve {p2:saco_em} com a parte macia do pé, só se {p2} topar; repete mais duas vezes somente se {p2} pedir e para quando {p2} quiser.",
         "requires": {
           "minPlayers": 2,
           "contact": [
@@ -4927,7 +5147,7 @@ window.challenges = [
       },
       {
         "id": "fetiches-079",
-        "text": "{p1} dá um tapa de leve {p2:saco_em}, depois {p2} dá um tapa de leve {p1:saco_em}; repetem 3 rodadas, cada um controlando a própria força.",
+        "text": "{p1} dá um tapa de leve {p2:saco_em}, depois {p2} dá um tapa de leve {p1:saco_em}; repetem até 3 rodadas, cada um controlando a própria força; qualquer um pode negar ou parar quando quiser.",
         "requires": {
           "minPlayers": 2,
           "contact": [
@@ -4944,7 +5164,7 @@ window.challenges = [
       },
       {
         "id": "fetiches-080",
-        "text": "{p1} fica de pernas abertas e {p2}, {p3} e {p4} revezam um tapa leve {p1:saco_em} cada um, 5 segundos; {p1} escolhe quem pode repetir.",
+        "text": "{p1} fica de pernas abertas e {p2}, {p3} e {p4} se revezam em um tapa leve {p1:saco_em} cada um, com 5 segundos entre os tapas; {p1} pode negar, passar ou dizer 'chega' quando quiser e escolhe quem pode repetir.",
         "requires": {
           "minPlayers": 4,
           "contact": [
@@ -4968,7 +5188,7 @@ window.challenges = [
       },
       {
         "id": "fetiches-081",
-        "text": "{p1} comanda uma fila de ballbusting leve: {p2}, {p3} e {p4} dão um tapa {p1:saco_em} por vez enquanto {p1} agradece; {p1} escolhe a força com uma palavra.",
+        "text": "{p1} comanda uma fila de ballbusting leve: {p2}, {p3} e {p4} dão um tapa {p1:saco_em} por vez enquanto {p1} agradece; {p1} escolhe a força com uma palavra e pode negar ou encerrar quando quiser — e quem dá o tapa também pode passar.",
         "requires": {
           "minPlayers": 4,
           "contact": {
@@ -5013,7 +5233,7 @@ window.challenges = [
       },
       {
         "id": "fetiches-084",
-        "text": "{p1} dá um tapa de nível 2 {p2:saco_em} e depois massageia ao redor por 10 segundos; {p2} escolhe se quer o próximo tapa ou para aqui.",
+        "text": "{p1} dá um tapa moderado {p2:saco_em} e depois massageia ao redor por 10 segundos; {p2} escolhe se quer o próximo tapa ou para aqui.",
         "requires": {
           "minPlayers": 2,
           "contact": [
@@ -5045,7 +5265,7 @@ window.challenges = [
       },
       {
         "id": "fetiches-086",
-        "text": "{p1} dá 3 tapas de nível 3 {p2:saco_em}, alternando as mãos, e pergunta depois de cada um se {p2} quer continuar; se {p2} negar, o desafio acaba.",
+        "text": "{p1} dá até 3 tapas firmes {p2:saco_em}, alternando as mãos, e pergunta depois de cada um se {p2} quer continuar; se {p2} negar, o desafio acaba.",
         "requires": {
           "minPlayers": 2,
           "contact": [
@@ -5061,7 +5281,7 @@ window.challenges = [
       },
       {
         "id": "fetiches-087",
-        "text": "{p1} aperta {p2:saco_de} em 5 níveis crescentes, 3 segundos cada, mas só avança de nível se {p2} disser 'sim'; qualquer 'não' encerra.",
+        "text": "{p1} aperta {p2:saco_de} em até 5 níveis crescentes, começando bem de leve, 3 segundos cada, mas só avança de nível se {p2} disser 'sim'; qualquer 'não' encerra.",
         "requires": {
           "minPlayers": 2,
           "contact": [
@@ -5077,7 +5297,7 @@ window.challenges = [
       },
       {
         "id": "fetiches-088",
-        "text": "{p1} usa uma escova de cabelo ou objeto macio para dar 5 tapas de nível 2 {p2:saco_em}; {p2} escolhe a força de cada um e pode negar os próximos.",
+        "text": "{p1} usa uma escova de cerdas macias ou objeto macio para dar 5 tapas moderados {p2:saco_em}; {p2} escolhe a força de cada um e pode negar os próximos.",
         "requires": {
           "minPlayers": 2,
           "contact": [
@@ -5109,7 +5329,7 @@ window.challenges = [
       },
       {
         "id": "fetiches-090",
-        "text": "{p1} prende {p2:saco_de} com uma mão e dá 2 tapas com a outra, nível 2; {p2} diz 'sim' antes de cada tapa e pode negar o resto.",
+        "text": "{p1} prende {p2:saco_de} com uma mão e dá 2 tapas moderados com a outra; {p2} diz 'sim' antes de cada tapa e pode negar o resto.",
         "requires": {
           "minPlayers": 2,
           "contact": [
@@ -5157,7 +5377,7 @@ window.challenges = [
       },
       {
         "id": "fetiches-093",
-        "text": "{p1} dá um tapa de nível 4 {p2:saco_em} com a mão aberta e depois beija o pescoço de {p2}; {p2} só recebe se pedir e pode negar.",
+        "text": "{p1} só dá o tapa mais forte da escala (nível 4, com a mão aberta) {p2:saco_em} e o beijo no pescoço de {p2} se {p2} pedir e definir a força; {p2} pode negar ou parar quando quiser.",
         "requires": {
           "minPlayers": 2,
           "contact": [
@@ -5173,7 +5393,7 @@ window.challenges = [
       },
       {
         "id": "fetiches-094",
-        "text": "{p1} faz 3 rodadas de tapas nível 3 {p2:saco_em}, intercalando com carinho nas coxas de {p2}; a cada rodada {p2} pode negar ou encerrar.",
+        "text": "{p1} faz até 3 rodadas de tapas firmes {p2:saco_em}, intercalando com carinho nas coxas de {p2}; a cada rodada {p2} pode negar ou encerrar.",
         "requires": {
           "minPlayers": 2,
           "contact": [
@@ -5189,7 +5409,7 @@ window.challenges = [
       },
       {
         "id": "fetiches-095",
-        "text": "{p1} comanda um intervalo de ballbusting em dupla: {p2} e {p3} dão um tapa leve {p1:saco_em} por vez enquanto {p1} conta até 10; {p1} pode negar ou parar no meio.",
+        "text": "{p1} comanda uma rodada de ballbusting com dois ajudantes: {p2} e {p3} se revezam em tapas leves {p1:saco_em} até {p1} contar 10; {p1} pode negar ou parar no meio, e os ajudantes também podem passar.",
         "requires": {
           "minPlayers": 3,
           "contact": {
@@ -5202,7 +5422,7 @@ window.challenges = [
       },
       {
         "id": "fetiches-096",
-        "text": "{p1} fica de joelhos com as pernas abertas e {p2}, {p3} e {p4} se revezam em tapas de níveis 1, 2 e 3 {p1:saco_em}; {p1} pode negar qualquer nível e escolher quem para.",
+        "text": "{p1} fica de joelhos com as pernas abertas e {p2}, {p3} e {p4} se revezam em tapas leves {p1:saco_em}, subindo de nível (1 a 3) só se {p1} pedir; {p1} pode negar qualquer nível e dizer 'para' quando quiser.",
         "requires": {
           "minPlayers": 4,
           "contact": {
@@ -5215,7 +5435,7 @@ window.challenges = [
       },
       {
         "id": "fetiches-097",
-        "text": "{p1} orienta {p2} a dar tapas em {p3:saco_em} em 4 níveis, aumentando só se {p3} disser 'sim' e {p1} aprovar; {p3} pode negar ou passar a qualquer momento.",
+        "text": "{p1} orienta {p2} a dar tapas {p3:saco_em} em 4 níveis, aumentando só se {p3} disser 'sim' e {p1} aprovar; {p3} pode negar ou passar a qualquer momento.",
         "requires": {
           "minPlayers": 3,
           "contact": [
@@ -5226,6 +5446,82 @@ window.challenges = [
           ],
           "roles": {
             "3": "homem"
+          }
+        }
+      },
+      {
+        "id": "fetiches-098",
+        "text": "Depois do desafio, {p1} e {p2} tiram 1 minuto para conversar: cada um diz o que curtiu, o que quer ajustar e o que prefere deixar para depois; {p1} pode oferecer um abraço ou um carinho leve, se {p2} quiser, e qualquer um pode passar.",
+        "requires": {
+          "minPlayers": 2,
+          "contact": [
+            [
+              1,
+              2
+            ]
+          ]
+        }
+      },
+      {
+        "id": "fetiches-099",
+        "text": "{p1} escreve uma palavra picante com batom ou caneta própria para pele em um lugar que {p2} escolher (costas, braço ou barriga) e {p2} tenta adivinhar a palavra pelo toque dos dedos de {p1}, sem espiar; {p2} pode escolher não adivinhar e só sentir.",
+        "requires": {
+          "minPlayers": 2,
+          "contact": [
+            [
+              1,
+              2
+            ]
+          ]
+        }
+      },
+      {
+        "id": "fetiches-100",
+        "text": "{p1} ajoelha e beija os pés de {p2} por 30 segundos, dizendo entre um beijo e outro o que mais gostou; {p2} pode dizer 'chega' quando quiser e {p1} pode passar antes de começar.",
+        "requires": {
+          "minPlayers": 2,
+          "contact": [
+            [
+              1,
+              2
+            ]
+          ]
+        }
+      },
+      {
+        "id": "fetiches-101",
+        "text": "{p1} prende os pulsos de {p2} para cima com uma faixa macia, combinada antes, e passa 30 segundos fazendo carinho por cima da roupa; {p2} segura a ponta da faixa e pode soltar tudo ou passar quando quiser.",
+        "requires": {
+          "minPlayers": 2,
+          "contact": [
+            [
+              1,
+              2
+            ]
+          ]
+        }
+      },
+      {
+        "id": "fetiches-102",
+        "text": "{p1} e {p2} escolhem uma pose ousada para {p3} desenhar ou descrever em 30 segundos, sem tocar; cada um decide o quanto mostrar e pode encerrar antes.",
+        "requires": {
+          "minPlayers": 3,
+          "contact": []
+        }
+      },
+      {
+        "id": "fetiches-103",
+        "text": "{p1} pergunta a {p2} a força que ele quer hoje (de 1 a 3) e dá um único tapa com a mão aberta {p2:saco_em} nessa medida; {p2} pode reduzir a força, negar ou passar antes e depois.",
+        "requires": {
+          "minPlayers": 2,
+          "contact": [
+            [
+              1,
+              2
+            ]
+          ],
+          "roles": {
+            "2": "homem"
           }
         }
       }
@@ -5239,7 +5535,7 @@ window.challenges = [
     "cards": [
       {
         "id": "explicitos-001",
-        "text": "{p1} deve chupar {p2:orgao_de} por 1 minuto, sem pressa; {p2} comanda o ritmo.",
+        "text": "{p1} chupa {p2:orgao_de} por 1 minuto, sem pressa; {p2} comanda o ritmo e pode pedir para parar quando quiser.",
         "requires": {
           "minPlayers": 2,
           "contact": [
@@ -5247,13 +5543,12 @@ window.challenges = [
               1,
               2
             ]
-          ],
-          "secret": 1
+          ]
         }
       },
       {
         "id": "explicitos-002",
-        "text": "{p1} chupa {p2:orgao_de} por 1 minuto, olhando nos olhos de {p2} sempre que conseguir.",
+        "text": "{p1} chupa {p2:orgao_de} por 1 minuto, olhando nos olhos de {p2} sempre que conseguir; {p2} pode pedir para parar, rir ou trocar por beijos.",
         "requires": {
           "minPlayers": 2,
           "contact": [
@@ -5261,13 +5556,12 @@ window.challenges = [
               1,
               2
             ]
-          ],
-          "secret": 1
+          ]
         }
       },
       {
         "id": "explicitos-003",
-        "text": "{p1} deve lamber {p2:sensivel_de} por 30 segundos, só com a ponta da língua, enquanto {p2} segura o cabelo de {p1} se quiser.",
+        "text": "{p1} lambe {p2:sensivel_de} por 30 segundos, só com a ponta da língua, enquanto {p2} segura o cabelo de {p1} se quiser; {p2} guia o ritmo e pode pedir para parar.",
         "requires": {
           "minPlayers": 2,
           "contact": [
@@ -5280,7 +5574,7 @@ window.challenges = [
       },
       {
         "id": "explicitos-004",
-        "text": "{p1} faz sexo oral em {p2} até {p2} contar 30 segundos em voz alta, sem parar; se {p2} errar a contagem, {p1} começa de novo.",
+        "text": "Só se {p2} topar: {p1} faz sexo oral em {p2} enquanto {p2} conta 30 segundos em voz alta; se {p2} errar, {p1} espera a contagem recomeçar, e {p2} pode parar ou desistir da contagem quando quiser.",
         "requires": {
           "minPlayers": 2,
           "contact": [
@@ -5293,7 +5587,7 @@ window.challenges = [
       },
       {
         "id": "explicitos-005",
-        "text": "{p1} chupa {p2} enquanto {p2} está de pé {p2:encostado} na parede; {p2} pode segurar os ombros de {p1} para manter o equilíbrio.",
+        "text": "{p1} chupa {p2} enquanto {p2} está de pé, {p2:encostado} na parede; {p2} pode segurar os ombros de {p1} para manter o equilíbrio, ditar o ritmo ou pedir para parar.",
         "requires": {
           "minPlayers": 2,
           "contact": [
@@ -5306,7 +5600,7 @@ window.challenges = [
       },
       {
         "id": "explicitos-006",
-        "text": "{p1} e {p2} fazem 69 por 1 minuto, invertendo quem fica por cima na metade do tempo.",
+        "text": "Só se os dois toparem: {p1} e {p2} fazem 69 por 1 minuto, invertendo quem fica por cima na metade do tempo; qualquer um pode pedir para parar ou trocar por oral simples.",
         "requires": {
           "minPlayers": 2,
           "contact": [
@@ -5319,7 +5613,7 @@ window.challenges = [
       },
       {
         "id": "explicitos-007",
-        "text": "{p1} deve beijar, lamber e chupar {p2:peito_de} por 45 segundos, enquanto a mão de {p2} guia a cabeça de {p1}.",
+        "text": "{p1} beija, lambe e chupa {p2:peito_de} por 45 segundos, enquanto a mão de {p2} guia a cabeça de {p1}; {p2} pode pedir para parar ou mudar o ritmo quando quiser.",
         "requires": {
           "minPlayers": 2,
           "contact": [
@@ -5345,7 +5639,7 @@ window.challenges = [
       },
       {
         "id": "explicitos-009",
-        "text": "{p1} deve beijar o corpo de {p2} descendo até a virilha, dar 3 lambidas e depois escolher se continua ou para.",
+        "text": "{p1} beija o corpo de {p2} descendo até a virilha, dá 3 lambidas e escolhe se continua ou para; só se {p2} topar, e {p2} pode pedir para parar a qualquer momento.",
         "requires": {
           "minPlayers": 2,
           "contact": [
@@ -5358,7 +5652,7 @@ window.challenges = [
       },
       {
         "id": "explicitos-010",
-        "text": "{p1} chupa {p2} enquanto {p3} assiste de perto e dá instruções de ritmo; {p2} pode escolher quem manda mais.",
+        "text": "{p1} chupa {p2} enquanto {p3} assiste de perto e dá instruções de ritmo, se topar; {p2} escolhe quem comanda mais e pode pedir para parar quando quiser.",
         "requires": {
           "minPlayers": 3,
           "contact": [
@@ -5371,7 +5665,7 @@ window.challenges = [
       },
       {
         "id": "explicitos-011",
-        "text": "{p1} faz oral em {p2} por 30 segundos enquanto {p3} beija {p2} na boca; depois todos trocam de posição em rodízio.",
+        "text": "Só se todos toparem: {p1} faz oral em {p2} por 30 segundos enquanto {p3} beija {p2} na boca; depois o rodízio de posições só continua se todos quiserem.",
         "requires": {
           "minPlayers": 3,
           "contact": "all"
@@ -5379,7 +5673,7 @@ window.challenges = [
       },
       {
         "id": "explicitos-012",
-        "text": "{p1} deve chupar {p2} até arrancar um gemido alto; depois {p3} escolhe se é {p1} ou {p2} quem chupa {p3} por 30 segundos.",
+        "text": "Só se todos toparem: {p1} chupa {p2} até {p2} gemer ou pedir para parar; depois {p3} escolhe, entre {p1} e {p2}, quem topar chupar {p3} por 30 segundos.",
         "requires": {
           "minPlayers": 3,
           "contact": [
@@ -5404,7 +5698,7 @@ window.challenges = [
       },
       {
         "id": "explicitos-013",
-        "text": "{p1} chupa {p2} enquanto {p3} faz carinho em {p1} por trás, por 30 segundos.",
+        "text": "Só se todos toparem: {p1} chupa {p2} enquanto {p3} faz carinho nas costas de {p1} por 30 segundos; qualquer um pode pedir para parar.",
         "requires": {
           "minPlayers": 3,
           "contact": [
@@ -5421,7 +5715,7 @@ window.challenges = [
       },
       {
         "id": "explicitos-014",
-        "text": "{p1} escolhe entre {p2} e {p3} quem recebe sexo oral por 30 segundos, enquanto o outro tem que assistir sem tocar até o fim.",
+        "text": "{p1} escolhe quem topar entre {p2} e {p3} para receber sexo oral de {p1} por 30 segundos; o outro pode assistir sem tocar ou esperar, e todos podem pedir para parar.",
         "requires": {
           "minPlayers": 3,
           "contact": [
@@ -5442,7 +5736,7 @@ window.challenges = [
       },
       {
         "id": "explicitos-015",
-        "text": "{todos} em roda escolhem quem recebe sexo oral de quem por 30 segundos; a pessoa escolhida pode aceitar, trocar por beijo ou passar.",
+        "text": "{todos} escolhem, em roda ou em dupla, quem recebe sexo oral de quem por 30 segundos; a pessoa escolhida pode aceitar, trocar por beijo ou passar.",
         "requires": {
           "minPlayers": 2,
           "contact": "anypair"
@@ -5450,7 +5744,7 @@ window.challenges = [
       },
       {
         "id": "explicitos-016",
-        "text": "{p1} deve masturbar {p2:orgao_de} com os dedos enquanto {p2} senta no colo de {p3} e beija {p3} por 1 minuto.",
+        "text": "Só se todos toparem: {p1} masturba {p2:orgao_de} com os dedos enquanto {p2} senta no colo de {p3} e beija {p3} por 1 minuto; qualquer um pode pedir para parar.",
         "requires": {
           "minPlayers": 3,
           "contact": [
@@ -5467,7 +5761,7 @@ window.challenges = [
       },
       {
         "id": "explicitos-017",
-        "text": "{p1} masturba {p2:orgao_de} com a mão por 1 minuto, enquanto {p2} manda mais devagar ou mais rápido.",
+        "text": "{p1} masturba {p2:orgao_de} com a mão por 1 minuto, no ritmo que {p2} mandar; {p2} pode pedir para ir mais devagar, mais rápido ou parar quando quiser.",
         "requires": {
           "minPlayers": 2,
           "contact": [
@@ -5480,7 +5774,7 @@ window.challenges = [
       },
       {
         "id": "explicitos-018",
-        "text": "{p1} usa os dedos para dedar {p2} por 30 segundos enquanto beija o pescoço de {p2}; {p2} pode guiar a mão de {p1}.",
+        "text": "{p1} deda {p2:receber} de {p2} por 30 segundos enquanto beija o pescoço de {p2}; {p2} guia a mão de {p1} e pode pedir para parar quando quiser.",
         "requires": {
           "minPlayers": 2,
           "contact": [
@@ -5493,7 +5787,7 @@ window.challenges = [
       },
       {
         "id": "explicitos-019",
-        "text": "{p1} deve masturbar {p2} por 1 minuto enquanto {p2} está de olhos vendados e com as mãos atadas ou para trás.",
+        "text": "Só se {p2} topar: {p1} masturba {p2} por 1 minuto com {p2} de olhos vendados e as mãos atadas de leve ou para trás; {p2} escolhe uma palavra de segurança para parar na hora.",
         "requires": {
           "minPlayers": 2,
           "contact": [
@@ -5506,7 +5800,7 @@ window.challenges = [
       },
       {
         "id": "explicitos-020",
-        "text": "{p1} e {p2} se masturbam ao mesmo tempo, olhando um para o outro, por 1 minuto; quem gozar primeiro comanda a próxima carta.",
+        "text": "Só se os dois toparem: {p1} e {p2} se masturbam ao mesmo tempo, olhando um para o outro, por 1 minuto; sem obrigação de gozar, e quem gozar primeiro comanda a próxima carta.",
         "requires": {
           "minPlayers": 2,
           "contact": [
@@ -5519,7 +5813,7 @@ window.challenges = [
       },
       {
         "id": "explicitos-021",
-        "text": "{p1} masturba {p2} enquanto {p3} beija e acaricia {p1} por 30 segundos; todos podem trocar de papel depois.",
+        "text": "Só se todos toparem: {p1} masturba {p2} enquanto {p3} beija e acaricia {p1} por 30 segundos; depois todos podem trocar de papel, repetir ou parar.",
         "requires": {
           "minPlayers": 3,
           "contact": [
@@ -5549,7 +5843,7 @@ window.challenges = [
       },
       {
         "id": "explicitos-023",
-        "text": "{p1} escolhe um brinquedo (ou usa os dedos) para masturbar {p2} por 1 minuto enquanto {p2} não pode gozar; se chegar perto, avisa e {p1} pausa.",
+        "text": "Só se {p2} topar: {p1} usa um brinquedo que {p2} aceite (ou os dedos) para masturbar {p2} por 1 minuto, sem deixar gozar; se {p2} chegar perto, avisa e {p1} pausa; {p2} pode encerrar quando quiser.",
         "requires": {
           "minPlayers": 2,
           "contact": [
@@ -5562,7 +5856,7 @@ window.challenges = [
       },
       {
         "id": "explicitos-024",
-        "text": "{p1} deda {p2} por 30 segundos enquanto olha para {p3}, que manda elogios ou ordens; {p2} pode escolher quem olha para quem.",
+        "text": "Só se todos toparem: {p1} deda {p2:receber} de {p2} por 30 segundos enquanto olha para {p3}, que manda elogios ou ordens; {p2} escolhe para quem {p1} olha e pode pedir para parar.",
         "requires": {
           "minPlayers": 3,
           "contact": [
@@ -5575,7 +5869,7 @@ window.challenges = [
       },
       {
         "id": "explicitos-025",
-        "text": "{p1} deve masturbar {p2:orgao_de} bem devagar por 45 segundos, sem deixar gozar; {p2} pode pedir para acelerar uma vez.",
+        "text": "Só se {p2} topar: {p1} masturba {p2:orgao_de} bem devagar por 45 segundos, sem deixar gozar; {p2} pode pedir para acelerar, desacelerar ou parar quando quiser.",
         "requires": {
           "minPlayers": 2,
           "contact": [
@@ -5588,7 +5882,7 @@ window.challenges = [
       },
       {
         "id": "explicitos-026",
-        "text": "{p1} deita de pernas abertas e {p2} usa uma pena, gelo ou os dedos para provocar {p1} por 45 segundos, sem penetrar.",
+        "text": "Só se {p1} topar: {p1} deita de pernas abertas e {p2} usa uma pena, os dedos ou gelo embrulhado para provocar {p1} por 45 segundos, sem penetrar; {p1} pode pedir para parar ou tirar o gelo.",
         "requires": {
           "minPlayers": 2,
           "contact": [
@@ -5601,7 +5895,7 @@ window.challenges = [
       },
       {
         "id": "explicitos-027",
-        "text": "{p1} faz uma dedada em {p2} enquanto {p3} beija {p2} e segura as mãos de {p2}; {p2} decide quem continua quando alguém cansar.",
+        "text": "Só se todos toparem: {p1} deda {p2:receber} de {p2} enquanto {p3} beija {p2} e segura as mãos de {p2} de leve; {p2} escolhe quem continua e pode pedir para parar ou soltar as mãos.",
         "requires": {
           "minPlayers": 3,
           "contact": [
@@ -5618,7 +5912,7 @@ window.challenges = [
       },
       {
         "id": "explicitos-028",
-        "text": "{p1} deve masturbar {p2} por 1 minuto com a mão dominante e depois trocar para a outra mão sem parar.",
+        "text": "Só se {p2} topar: {p1} masturba {p2} por 1 minuto com a mão dominante e depois troca para a outra, no ritmo que {p2} pedir; {p2} pode pedir uma pausa ou parar.",
         "requires": {
           "minPlayers": 2,
           "contact": [
@@ -5644,10 +5938,10 @@ window.challenges = [
       },
       {
         "id": "explicitos-030",
-        "text": "{todos} escolhem uma pessoa para ser masturbada por duas mãos ao mesmo tempo por 30 segundos, e a pessoa pode interromper a qualquer momento.",
+        "text": "{todos} escolhem uma pessoa que topar para ser masturbada por duas mãos de duas pessoas diferentes ao mesmo tempo por 30 segundos; ela pode interromper a qualquer momento.",
         "requires": {
           "minPlayers": 3,
-          "contact": "spread"
+          "contact": "spread2"
         }
       },
       {
@@ -5665,7 +5959,7 @@ window.challenges = [
       },
       {
         "id": "explicitos-032",
-        "text": "{p1} senta {p2:senta_em} por 30 segundos e quica devagar, olhando nos olhos de {p2}; {p2} pode ditar o ritmo.",
+        "text": "Só se os dois toparem: {p1} senta {p2:senta_em} por 30 segundos e quica devagar, olhando nos olhos de {p2}; {p2} pode ditar o ritmo e qualquer um pode pedir para parar.",
         "requires": {
           "minPlayers": 2,
           "contact": [
@@ -5678,7 +5972,7 @@ window.challenges = [
       },
       {
         "id": "explicitos-033",
-        "text": "{p1} fode {p2:orgao_de} com os dedos enquanto {p2} rebola no colo de {p3}; depois {p2} escolhe qual dos dois continua.",
+        "text": "Só se todos toparem: {p1} deda {p2:receber} de {p2} enquanto {p2} rebola no colo de {p3}; depois {p2} escolhe se continua com {p1}, com {p3} ou com os dois, e pode pedir para parar.",
         "requires": {
           "minPlayers": 3,
           "contact": [
@@ -5695,7 +5989,7 @@ window.challenges = [
       },
       {
         "id": "explicitos-034",
-        "text": "{p1} penetra {p2} por trás por 30 segundos enquanto puxa o cabelo de {p2} de leve, se {p2} gostar; {p2} manda na intensidade.",
+        "text": "Só se {p2} topar: {p1} penetra {p2} por trás durante 30 segundos, com lubrificante e o que os dois combinarem, e puxa o cabelo de {p2} de leve se {p2} gostar; {p2} manda na intensidade e pode pedir para parar.",
         "requires": {
           "minPlayers": 2,
           "contact": [
@@ -5708,7 +6002,7 @@ window.challenges = [
       },
       {
         "id": "explicitos-035",
-        "text": "{p1} e {p2} transam em uma posição que nunca tentaram por 1 minuto.",
+        "text": "Só se os dois toparem: {p1} e {p2} transam por 1 minuto em uma posição que nenhum dos dois tenha tentado e que ambos queiram experimentar; se não rolar, escolham outra ou passem.",
         "requires": {
           "minPlayers": 2,
           "contact": [
@@ -5721,7 +6015,7 @@ window.challenges = [
       },
       {
         "id": "explicitos-036",
-        "text": "{p1} deve foder {p2} enquanto {p3} assiste de perto e narra o ritmo; se quiserem, {p1} e {p2} trocam de posição.",
+        "text": "Só se todos toparem: {p1} fode {p2} enquanto {p3} assiste de perto e narra o ritmo; {p2} pode ditar a intensidade ou pedir para parar, e o casal só troca de posição se quiser.",
         "requires": {
           "minPlayers": 3,
           "contact": [
@@ -5734,7 +6028,7 @@ window.challenges = [
       },
       {
         "id": "explicitos-037",
-        "text": "{p1} senta na cara de {p2} por 30 segundos enquanto {p3} beija {p1}; {p2} usa a língua e as mãos, e {p1} pode se levantar quando quiser.",
+        "text": "Só se todos toparem: {p1} senta na cara de {p2} por 30 segundos enquanto {p3} beija {p1}; {p2} usa a língua e as mãos, {p1} se levanta quando quiser e {p2} pode dar dois tapinhas para pedir ar.",
         "requires": {
           "minPlayers": 3,
           "contact": [
@@ -5751,7 +6045,7 @@ window.challenges = [
       },
       {
         "id": "explicitos-038",
-        "text": "{p1} fode {p2} por 30 segundos com as mãos de {p2} presas acima da cabeça, e depois {p2} assume o controle.",
+        "text": "Só se os dois toparem: {p1} fode {p2} por 30 segundos, com lubrificante e as mãos de {p2} presas de leve acima da cabeça; {p2} pode pedir para soltar ou parar e depois assume o controle se {p1} quiser.",
         "requires": {
           "minPlayers": 2,
           "contact": [
@@ -5777,7 +6071,7 @@ window.challenges = [
       },
       {
         "id": "explicitos-040",
-        "text": "{p1} penetra {p2} com os dedos ou um brinquedo por 30 segundos enquanto {p3} chupa {p2}; {p2} só precisa relaxar e aproveitar.",
+        "text": "Só se todos toparem: {p1} penetra {p2} com os dedos ou um brinquedo, com lubrificante, por 30 segundos enquanto {p3} chupa {p2}; {p2} pode pedir para parar ou mudar o ritmo.",
         "requires": {
           "minPlayers": 3,
           "contact": [
@@ -5794,7 +6088,7 @@ window.challenges = [
       },
       {
         "id": "explicitos-041",
-        "text": "{p1} e {p2} fazem sexo anal ou vaginal por 30 segundos, conforme toparem, e {p3} fica encarregado de passar o lubrificante e elogiar.",
+        "text": "{p1} e {p2} fazem sexo anal ou vaginal por 30 segundos, com pau, prótese ou dildo, conforme toparem, e {p3} ajuda passando lubrificante e elogiando; só vale se todos toparem e qualquer um pode parar.",
         "requires": {
           "minPlayers": 3,
           "contact": "all"
@@ -5802,7 +6096,7 @@ window.challenges = [
       },
       {
         "id": "explicitos-042",
-        "text": "{p1} fode {p2} de frente por 1 minuto sem tirar os olhos de {p3}; {p2} decide se {p3} pode chegar mais perto.",
+        "text": "Só se todos toparem: {p1} fode {p2} de frente por 1 minuto, olhando para {p3} se {p3} aceitar; {p2} decide se {p3} pode chegar mais perto e qualquer um pode pedir para parar.",
         "requires": {
           "minPlayers": 3,
           "contact": [
@@ -5815,7 +6109,7 @@ window.challenges = [
       },
       {
         "id": "explicitos-043",
-        "text": "{p1} deve transar com {p2} por 30 segundos em pé, encostados na parede, e {p3} segura a porta para ninguém interromper.",
+        "text": "Só se todos toparem: {p1} transa com {p2} por 30 segundos em pé, encostados na parede, enquanto {p3} fica de olho na porta para ninguém interromper; qualquer um pode parar.",
         "requires": {
           "minPlayers": 3,
           "contact": [
@@ -5828,7 +6122,7 @@ window.challenges = [
       },
       {
         "id": "explicitos-044",
-        "text": "{p1} e {p2} fazem uma disputa de quem aguenta mais tempo na penetração sem mudar de ritmo; quem perder obedece uma ordem leve.",
+        "text": "Só se os dois toparem: {p1} e {p2} brincam de quem fica mais tempo na penetração, sem pressa, com lubrificante e no ritmo combinado; qualquer um pode parar, e quem desistir primeiro recebe uma ordem leve, se aceitar.",
         "requires": {
           "minPlayers": 2,
           "contact": [
@@ -5841,7 +6135,7 @@ window.challenges = [
       },
       {
         "id": "explicitos-045",
-        "text": "{p1} fode {p2} por 30 segundos com os olhos vendados; {p2} tenta adivinhar quando {p1} vai parar e pode pedir para continuar.",
+        "text": "Só se os dois toparem: {p1} fode {p2} por 30 segundos com {p2} de olhos vendados; {p2} tenta adivinhar quando {p1} vai parar e pode pedir para parar ou continuar quando quiser.",
         "requires": {
           "minPlayers": 2,
           "contact": [
@@ -5854,7 +6148,7 @@ window.challenges = [
       },
       {
         "id": "explicitos-046",
-        "text": "{p1} deve lamber e chupar {p2} até fazer {p2} gozar, ou até {p2} pedir para parar; o que vier primeiro vale.",
+        "text": "Só se {p2} topar: {p1} lambe e chupa {p2:orgao_de} até {p2} gozar ou pedir para parar, o que vier primeiro; sem obrigação de gozar.",
         "requires": {
           "minPlayers": 2,
           "contact": [
@@ -5867,7 +6161,7 @@ window.challenges = [
       },
       {
         "id": "explicitos-047",
-        "text": "{p1} deve masturbar {p2} até {p2} gozar na mão de {p1}, no corpo de {p1} ou onde {p2} autorizar.",
+        "text": "Só se {p2} topar: {p1} masturba {p2} até {p2} gozar na mão de {p1}, no corpo de {p1} ou onde {p2} autorizar; {p2} pode pedir para parar ou mudar o ritmo quando quiser.",
         "requires": {
           "minPlayers": 2,
           "contact": [
@@ -5880,7 +6174,7 @@ window.challenges = [
       },
       {
         "id": "explicitos-048",
-        "text": "{p1} fica de joelhos e {p2} goza na boca ou no rosto de {p1}; {p1} pode desviar para {p1:peito_de} se preferir.",
+        "text": "Só se os dois toparem: {p1} fica de joelhos e {p2} goza na boca ou no rosto de {p1}; {p1} pode fechar os olhos, desviar para {p1:peito_de} ou pedir para parar.",
         "requires": {
           "minPlayers": 2,
           "contact": [
@@ -5893,7 +6187,7 @@ window.challenges = [
       },
       {
         "id": "explicitos-049",
-        "text": "{p1} e {p2} se masturbam juntos até gozarem ao mesmo tempo; quem chegar primeiro tem que ajudar o outro com a mão ou a boca.",
+        "text": "Só se os dois toparem: {p1} e {p2} se masturbam juntos tentando gozar na mesma hora, sem obrigação; quem terminar antes pode ajudar o outro com a mão ou a boca, se quiser.",
         "requires": {
           "minPlayers": 2,
           "contact": [
@@ -5919,20 +6213,24 @@ window.challenges = [
       },
       {
         "id": "explicitos-051",
-        "text": "{p1} faz {p2} gozar com a boca e depois beija {p3} com o gosto de {p2} na boca, se {p3} aceitar.",
+        "text": "Só se todos toparem: {p1} faz {p2} gozar com a boca (ou para quando {p2} pedir) e depois beija {p3} com o gosto de {p2} na boca, se {p1} e {p3} quiserem.",
         "requires": {
           "minPlayers": 3,
           "contact": [
             [
               1,
               2
+            ],
+            [
+              1,
+              3
             ]
           ]
         }
       },
       {
         "id": "explicitos-052",
-        "text": "{p1} deve gozar na frente de {p2} e {p3}, olhando para os dois, enquanto um segura a mão de {p1} e o outro elogia.",
+        "text": "Só se todos toparem: {p1} goza na frente de {p2} e {p3}, olhando para os dois, enquanto um segura a mão de {p1} e o outro elogia; ninguém é obrigado a gozar e qualquer um pode parar.",
         "requires": {
           "minPlayers": 3,
           "contact": [
@@ -5953,7 +6251,7 @@ window.challenges = [
       },
       {
         "id": "explicitos-053",
-        "text": "{p1} e {p2} devem gozar um dentro do outro ou na pele um do outro, no lugar que combinarem, e depois ficar 30 segundos abraçados.",
+        "text": "Só se os dois toparem: {p1} e {p2} gozam um dentro do outro ou na pele um do outro, onde combinarem, com proteção se quiserem, e depois ficam 30 segundos abraçados; sem obrigação de gozar.",
         "requires": {
           "minPlayers": 2,
           "contact": [
@@ -5966,7 +6264,7 @@ window.challenges = [
       },
       {
         "id": "explicitos-054",
-        "text": "{p1} fode {p2} enquanto {p3} chupa {p2} por 30 segundos; depois eles trocam de posição sem parar.",
+        "text": "Só se todos toparem: {p1} fode {p2} enquanto {p3} chupa {p2} por 30 segundos; depois os três podem trocar de posição, se quiserem, ou parar.",
         "requires": {
           "minPlayers": 3,
           "contact": "all"
@@ -5974,7 +6272,7 @@ window.challenges = [
       },
       {
         "id": "explicitos-055",
-        "text": "{p1} e {p2} fodem enquanto {p3} e {p4} fazem o mesmo ao lado, olhando um para o outro; cada dupla escolhe se quer trocar no final.",
+        "text": "Só se todos toparem: {p1} e {p2} fodem enquanto {p3} e {p4} fazem o mesmo ao lado; se as duplas quiserem se olhar, tudo bem, e no final cada dupla escolhe se troca (só se rolar atração) ou para.",
         "requires": {
           "minPlayers": 4,
           "contact": [
@@ -5991,7 +6289,7 @@ window.challenges = [
       },
       {
         "id": "explicitos-056",
-        "text": "{p1} é {p1:beijado} por {p2} enquanto {p3} deda {p1} e {p4} segura {p1} por trás; {p1} escolhe quem continua e quem só assiste.",
+        "text": "Só se todos toparem: {p1} é {p1:beijado} por {p2} enquanto {p3} deda {p1:receber} de {p1} e {p4} segura {p1} por trás de leve; {p1} escolhe quem continua e quem só assiste, e pode pedir para parar.",
         "requires": {
           "minPlayers": 4,
           "contact": [
@@ -6012,7 +6310,7 @@ window.challenges = [
       },
       {
         "id": "explicitos-057",
-        "text": "{p1} faz oral em {p2} enquanto {p3} fode {p2} por 30 segundos, e os três podem trocar de posição a cada 10 segundos.",
+        "text": "Só se todos toparem: {p1} faz oral em {p2} enquanto {p3} fode {p2} por 30 segundos; os três podem trocar de posição a cada 10 segundos, se quiserem, ou parar.",
         "requires": {
           "minPlayers": 3,
           "contact": "all"
@@ -6020,7 +6318,7 @@ window.challenges = [
       },
       {
         "id": "explicitos-058",
-        "text": "{p1} com {p2} e {p3} com {p4} fazem sexo oral ao mesmo tempo por 1 minuto; depois as duplas podem trocar para {p1} com {p3} e {p2} com {p4} ou parar.",
+        "text": "Só se todos toparem: {p1} com {p2} e {p3} com {p4} fazem sexo oral ao mesmo tempo por 1 minuto; depois as duplas podem trocar para {p1} com {p3} e {p2} com {p4}, se rolar atração, ou parar.",
         "requires": {
           "minPlayers": 4,
           "contact": [
@@ -6037,7 +6335,7 @@ window.challenges = [
       },
       {
         "id": "explicitos-059",
-        "text": "{todos} fazem uma roda de sexo oral: cada pessoa recebe 20 segundos de alguém que quiser e depois passa a vez; quem não quiser entra só olhando.",
+        "text": "{todos} fazem uma roda de sexo oral (ou só entre vocês dois): cada pessoa recebe 20 segundos de alguém que ela queira e que tope, e depois passa a vez; quem não quiser só olha.",
         "requires": {
           "minPlayers": 2,
           "contact": "spread"
@@ -6045,15 +6343,15 @@ window.challenges = [
       },
       {
         "id": "explicitos-060",
-        "text": "{todos} escolhem uma pessoa para ser o centro de uma rodada de beijos, mãos e boca por 1 minuto.",
+        "text": "{todos} escolhem uma pessoa que topar para ser o centro de uma rodada de beijos, mãos e boca por 1 minuto; ela pode pedir para parar e quem não quiser só assiste.",
         "requires": {
           "minPlayers": 2,
-          "contact": "anypair"
+          "contact": "spread"
         }
       },
       {
         "id": "explicitos-061",
-        "text": "{p1} fica no centro e {p2}, {p3}, {p4} e {p5} se revezam para beijar e lamber o corpo de {p1} por 15 segundos cada, parando quando {p1} pedir.",
+        "text": "{p1} fica no centro e {p2}, {p3}, {p4} e {p5} se revezam para beijar e lamber o corpo de {p1} por 15 segundos cada, parando quando {p1} pedir; cada um pode passar se não quiser.",
         "requires": {
           "minPlayers": 5,
           "contact": {
@@ -6063,7 +6361,7 @@ window.challenges = [
       },
       {
         "id": "explicitos-062",
-        "text": "{p1} fode {p2} por 20 segundos enquanto {p3} chupa {p1}, {p4} beija {p2} e {p5} assiste e escolhe quem troca primeiro.",
+        "text": "Só se todos toparem: {p1} fode {p2} por 20 segundos enquanto {p3} chupa {p1}, {p4} beija {p2} e {p5} assiste; se {p5} quiser, escolhe quem troca primeiro e qualquer um pode recusar ou parar.",
         "requires": {
           "minPlayers": 5,
           "contact": [
@@ -6084,7 +6382,7 @@ window.challenges = [
       },
       {
         "id": "explicitos-063",
-        "text": "{p1} é {p1:chupado} por {p2} enquanto {p3} deda {p1}, {p4} beija {p5} e {p6} narra a cena; todos trocam de papel em 30 segundos.",
+        "text": "Só se todos toparem: {p1} é {p1:chupado} por {p2}, {p3} deda {p1:receber} de {p1}, {p4} beija {p5} e {p6} narra a cena; em 30 segundos, quem quiser troca de papel entre os mesmos pares ou passa a vez.",
         "requires": {
           "minPlayers": 6,
           "contact": [
@@ -6105,7 +6403,7 @@ window.challenges = [
       },
       {
         "id": "explicitos-064",
-        "text": "Fila do oral: {p1} recebe sexo oral de {p2}, depois de {p3}, {p4}, {p5} e {p6}, 10 segundos cada, e escolhe quem continuou melhor.",
+        "text": "Fila do oral: {p1} recebe sexo oral de {p2}, {p3}, {p4}, {p5} e {p6}, 10 segundos cada, só se todos toparem; cada um pode passar, {p1} pode pedir para parar e escolher quem quer repetir, se quiser.",
         "requires": {
           "minPlayers": 6,
           "contact": {
@@ -6115,7 +6413,7 @@ window.challenges = [
       },
       {
         "id": "explicitos-065",
-        "text": "{p1} e {p2} transam por 20 segundos enquanto {p3} beija {p1}, {p4} chupa {p2}, {p5} deda {p1}, {p6} acaricia {p2} e {p7} cronometra.",
+        "text": "Só se todos toparem: {p1} e {p2} transam por 20 segundos enquanto {p3} beija {p1}, {p4} chupa {p2}, {p5} deda {p1:receber} de {p1}, {p6} acaricia {p2} e {p7} cronometra; qualquer um pode pedir para parar.",
         "requires": {
           "minPlayers": 7,
           "contact": [
@@ -6144,7 +6442,7 @@ window.challenges = [
       },
       {
         "id": "explicitos-066",
-        "text": "Roda de masturbação: {p1} masturba {p2}, {p2} masturba {p3}, {p3} masturba {p4}, {p4} masturba {p5}, {p5} masturba {p6}, {p6} masturba {p7} e {p7} masturba {p1}, 15 segundos cada.",
+        "text": "Roda de masturbação: {p1} masturba {p2}, {p2} masturba {p3}, {p3} masturba {p4}, {p4} masturba {p5}, {p5} masturba {p6}, {p6} masturba {p7} e {p7} masturba {p1}, 15 segundos cada; só se todos toparem, podendo passar.",
         "requires": {
           "minPlayers": 7,
           "contact": "ring"
@@ -6152,7 +6450,7 @@ window.challenges = [
       },
       {
         "id": "explicitos-067",
-        "text": "{p1} com {p2}, {p3} com {p4}, {p5} com {p6} e {p7} com {p8} fazem sexo oral simultâneo por 30 segundos; depois quem quiser troca de dupla, e quem não quiser só assiste.",
+        "text": "Só se todos toparem: {p1} com {p2}, {p3} com {p4}, {p5} com {p6} e {p7} com {p8} fazem sexo oral simultâneo por 30 segundos; depois quem quiser troca de dupla (se rolar atração) e quem não quiser só assiste.",
         "requires": {
           "minPlayers": 8,
           "contact": [
@@ -6177,7 +6475,7 @@ window.challenges = [
       },
       {
         "id": "explicitos-068",
-        "text": "{p1} com {p5}, {p2} com {p6}, {p3} com {p7} e {p4} com {p8} fazem sexo oral ao mesmo tempo por 30 segundos; cada dupla escolhe se troca ou continua.",
+        "text": "Só se todos toparem: {p1} com {p5}, {p2} com {p6}, {p3} com {p7} e {p4} com {p8} fazem sexo oral ao mesmo tempo por 30 segundos; depois cada dupla escolhe se continua, se troca de par (se rolar atração) ou se para.",
         "requires": {
           "minPlayers": 8,
           "contact": [
@@ -6202,7 +6500,7 @@ window.challenges = [
       },
       {
         "id": "explicitos-069",
-        "text": "{p1} escolhe {p2}, {p3} e {p4} para chupar, dedar e beijar {p1} por 20 segundos; os demais formam a plateia e, a cada 20 segundos, a roda gira.",
+        "text": "Só se todos toparem: {p1} escolhe {p2}, {p3} e {p4} para chupar, dedar {p1:receber} de {p1} e beijar {p1} por 20 segundos; os demais só assistem e, a cada 20 segundos, os três trocam de posição entre si.",
         "requires": {
           "minPlayers": 9,
           "contact": [
@@ -6223,7 +6521,7 @@ window.challenges = [
       },
       {
         "id": "explicitos-070",
-        "text": "{p1} e {p2} ficam no centro transando por 30 segundos enquanto os outros participantes se revezam em beijos e toques nos dois; a cada 15 segundos alguém novo entra.",
+        "text": "Só se todos toparem: {p1} e {p2} ficam no centro transando por 30 segundos enquanto os outros se revezam em beijos e toques nos dois; a cada 15 segundos alguém novo entra, se topar, e qualquer um pode parar.",
         "requires": {
           "minPlayers": 9,
           "contact": {
@@ -6237,7 +6535,7 @@ window.challenges = [
       },
       {
         "id": "explicitos-071",
-        "text": "Orgia relâmpago: {todos} escolhem um par para transar no centro por 30 segundos enquanto o resto se beija e se toca em volta; a cada 30 segundos troca o par.",
+        "text": "Orgia relâmpago: {todos} escolhem, entre quem topar, um par para transar no centro por 30 segundos enquanto o resto se beija e se toca em volta; quem não quiser só assiste e o par só troca se os dois quiserem.",
         "requires": {
           "minPlayers": 10,
           "contact": "spread"
@@ -6245,9 +6543,78 @@ window.challenges = [
       },
       {
         "id": "explicitos-072",
-        "text": "Com {todos}, formem uma corrente de oral: cada pessoa chupa quem está à frente por 15 segundos e depois todos giram uma posição; quem não quiser ficar de fora só beija.",
+        "text": "Com {todos}, formem uma corrente de oral: cada pessoa chupa quem está à frente por 15 segundos e depois todos giram uma posição; quem não quiser pode ficar só nos beijos ou olhando.",
         "requires": {
           "minPlayers": 10,
+          "contact": "all"
+        }
+      },
+      {
+        "id": "explicitos-073",
+        "text": "{p1}, masturbe-se por 30 segundos no seu ritmo, sem obrigação de gozar; se não estiver a fim, pode só respirar e passar.",
+        "requires": {
+          "minPlayers": 2,
+          "contact": [],
+          "secret": 1
+        }
+      },
+      {
+        "id": "explicitos-074",
+        "text": "{p1} usa camisinha ou barreira de sabor {p2:orgao_em} e faz sexo oral em {p2} por 30 segundos, no ritmo que {p2} pedir; {p2} pode pedir para parar e os dois podem trocar por beijos se não curtirem.",
+        "requires": {
+          "minPlayers": 2,
+          "contact": [
+            [
+              1,
+              2
+            ]
+          ]
+        }
+      },
+      {
+        "id": "explicitos-075",
+        "text": "{p1} passa lubrificante {p2:orgao_em} e usa as duas mãos juntas, uma sobre a outra, por 1 minuto, no ritmo que {p2} mandar; {p2} pode pedir para desacelerar, parar ou gozar quando quiser.",
+        "requires": {
+          "minPlayers": 2,
+          "contact": [
+            [
+              1,
+              2
+            ]
+          ]
+        }
+      },
+      {
+        "id": "explicitos-076",
+        "text": "{p1} usa um brinquedo que {p2} aceitar, com lubrificante, bem devagar, na frente ou atrás, onde {p2} quiser, por 1 minuto; {p2} guia o ritmo e pode pedir para parar ou trocar por outra carícia.",
+        "requires": {
+          "minPlayers": 2,
+          "contact": [
+            [
+              1,
+              2
+            ]
+          ]
+        }
+      },
+      {
+        "id": "explicitos-077",
+        "text": "{p1} e {p2} ficam de conchinha, e {p1} penetra {p2} bem devagar por 1 minuto, com lubrificante e o que os dois toparem; {p2} dita o ritmo e qualquer um pode pedir para parar.",
+        "requires": {
+          "minPlayers": 2,
+          "contact": [
+            [
+              1,
+              2
+            ]
+          ]
+        }
+      },
+      {
+        "id": "explicitos-078",
+        "text": "Só se todos toparem: {p1} e {p2} se beijam e se acariciam enquanto {p3} se masturba olhando; a cada 30 segundos, {p3} pode trocar de lugar com quem quiser ou continuar só olhando, e todos podem parar.",
+        "requires": {
+          "minPlayers": 3,
           "contact": "all"
         }
       }
@@ -6261,7 +6628,7 @@ window.challenges = [
     "cards": [
       {
         "id": "grupal-sem-limites-001",
-        "text": "{p1}, {p2} e {p3} fazem uma corrida de oral cronometrada: cada um recebe 20 segundos de quem está à direita, e quem fizer gozar primeiro escolhe a próxima dupla.",
+        "text": "{p1}, {p2} e {p3} fazem uma corrida de oral cronometrada: cada pessoa recebe 20 segundos de quem está à direita, e quem fizer gozar primeiro escolhe o ritmo do próximo trecho — todos podem rir, pausar ou passar.",
         "requires": {
           "minPlayers": 3,
           "contact": "all"
@@ -6269,7 +6636,7 @@ window.challenges = [
       },
       {
         "id": "grupal-sem-limites-002",
-        "text": "{p1} e {p2} transam enquanto {p3} chupa {p1} e acaricia {p2} ao mesmo tempo; a cada 20 segundos alguém troca de posição.",
+        "text": "{p1} e {p2} transam enquanto {p3} chupa {p1} e acaricia {p2} ao mesmo tempo; a cada 20 segundos eles trocam de posição em roda, e qualquer um pode pausar ou passar.",
         "requires": {
           "minPlayers": 3,
           "contact": "all"
@@ -6277,7 +6644,7 @@ window.challenges = [
       },
       {
         "id": "grupal-sem-limites-003",
-        "text": "{p1} senta na cara de {p2} enquanto {p3} fode {p1} por trás; os três ajustam o ritmo em voz alta.",
+        "text": "{p1} senta na cara de {p2} enquanto {p3} fode {p1} por trás; os três ajustam o ritmo em voz alta; qualquer um pode pausar ou passar.",
         "requires": {
           "minPlayers": 3,
           "contact": [
@@ -6294,7 +6661,7 @@ window.challenges = [
       },
       {
         "id": "grupal-sem-limites-004",
-        "text": "Dupla mista: {p1} e {p2} se beijam enquanto {p3} usa a boca e as mãos nos dois, revezando de 15 em 15 segundos.",
+        "text": "Trio a três: {p1} e {p2} se beijam enquanto {p3} usa a boca e as mãos nos dois, revezando de 15 em 15 segundos; todos podem pausar ou passar.",
         "requires": {
           "minPlayers": 3,
           "contact": "all"
@@ -6302,7 +6669,7 @@ window.challenges = [
       },
       {
         "id": "grupal-sem-limites-005",
-        "text": "{p1} é o centro: {p2} chupa {p1} enquanto {p3} deda {p1} por trás, e {p1} só precisa dizer o que quer mais.",
+        "text": "{p1} fica no centro: {p2} chupa {p1} enquanto {p3} deda {p1} por trás, e {p1} só precisa dizer o que quer mais; {p2} e {p3} podem ajustar ou passar quando quiserem.",
         "requires": {
           "minPlayers": 3,
           "contact": [
@@ -6319,7 +6686,7 @@ window.challenges = [
       },
       {
         "id": "grupal-sem-limites-006",
-        "text": "{p1} fode {p2} enquanto {p3} fica de joelhos chupando {p1} ou {p2} — quem for escolhido — por 30 segundos.",
+        "text": "{p1} fode {p2} enquanto {p3} fica de joelhos chupando {p1} ou {p2} — quem {p1} e {p2} escolherem, se {p3} topar — por 30 segundos; todos podem pausar ou passar.",
         "requires": {
           "minPlayers": 3,
           "contact": [
@@ -6344,7 +6711,7 @@ window.challenges = [
       },
       {
         "id": "grupal-sem-limites-007",
-        "text": "Sonho molhado: {p1} chupa {p2} enquanto {p3} chupa {p1}; quem gozar primeiro passa 30 segundos só olhando os outros dois.",
+        "text": "Sonho molhado: {p1} chupa {p2} enquanto {p3} chupa {p1}; quem gozar primeiro descansa 30 segundos olhando os outros dois, e todos podem pausar ou passar.",
         "requires": {
           "minPlayers": 3,
           "contact": [
@@ -6361,32 +6728,15 @@ window.challenges = [
       },
       {
         "id": "grupal-sem-limites-008",
-        "text": "{p1} e {p2} fazem 69 com {p3} beijando e acariciando quem estiver por cima; depois todos trocam de lugar.",
+        "text": "{p1} e {p2} fazem 69 com {p3} beijando e acariciando quem estiver por cima; depois todos trocam de lugar; todos podem pausar ou passar.",
         "requires": {
           "minPlayers": 3,
-          "contact": [
-            [
-              1,
-              2
-            ],
-            {
-              "anyOf": [
-                [
-                  1,
-                  3
-                ],
-                [
-                  2,
-                  3
-                ]
-              ]
-            }
-          ]
+          "contact": "all"
         }
       },
       {
         "id": "grupal-sem-limites-009",
-        "text": "Desafio da torneira: {p1} deda {p2} até {p2} pedir para parar, enquanto {p3} beija o pescoço de {p2} e provoca.",
+        "text": "Desafio da torneira: {p1} deda {p2} até {p2} pedir para parar, enquanto {p3} beija o pescoço de {p2} e provoca; qualquer um pode pausar, e {p3} pode só assistir.",
         "requires": {
           "minPlayers": 3,
           "contact": [
@@ -6403,7 +6753,7 @@ window.challenges = [
       },
       {
         "id": "grupal-sem-limites-010",
-        "text": "{p1} escolhe uma parte do corpo de {p2} para beijar e uma de {p3} para lamber; os dois mandam juntos quando {p1} deve parar.",
+        "text": "{p1} escolhe uma parte do corpo de {p2} para beijar e uma de {p3} para lamber; {p2} e {p3} só deixam {p1} tocar onde cada um permitir e combinam quando {p1} deve parar; qualquer um pode pausar.",
         "requires": {
           "minPlayers": 3,
           "contact": [
@@ -6420,7 +6770,7 @@ window.challenges = [
       },
       {
         "id": "grupal-sem-limites-011",
-        "text": "Tripla de oral: {p1} chupa {p2} enquanto {p3} chupa {p1}; o ritmo é comandado por quem estiver no meio e todos podem rir.",
+        "text": "Tripla de oral: {p1} chupa {p2} enquanto {p3} chupa {p1}; o ritmo é comandado por {p1}, que fica no meio, e todos podem rir, pausar ou passar.",
         "requires": {
           "minPlayers": 3,
           "contact": [
@@ -6437,7 +6787,7 @@ window.challenges = [
       },
       {
         "id": "grupal-sem-limites-012",
-        "text": "{p1} fica de quatro e {p2} fode {p1} por 20 segundos depois {p3} fode {p1} por mais 20; {p1} escolhe quem continua.",
+        "text": "{p1} fica de quatro e {p2} fode {p1} por 20 segundos; depois {p3} fode {p1} por mais 20 segundos; {p1} escolhe quem continua, e todos podem pausar ou passar.",
         "requires": {
           "minPlayers": 3,
           "contact": [
@@ -6454,7 +6804,7 @@ window.challenges = [
       },
       {
         "id": "grupal-sem-limites-013",
-        "text": "{p1} fode {p2} e {p3} fode {p4}; ao sinal de {p1}, as duplas trocam para {p1} com {p3} e {p2} com {p4}.",
+        "text": "{p1} fode {p2} e {p3} fode {p4}; ao sinal de {p1}, as duplas trocam: {p1} fica com {p3} e {p2} fica com {p4}, se todos toparem; qualquer um pode pausar ou passar.",
         "requires": {
           "minPlayers": 4,
           "contact": [
@@ -6479,7 +6829,7 @@ window.challenges = [
       },
       {
         "id": "grupal-sem-limites-014",
-        "text": "Ciranda do oral: {p1} chupa {p2}, {p2} chupa {p3}, {p3} chupa {p4}, {p4} chupa {p1}, 15 segundos cada, com risada liberada.",
+        "text": "Ciranda do oral: {p1} chupa {p2}, {p2} chupa {p3}, {p3} chupa {p4}, {p4} chupa {p1}, 15 segundos cada, com risada liberada; quem não quiser pode passar ou só assistir.",
         "requires": {
           "minPlayers": 4,
           "contact": "ring"
@@ -6487,7 +6837,7 @@ window.challenges = [
       },
       {
         "id": "grupal-sem-limites-015",
-        "text": "{p3} faz sexo oral em {p1} e {p4} em {p2} por 30 segundos; depois eles decidem se continuam ou trocam para {p3} com {p2} e {p4} com {p1}.",
+        "text": "{p3} faz sexo oral em {p1} e {p4} em {p2} por 30 segundos; depois os quatro decidem juntos se continuam ou trocam para {p3} com {p2} e {p4} com {p1}, se todos toparem — e qualquer um pode passar.",
         "requires": {
           "minPlayers": 4,
           "contact": [
@@ -6498,13 +6848,21 @@ window.challenges = [
             [
               2,
               4
+            ],
+            [
+              2,
+              3
+            ],
+            [
+              1,
+              4
             ]
           ]
         }
       },
       {
         "id": "grupal-sem-limites-016",
-        "text": "{p1} transa com {p2} enquanto {p3} beija {p1} e {p4} chupa {p2}.",
+        "text": "{p1} transa com {p2} enquanto {p3} beija {p1} e {p4} chupa {p2}; todos podem pausar ou passar.",
         "requires": {
           "minPlayers": 4,
           "contact": [
@@ -6525,7 +6883,7 @@ window.challenges = [
       },
       {
         "id": "grupal-sem-limites-017",
-        "text": "Quarteto em corrente: {p1} chupa {p2}, que chupa {p3}, que chupa {p4}, que usa a mão em {p1}; quando {p4} bater palmas, todos giram.",
+        "text": "Quarteto em corrente: {p1} chupa {p2}, que chupa {p3}, que chupa {p4}, que usa a mão em {p1}; quando {p4} bater palmas, todos giram; todos podem pausar ou passar.",
         "requires": {
           "minPlayers": 4,
           "contact": "ring"
@@ -6533,7 +6891,7 @@ window.challenges = [
       },
       {
         "id": "grupal-sem-limites-018",
-        "text": "{p1} fode {p2} enquanto {p3} deda {p1} e {p4} estimula {p2} com a boca; a cada 15 segundos as mãos trocam de dono.",
+        "text": "{p1} fode {p2} enquanto {p3} deda {p1} e {p4} estimula {p2} com a boca; a cada 15 segundos {p3} e {p4} trocam de alvo — e todos podem pausar ou passar.",
         "requires": {
           "minPlayers": 4,
           "contact": [
@@ -6548,13 +6906,21 @@ window.challenges = [
             [
               2,
               4
+            ],
+            [
+              2,
+              3
+            ],
+            [
+              1,
+              4
             ]
           ]
         }
       },
       {
         "id": "grupal-sem-limites-019",
-        "text": "{p1} e {p2} fazem sexo oral em {p3} ao mesmo tempo por 30 segundos; {p4} só assiste e {p3} decide ritmo, duração e se quer gozar ali.",
+        "text": "{p1} e {p2} fazem sexo oral em {p3} por até 30 segundos; {p4} assiste se quiser, e {p3} decide o ritmo, se para antes e se quer gozar ali — todos podem pausar ou passar.",
         "requires": {
           "minPlayers": 4,
           "contact": [
@@ -6571,7 +6937,7 @@ window.challenges = [
       },
       {
         "id": "grupal-sem-limites-020",
-        "text": "Noite de orgia: {todos} em fila, cada pessoa recebe oral de duas bocas ao mesmo tempo por 30 segundos e depois vai para o fim da fila.",
+        "text": "{todos} formam uma fila: cada pessoa recebe oral de duas bocas ao mesmo tempo por 30 segundos e depois vai para o fim da fila; quem não quiser pode passar ou só assistir.",
         "requires": {
           "minPlayers": 4,
           "contact": "spread2"
@@ -6579,7 +6945,7 @@ window.challenges = [
       },
       {
         "id": "grupal-sem-limites-021",
-        "text": "Corrente de oral com 5: {p1} chupa {p2}, {p2} chupa {p3}, {p3} chupa {p4}, {p4} chupa {p5} e {p5} usa a mão em {p1}; a cada 20 segundos todos giram.",
+        "text": "Corrente de oral com 5: {p1} chupa {p2}, {p2} chupa {p3}, {p3} chupa {p4}, {p4} chupa {p5} e {p5} usa a mão em {p1}; a cada 20 segundos todos giram; quem não quiser pode passar ou só assistir.",
         "requires": {
           "minPlayers": 5,
           "contact": "ring"
@@ -6587,7 +6953,7 @@ window.challenges = [
       },
       {
         "id": "grupal-sem-limites-022",
-        "text": "{p1} fica no centro e {p2}, {p3}, {p4}, {p5} se revezam para chupar, dedar e beijar {p1} por 20 segundos cada, conforme {p1} mandar.",
+        "text": "{p1} fica no centro e {p2}, {p3}, {p4}, {p5} se revezam para chupar, dedar e beijar {p1} por 20 segundos cada, conforme {p1} mandar; {p1} pode pausar, e quem não quiser pode passar.",
         "requires": {
           "minPlayers": 5,
           "contact": {
@@ -6597,7 +6963,7 @@ window.challenges = [
       },
       {
         "id": "grupal-sem-limites-023",
-        "text": "{p1} e {p2} transam enquanto {p3} chupa {p1}, {p4} chupa {p2} e {p5} cronometra 30 segundos e escolhe um dos dois para um beijo depois.",
+        "text": "{p1} e {p2} transam enquanto {p3} chupa {p1}, {p4} chupa {p2} e {p5} cronometra 30 segundos e convida um dos dois que topar para um beijo depois — todos podem pausar ou passar.",
         "requires": {
           "minPlayers": 5,
           "contact": [
@@ -6630,7 +6996,7 @@ window.challenges = [
       },
       {
         "id": "grupal-sem-limites-024",
-        "text": "Cinco pessoas, duas duplas e uma cadeira: {p1} assiste {p2} foder {p3} enquanto {p4} chupa {p5}; quem terminar primeiro troca com {p1}.",
+        "text": "Cinco pessoas, duas duplas e uma cadeira: {p1} assiste {p2} foder {p3} enquanto {p4} chupa {p5}; a primeira pessoa que gozar troca de lugar com {p1}, se {p1} e o par toparem — e todos podem pausar ou passar.",
         "requires": {
           "minPlayers": 5,
           "contact": [
@@ -6642,18 +7008,22 @@ window.challenges = [
               4,
               5
             ],
-            {
-              "anyOf": [
-                [
-                  1,
-                  2
-                ],
-                [
-                  1,
-                  3
-                ]
-              ]
-            }
+            [
+              1,
+              2
+            ],
+            [
+              1,
+              3
+            ],
+            [
+              1,
+              4
+            ],
+            [
+              1,
+              5
+            ]
           ]
         }
       },
@@ -6684,7 +7054,7 @@ window.challenges = [
       },
       {
         "id": "grupal-sem-limites-026",
-        "text": "Corrente de oral com 6: {p1} chupa {p2}, {p2} chupa {p3}, {p3} chupa {p4}, {p4} chupa {p5}, {p5} chupa {p6} e {p6} usa a mão em {p1}; 15 segundos por trecho.",
+        "text": "Corrente de carinhos com 6: {p1} usa a boca em {p2}, {p2} usa as mãos em {p3}, {p3} beija {p4}, {p4} usa a boca em {p5}, {p5} usa as mãos em {p6} e {p6} beija {p1}; 15 segundos por trecho; quem não quiser pode passar ou só assistir.",
         "requires": {
           "minPlayers": 6,
           "contact": "ring"
@@ -6692,7 +7062,7 @@ window.challenges = [
       },
       {
         "id": "grupal-sem-limites-027",
-        "text": "{p1} com {p4}, {p2} com {p5} e {p3} com {p6} fodem ao mesmo tempo; todos assistem e, a cada 30 segundos, quem quiser troca de trio.",
+        "text": "{p1} com {p4}, {p2} com {p5} e {p3} com {p6} fodem ao mesmo tempo; todos assistem e, a cada 30 segundos, quem quiser troca de posição com outro par, mantendo o mesmo parceiro — e todos podem pausar ou passar.",
         "requires": {
           "minPlayers": 6,
           "contact": [
@@ -6713,7 +7083,7 @@ window.challenges = [
       },
       {
         "id": "grupal-sem-limites-028",
-        "text": "Roda de oral duplo: {p1} recebe de {p2} e {p3}, depois troca com {p4}, {p5} e {p6}; cada pessoa tem 20 segundos como centro.",
+        "text": "Roda de oral duplo: {p1} recebe de {p2} e {p3}, depois {p4} recebe de {p5} e {p6}, e assim por diante até cada pessoa ter 20 segundos como centro; quem não quiser pode passar.",
         "requires": {
           "minPlayers": 6,
           "contact": "spread2"
@@ -6721,7 +7091,7 @@ window.challenges = [
       },
       {
         "id": "grupal-sem-limites-029",
-        "text": "{p1} comanda uma gangue leve com {p2}, {p3}, {p4} e {p5} usando mãos, boca e brinquedos em {p1} por 30 segundos, enquanto {p6} assiste e elogia.",
+        "text": "{p1} comanda uma gangue leve: {p2}, {p3}, {p4} e {p5} usam mãos, boca e brinquedos em {p1} por 30 segundos, só no que {p1} permitir, enquanto {p6} assiste e elogia; {p1} pode pausar e {p6} pode passar.",
         "requires": {
           "minPlayers": 6,
           "contact": {
@@ -6737,7 +7107,7 @@ window.challenges = [
       },
       {
         "id": "grupal-sem-limites-030",
-        "text": "{p1} e {p2} são amarrados ou vendados, e {p3}, {p4}, {p5} e {p6} se revezam em beijos e carinhos por 20 segundos cada.",
+        "text": "{p1} e {p2} topam ser amarrados ou vendados, cada um no limite que combinou; {p3}, {p4}, {p5} e {p6} se revezam em beijos e carinhos nos dois por 20 segundos cada, com palavra de pausa e liberação rápida — qualquer um pode pausar ou passar.",
         "requires": {
           "minPlayers": 6,
           "contact": [
@@ -6778,40 +7148,15 @@ window.challenges = [
       },
       {
         "id": "grupal-sem-limites-031",
-        "text": "Sete pessoas em corrente: {p1} chupa {p2}, {p2} deda {p3}, {p3} chupa {p4}, {p4} beija {p5}, {p5} chupa {p6} e {p6} deda {p7}; {p7} comanda o ritmo e todos giram depois.",
+        "text": "Sete pessoas em roda: {p1} chupa {p2}, {p2} deda {p3}, {p3} chupa {p4}, {p4} beija {p5}, {p5} chupa {p6} e {p6} deda {p7}; {p7} comanda o ritmo e todos giram uma posição depois — cada pessoa pode passar ou só assistir.",
         "requires": {
           "minPlayers": 7,
-          "contact": [
-            [
-              1,
-              2
-            ],
-            [
-              2,
-              3
-            ],
-            [
-              3,
-              4
-            ],
-            [
-              4,
-              5
-            ],
-            [
-              5,
-              6
-            ],
-            [
-              6,
-              7
-            ]
-          ]
+          "contact": "ring"
         }
       },
       {
         "id": "grupal-sem-limites-032",
-        "text": "{p1} e {p2} transam no centro enquanto {p3}, {p4}, {p5}, {p6} e {p7} formam uma roda de masturbação e beijos.",
+        "text": "{p1} e {p2} transam no centro enquanto {p3}, {p4}, {p5}, {p6} e {p7} formam uma roda de masturbação e beijos; quem não quiser pode passar ou só assistir.",
         "requires": {
           "minPlayers": 7,
           "contact": [
@@ -6844,7 +7189,7 @@ window.challenges = [
       },
       {
         "id": "grupal-sem-limites-033",
-        "text": "{p1} escolhe quem chupa, {p2} escolhe quem deda, e {p3}, {p4}, {p5}, {p6} e {p7} se distribuem em beijos e carinhos; depois todos trocam de papel.",
+        "text": "{p1} escolhe quem chupa {p1}, e {p2} escolhe quem deda {p2}, cada um entre quem topar; {p3}, {p4}, {p5}, {p6} e {p7} se distribuem em beijos e carinhos, e depois todos trocam de papel — quem não quiser pode passar.",
         "requires": {
           "minPlayers": 7,
           "contact": "spread"
@@ -6852,7 +7197,7 @@ window.challenges = [
       },
       {
         "id": "grupal-sem-limites-034",
-        "text": "{p1} fica no centro e {p2}, {p3}, {p4}, {p5}, {p6} e {p7} se revezam para chupar, beijar e provocar {p1}; cada pessoa passa uma vez.",
+        "text": "{p1} fica no centro e {p2}, {p3}, {p4}, {p5}, {p6} e {p7} formam uma roda de mãos ao redor: cada pessoa alterna 20 segundos de massagem, beijo e provocação em {p1}, só no que {p1} permitir; {p1} pode pausar, e quem não quiser pode passar.",
         "requires": {
           "minPlayers": 7,
           "contact": {
@@ -6862,7 +7207,7 @@ window.challenges = [
       },
       {
         "id": "grupal-sem-limites-035",
-        "text": "Corrente de oral com 8: {p1} chupa {p2}, {p2} chupa {p3}, {p3} chupa {p4}, {p4} chupa {p5}, {p5} chupa {p6}, {p6} chupa {p7}, {p7} chupa {p8} e {p8} usa a mão em {p1}; 10 segundos por trecho.",
+        "text": "Corrente de oral com 8: {p1} chupa {p2}, {p2} chupa {p3}, {p3} chupa {p4}, {p4} chupa {p5}, {p5} chupa {p6}, {p6} chupa {p7}, {p7} chupa {p8} e {p8} usa a mão em {p1}; 10 segundos por trecho; quem não quiser pode passar ou só assistir.",
         "requires": {
           "minPlayers": 8,
           "contact": "ring"
@@ -6870,7 +7215,7 @@ window.challenges = [
       },
       {
         "id": "grupal-sem-limites-036",
-        "text": "{todos} formam quatro duplas que transam ao mesmo tempo; a cada 30 segundos as duplas trocam ou se revezam no centro para os outros olharem.",
+        "text": "{todos} formam quatro duplas que transam ao mesmo tempo; a cada 30 segundos, quem quiser troca de posição com outro par (mantendo o mesmo parceiro) ou se reveza no centro para os outros olharem — todos podem pausar ou passar.",
         "requires": {
           "minPlayers": 8,
           "contact": "spread"
@@ -6878,7 +7223,7 @@ window.challenges = [
       },
       {
         "id": "grupal-sem-limites-037",
-        "text": "Roda de fetiche: {p1} escolhe um fetiche para {p2} e {p3} cumprirem, {p4} escolhe para {p5}, {p6} escolhe para {p7} e {p8} só observa; quem não quiser passa a vez.",
+        "text": "Roda de fetiche: {p1} escolhe um fetiche dentro dos limites combinados para {p2} e {p3} cumprirem juntos; {p4} e {p5} cumprem juntos o fetiche que {p4} escolher; {p6} e {p7} fazem o mesmo com o fetiche que {p6} escolher; {p8} só observa, e quem não quiser passa a vez.",
         "requires": {
           "minPlayers": 8,
           "contact": [
@@ -6899,7 +7244,7 @@ window.challenges = [
       },
       {
         "id": "grupal-sem-limites-038",
-        "text": "{todos} se revezam em uma fila de oral duplo: a pessoa da frente recebe de duas bocas por 20 segundos e depois vai para o fim da fila.",
+        "text": "Mãos em roda: {todos} ficam em círculo e cada pessoa recebe carinhos de duas mãos ao mesmo tempo por 20 segundos; depois a roda gira e quem não quiser só assiste ou passa.",
         "requires": {
           "minPlayers": 8,
           "contact": "spread2"
@@ -6907,7 +7252,7 @@ window.challenges = [
       },
       {
         "id": "grupal-sem-limites-039",
-        "text": "Corrente de oral com 9: {p1} chupa {p2}, {p2} chupa {p3}, {p3} chupa {p4}, {p4} chupa {p5}, {p5} chupa {p6}, {p6} chupa {p7}, {p7} chupa {p8}, {p8} chupa {p9} e {p9} usa a mão em {p1}; todos giram após 20 segundos.",
+        "text": "Corrente de oral com 9: {p1} chupa {p2}, {p2} chupa {p3}, {p3} chupa {p4}, {p4} chupa {p5}, {p5} chupa {p6}, {p6} chupa {p7}, {p7} chupa {p8}, {p8} chupa {p9} e {p9} usa a mão em {p1}; todos giram após 20 segundos; quem não quiser pode passar ou só assistir.",
         "requires": {
           "minPlayers": 9,
           "contact": "ring"
@@ -6915,7 +7260,7 @@ window.challenges = [
       },
       {
         "id": "grupal-sem-limites-040",
-        "text": "{todos} fazem uma roda de masturbação e beijos: cada pessoa masturba quem está à direita e beija quem está à esquerda por 30 segundos; depois todos giram uma posição.",
+        "text": "{p1}, {p2}, {p3}, {p4}, {p5}, {p6}, {p7}, {p8} e {p9} fazem uma roda de masturbação e beijos: cada pessoa masturba quem está à direita e beija quem está à esquerda por 30 segundos; depois todos giram uma posição. Quem não quiser pode passar ou só assistir.",
         "requires": {
           "minPlayers": 9,
           "contact": "ring"
@@ -6923,7 +7268,7 @@ window.challenges = [
       },
       {
         "id": "grupal-sem-limites-041",
-        "text": "Nove pessoas em círculo, {p1} no centro: quem {p1} apontar usa mãos e boca em {p1} por 20 segundos, e o resto bate palmas e espera a vez.",
+        "text": "A mesa em círculo, {p1} no centro: quem {p1} apontar e topar usa mãos e boca em {p1} por 20 segundos; o resto torce, espera a vez ou só assiste — e qualquer um pode passar.",
         "requires": {
           "minPlayers": 9,
           "contact": {
@@ -6935,7 +7280,7 @@ window.challenges = [
       },
       {
         "id": "grupal-sem-limites-042",
-        "text": "{p1} e {p2} transam no centro enquanto as outras sete pessoas se revezam em oral, beijos e dedos nos dois; a cada 30 segundos {p1} escolhe quem troca.",
+        "text": "{p1} e {p2} transam no centro enquanto o resto da mesa se reveza em oral, beijos e dedos nos dois; a cada 30 segundos {p1} convida quem vai trocar, sempre com o aval de quem entra ou sai — todos podem pausar ou passar.",
         "requires": {
           "minPlayers": 9,
           "contact": {
@@ -6949,7 +7294,7 @@ window.challenges = [
       },
       {
         "id": "grupal-sem-limites-043",
-        "text": "Corrente de oral com 10: {todos} em fila circular, cada pessoa chupa quem está à frente por 15 segundos e depois todos giram uma posição; quem não quiser entra só beijando.",
+        "text": "Roda de provocações com 10: {p1}, {p2}, {p3}, {p4}, {p5}, {p6}, {p7}, {p8}, {p9} e {p10} formam uma roda; cada pessoa sussurra uma provocação no ouvido de quem está à direita e acaricia a coxa de quem está à esquerda por 15 segundos; depois todos giram uma posição — quem não quiser sussurrar entra só nos carinhos, e quem preferir pode só assistir.",
         "requires": {
           "minPlayers": 10,
           "contact": "ring"
@@ -6957,7 +7302,7 @@ window.challenges = [
       },
       {
         "id": "grupal-sem-limites-044",
-        "text": "Orgia em duas rodas: {todos} se dividem em duas rodas de oral e masturbação, cada uma com cinco pessoas; a cada 30 segundos as rodas trocam de formação.",
+        "text": "Orgia em duas rodas: {todos} se dividem em duas rodas de oral e masturbação, cada uma com cinco pessoas; a cada 30 segundos as rodas mudam o ritmo ou giram uma posição, mantendo quem está ao lado — quem não quiser pode passar ou só assistir.",
         "requires": {
           "minPlayers": 10,
           "contact": "spread2"
@@ -6965,7 +7310,7 @@ window.challenges = [
       },
       {
         "id": "grupal-sem-limites-045",
-        "text": "Festa sem limites: {p1} escolhe três pessoas para se exibirem no centro enquanto as outras seis assistem e se tocam; depois os papéis trocam.",
+        "text": "Jogo do holofote: {p1} convida três pessoas que toparem para se exibirem no centro, cada uma no próprio limite, enquanto as outras seis assistem e se tocam (ou só olham); depois os papéis trocam, e quem não quiser pode passar ou só assistir.",
         "requires": {
           "minPlayers": 10,
           "contact": []
@@ -6973,7 +7318,7 @@ window.challenges = [
       },
       {
         "id": "grupal-sem-limites-046",
-        "text": "{p1} e {p2} comandam uma fila com {todos}: cada pessoa recebe um oral triplo de três bocas por 20 segundos e, ao sair, escolhe a próxima pessoa.",
+        "text": "{p1} e {p2} organizam uma fila com {todos}, combinada entre a mesa: cada pessoa recebe um oral triplo de três bocas por 20 segundos e, ao sair, convida a próxima pessoa (com o aval dela); quem não quiser pode passar ou só assistir.",
         "requires": {
           "minPlayers": 10,
           "contact": {
@@ -6983,7 +7328,7 @@ window.challenges = [
       },
       {
         "id": "grupal-sem-limites-047",
-        "text": "Roda de gozada: {todos} se masturbam em círculo até alguém avisar que vai gozar; quem quiser pode receber na pele ou só assistir, e o próximo continua.",
+        "text": "Roda de gozada: {todos} se masturbam em círculo até alguém avisar que vai gozar; quem quiser pode receber na pele de quem também topar, com aviso antes, ou só assistir; todos podem pausar ou passar, e o próximo continua.",
         "requires": {
           "minPlayers": 10,
           "contact": []
@@ -6991,7 +7336,7 @@ window.challenges = [
       },
       {
         "id": "grupal-sem-limites-048",
-        "text": "Gangue completa: {p1} fica no centro e {todos} se revezam usando mãos, boca, brinquedos e penetração.",
+        "text": "Gangue completa: {p1} fica no centro e {todos} se revezam usando mãos, boca, brinquedos e penetração em {p1}, só no que {p1} quiser e aguentar; {p1} dita limites, ritmo e pausa, e quem não quiser só assiste ou passa.",
         "requires": {
           "minPlayers": 10,
           "contact": {
@@ -7001,7 +7346,7 @@ window.challenges = [
       },
       {
         "id": "grupal-sem-limites-049",
-        "text": "Fetiche de exibição: {p1} e {p2} transam com a porta encostada enquanto {p3}, {p4} e {p5} assistem escondidos até serem convidados a entrar.",
+        "text": "Fetiche de exibição: {p1} e {p2} deixam a porta encostada de propósito, sabendo que {p3}, {p4} e {p5} podem assistir escondidos se todos toparem; quem estiver do lado de fora pode ir embora, e só entra quem for convidado e aceitar — e quem entra fica só olhando de perto.",
         "requires": {
           "minPlayers": 5,
           "contact": [
@@ -7014,7 +7359,7 @@ window.challenges = [
       },
       {
         "id": "grupal-sem-limites-050",
-        "text": "Cuckold coletivo: {p1} assiste {p2} transar com {p3} e {p4} enquanto {p5} e {p6} beijam {p1} e elogiam a cena.",
+        "text": "Cuckold coletivo: {p1} assiste {p2} transar com {p3} e {p4}, alternando entre os dois, enquanto {p5} e {p6} beijam {p1} e elogiam a cena, dentro do que todos combinaram; qualquer um pode pausar ou passar.",
         "requires": {
           "minPlayers": 6,
           "contact": [
@@ -7039,7 +7384,7 @@ window.challenges = [
       },
       {
         "id": "grupal-sem-limites-051",
-        "text": "Cuckqueen: {p1} comanda {p2} para chupar {p3} enquanto {p4} e {p5} beijam {p1} e {p6} e {p7} assistem e aplaudem.",
+        "text": "Cuckqueen: {p1} comanda {p2} para chupar {p3}, se {p2} e {p3} toparem, enquanto {p4} e {p5} beijam {p1}; {p6} e {p7} assistem e podem aplaudir ou só sair de fininho — qualquer um pode pausar ou passar.",
         "requires": {
           "minPlayers": 7,
           "contact": [
@@ -7060,7 +7405,7 @@ window.challenges = [
       },
       {
         "id": "grupal-sem-limites-052",
-        "text": "Podolatria: {p1} beija os pés de {p2} por 30 segundos enquanto {p3}, {p4} e {p5} elogiam ou dão ordens leves.",
+        "text": "Podolatria: {p1} beija os pés de {p2} por 30 segundos, se {p2} topar, enquanto {p3}, {p4} e {p5} elogiam ou dão ordens leves dentro do combinado; qualquer um pode pausar ou passar.",
         "requires": {
           "minPlayers": 5,
           "contact": [
@@ -7073,7 +7418,7 @@ window.challenges = [
       },
       {
         "id": "grupal-sem-limites-053",
-        "text": "Chuva dourada opcional no banho: {p1} e {p2} topam só se ambos quiserem, enquanto os outros quatro assistem de longe e podem sair; quem não topar troca por banho de espuma.",
+        "text": "Chuva dourada opcional no banho: só rola se {p1} e {p2} quiserem e combinarem limites e pausa, enquanto a turma assiste de longe (se topar) e pode sair; quem não topar troca por banho de espuma.",
         "requires": {
           "minPlayers": 6,
           "contact": [
@@ -7086,17 +7431,15 @@ window.challenges = [
       },
       {
         "id": "grupal-sem-limites-054",
-        "text": "{p1} fica de joelhos e {p2}, {p3}, {p4} e {p5} devem elogiar e provocar {p1} em voz alta por 1 minuto, sem tocar.",
+        "text": "{p1} fica de joelhos e {p2}, {p3}, {p4} e {p5} podem elogiar e provocar de leve {p1} em voz alta por 1 minuto, sem tocar; quem não quiser passa a vez, e {p1} pode encerrar antes.",
         "requires": {
           "minPlayers": 5,
-          "contact": {
-            "star": 1
-          }
+          "contact": []
         }
       },
       {
         "id": "grupal-sem-limites-055",
-        "text": "{p1} transa com {p3} e {p2} transa com {p4} enquanto {p5} e {p6} fazem o mesmo ao lado; depois todos trocam de par se quiserem.",
+        "text": "{p1} transa com {p3} e {p2} transa com {p4} enquanto {p5} e {p6} fazem o mesmo ao lado; depois as duplas trocam de lugar, mantendo os mesmos pares, se quiserem — todos podem pausar ou passar.",
         "requires": {
           "minPlayers": 6,
           "contact": [
@@ -7117,7 +7460,7 @@ window.challenges = [
       },
       {
         "id": "grupal-sem-limites-056",
-        "text": "{p1} chupa {p2}, {p2} chupa {p3} e {p3} chupa {p4} enquanto {p5}, {p6} e {p7} se revezam como plateia ativa; a cada 20 segundos todos mudam.",
+        "text": "{p1} chupa {p2}, {p2} chupa {p3} e {p3} chupa {p4} enquanto {p5}, {p6} e {p7} assistem e se tocam; a cada 20 segundos a corrente inverte a direção, mantendo os mesmos pares — qualquer um pode pausar ou passar.",
         "requires": {
           "minPlayers": 7,
           "contact": [
@@ -7138,7 +7481,7 @@ window.challenges = [
       },
       {
         "id": "grupal-sem-limites-057",
-        "text": "Fila indiana: {todos} em fila, cada pessoa usa as mãos na pessoa da frente enquanto é estimulada por quem está atrás; 30 segundos e todos giram.",
+        "text": "Fila indiana em roda: {p1}, {p2}, {p3}, {p4}, {p5}, {p6}, {p7} e {p8} formam um círculo, cada pessoa usa as mãos na pessoa da frente enquanto é estimulada por quem está atrás; 30 segundos e todos giram uma posição — quem não quiser pode passar ou só assistir.",
         "requires": {
           "minPlayers": 8,
           "contact": "ring"
@@ -7146,7 +7489,7 @@ window.challenges = [
       },
       {
         "id": "grupal-sem-limites-058",
-        "text": "Fila indiana dupla: {todos} formam duas filas de oral e passam 20 segundos em cada posição; quem quiser senta no colo de alguém e só assiste.",
+        "text": "Fila indiana dupla: {todos} formam duas fileiras (uma pode ficar com uma pessoa a mais) e revezam carinhos e oral em duplas por 20 segundos; quem quiser senta no colo de alguém que topar e só assiste — todos podem pausar ou passar.",
         "requires": {
           "minPlayers": 9,
           "contact": "spread"
@@ -7154,7 +7497,7 @@ window.challenges = [
       },
       {
         "id": "grupal-sem-limites-059",
-        "text": "Noite de gangue: {p1} escolhe três pessoas por rodada para usar a boca e as mãos em {p1} enquanto as outras seis se beijam em volta; a cada 30 segundos troca.",
+        "text": "Noite de gangue: {p1} convida três pessoas por rodada, entre quem topar, para usar a boca e as mãos em {p1} enquanto as outras seis se beijam em volta; a cada 30 segundos {p1} troca quem está no trio — todos podem pausar, passar ou só assistir.",
         "requires": {
           "minPlayers": 10,
           "contact": {
@@ -7167,10 +7510,87 @@ window.challenges = [
       },
       {
         "id": "grupal-sem-limites-060",
-        "text": "Encerramento sem limites: {todos} se reúnem em roda, cada pessoa diz um fetiche que quer realizar na próxima rodada; o grupo escolhe por votação o mais votado.",
+        "text": "Encerramento dos desejos: {todos} se reúnem em roda; quem quiser conta um fetiche que teria vontade de realizar na próxima rodada (quem preferir passa). A turma conversa e só entra no próximo combinado o que todas as pessoas envolvidas toparem — qualquer um pode vetar.",
         "requires": {
           "minPlayers": 10,
           "contact": []
+        }
+      },
+      {
+        "id": "grupal-sem-limites-061",
+        "text": "{p1} fica no meio: {p2} deita para {p1} sentar e {p3} fica atrás; os três combinam o ritmo e {p1} dita o que aguenta e quando pausar — qualquer um pode passar.",
+        "requires": {
+          "minPlayers": 3,
+          "contact": [
+            [
+              1,
+              2
+            ],
+            [
+              1,
+              3
+            ]
+          ]
+        }
+      },
+      {
+        "id": "grupal-sem-limites-062",
+        "text": "Semáforo do tesão: {p1} e {p2} se pegam enquanto {p3} e {p4} alternam comandos de verde (pode intensificar o que já foi combinado) e vermelho (congela); cada comando vale 20 segundos, e {p1} e {p2} podem pausar ou sair quando quiserem.",
+        "requires": {
+          "minPlayers": 4,
+          "contact": [
+            [
+              1,
+              2
+            ]
+          ]
+        }
+      },
+      {
+        "id": "grupal-sem-limites-063",
+        "text": "{p3} e {p4} fazem uma massagem de 30 segundos em {p1} e {p2}, revezando as mãos e perguntando se o toque está bom; se os dois quiserem, o carinho pode virar um beijo, e qualquer pessoa pode passar.",
+        "requires": {
+          "minPlayers": 4,
+          "contact": [
+            [
+              1,
+              3
+            ],
+            [
+              1,
+              4
+            ],
+            [
+              2,
+              3
+            ],
+            [
+              2,
+              4
+            ]
+          ]
+        }
+      },
+      {
+        "id": "grupal-sem-limites-064",
+        "text": "Edging em roda: {todos} se masturbam em círculo, alternando 20 segundos de estímulo e 10 de pausa; cada pessoa controla o próprio ritmo e pode gozar ou não, e quem quiser só assiste ou para quando quiser.",
+        "requires": {
+          "minPlayers": 5,
+          "contact": []
+        }
+      },
+      {
+        "id": "grupal-sem-limites-065",
+        "text": "{p1} lê em segredo: escolhe entre beijar ou chupar {p2} por 20 segundos, e {p2} descobre qual na hora — só vale se {p2} aceitar a surpresa e pode pedir para trocar ou parar quando quiser; {p3} cronometra e garante o combinado.",
+        "requires": {
+          "minPlayers": 3,
+          "contact": [
+            [
+              1,
+              2
+            ]
+          ],
+          "secret": 1
         }
       }
     ],

@@ -1,4 +1,4 @@
 id: damas-040
-text: "{p1} esconde o rosto nas mãos e revela devagar para {p2}."
+text: "{p1} esconde o rosto nas mãos e depois espia {p2} devagar, com cara de vergonha."
 minPlayers: 2
 contact: []

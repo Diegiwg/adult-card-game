@@ -1,4 +1,4 @@
 id: explicitos-037
-text: "{p1} senta na cara de {p2} por 30 segundos enquanto {p3} beija {p1}; {p2} usa a língua e as mãos, e {p1} pode se levantar quando quiser."
+text: "Só se todos toparem: {p1} senta na cara de {p2} por 30 segundos enquanto {p3} beija {p1}; {p2} usa a língua e as mãos, {p1} se levanta quando quiser e {p2} pode dar dois tapinhas para pedir ar."
 minPlayers: 3
 contact: [[1,2],[1,3]]

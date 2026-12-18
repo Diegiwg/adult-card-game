@@ -1,4 +1,4 @@
 id: desafiadores-044
-text: "{p1} tenta adivinhar a idade que {p2} tem em 3 tentativas."
+text: "{p1} tenta adivinhar o filme favorito de {p2} com até 3 perguntas de \"sim ou não\"."
 minPlayers: 2
 contact: []

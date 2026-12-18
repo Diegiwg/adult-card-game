@@ -1,4 +1,4 @@
 id: desafiadores-003
-text: "{p1} fala só em onomatopeias por 30 segundos."
+text: "{p1} conversa só com onomatopeias por 30 segundos e {p2} tenta adivinhar o assunto."
 minPlayers: 2
 contact: []

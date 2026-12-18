@@ -1,4 +1,4 @@
 id: desafiadores-034
-text: "{p1} descreve {p2} com apenas 5 adjetivos em 15 segundos."
+text: "{p1} descreve {p2} com 5 adjetivos que comecem com a mesma letra, em 15 segundos, sem repetir."
 minPlayers: 2
 contact: []

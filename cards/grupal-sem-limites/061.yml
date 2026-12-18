@@ -1,0 +1,4 @@
+id: grupal-sem-limites-061
+text: "{p1} fica no meio: {p2} deita para {p1} sentar e {p3} fica atrás; os três combinam o ritmo e {p1} dita o que aguenta e quando pausar — qualquer um pode passar."
+minPlayers: 3
+contact: [[1,2],[1,3]]

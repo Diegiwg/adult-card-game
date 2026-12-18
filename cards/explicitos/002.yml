@@ -1,5 +1,4 @@
 id: explicitos-002
-text: "{p1} chupa {p2:orgao_de} por 1 minuto, olhando nos olhos de {p2} sempre que conseguir."
+text: "{p1} chupa {p2:orgao_de} por 1 minuto, olhando nos olhos de {p2} sempre que conseguir; {p2} pode pedir para parar, rir ou trocar por beijos."
 minPlayers: 2
 contact: [[1,2]]
-secret: 1

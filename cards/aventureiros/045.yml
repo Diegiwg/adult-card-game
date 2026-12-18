@@ -1,4 +1,4 @@
 id: aventureiros-045
-text: "{p1} conta uma piada e, se ninguém rir, deve contar outra."
+text: "{p1} conta uma piada; se ninguém rir, ganha uma segunda tentativa com outra piada — e depois {p2} aplaude por educação, de qualquer jeito."
 minPlayers: 2
 contact: []

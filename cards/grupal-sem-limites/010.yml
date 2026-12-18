@@ -1,4 +1,4 @@
 id: grupal-sem-limites-010
-text: "{p1} escolhe uma parte do corpo de {p2} para beijar e uma de {p3} para lamber; os dois mandam juntos quando {p1} deve parar."
+text: "{p1} escolhe uma parte do corpo de {p2} para beijar e uma de {p3} para lamber; {p2} e {p3} só deixam {p1} tocar onde cada um permitir e combinam quando {p1} deve parar; qualquer um pode pausar."
 minPlayers: 3
 contact: [[1,2],[1,3]]

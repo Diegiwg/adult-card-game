@@ -1,4 +1,4 @@
 id: explicitos-056
-text: "{p1} é {p1:beijado} por {p2} enquanto {p3} deda {p1} e {p4} segura {p1} por trás; {p1} escolhe quem continua e quem só assiste."
+text: "Só se todos toparem: {p1} é {p1:beijado} por {p2} enquanto {p3} deda {p1:receber} de {p1} e {p4} segura {p1} por trás de leve; {p1} escolhe quem continua e quem só assiste, e pode pedir para parar."
 minPlayers: 4
 contact: [[1,2],[1,3],[1,4]]

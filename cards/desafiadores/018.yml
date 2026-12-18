@@ -1,4 +1,4 @@
 id: desafiadores-018
-text: "{p1} equilibra uma perna no ar enquanto {p2} conta até 25."
+text: "{p1} canta o alfabeto de A a Z no ritmo de uma música escolhida por {p2}; se errar, recomeça uma vez."
 minPlayers: 2
 contact: []

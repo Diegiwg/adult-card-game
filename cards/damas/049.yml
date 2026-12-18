@@ -1,4 +1,4 @@
 id: damas-049
-text: "{p1} abraça {p2} por trás por 10 segundos, com cuidado."
+text: "{p1} pergunta se pode abraçar {p2} por trás e, se {p2} topar, segura por 10 segundos, com cuidado."
 minPlayers: 2
 contact: [[1,2]]

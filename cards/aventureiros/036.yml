@@ -1,5 +1,5 @@
 id: aventureiros-036
-text: "{p1} fica em silêncio por 20 segundos, mesmo se {p2} gritar."
+text: "{p1} fica em silêncio por 20 segundos enquanto {p2} tenta fazer {p1} rir com caretas e sons — sem tocar nem gritar; se aguentar firme, ganha um aplauso dramático de {p2}."
 minPlayers: 2
 contact: []
 secret: 1

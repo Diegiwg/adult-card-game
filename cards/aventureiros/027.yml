@@ -1,4 +1,4 @@
 id: aventureiros-027
-text: "{p1} imita a voz de {p2} por 20 segundos, com permissão."
+text: "{p1} pede permissão a {p2} e imita a voz de {p2} por 20 segundos — {p2} pode escolher uma frase para {p1} repetir."
 minPlayers: 2
 contact: []

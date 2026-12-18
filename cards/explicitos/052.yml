@@ -1,4 +1,4 @@
 id: explicitos-052
-text: "{p1} deve gozar na frente de {p2} e {p3}, olhando para os dois, enquanto um segura a mão de {p1} e o outro elogia."
+text: "Só se todos toparem: {p1} goza na frente de {p2} e {p3}, olhando para os dois, enquanto um segura a mão de {p1} e o outro elogia; ninguém é obrigado a gozar e qualquer um pode parar."
 minPlayers: 3
 contact: [{"anyOf":[[1,2],[1,3]]}]

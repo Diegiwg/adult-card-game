@@ -1,4 +1,4 @@
 id: desafiadores-043
-text: "{p1} faz 3 poses dramáticas seguidas para {p2}."
+text: "{p1} faz 3 poses dramáticas seguidas para {p2}, que precisa dar nome e nota de 0 a 10 para cada uma."
 minPlayers: 2
 contact: []

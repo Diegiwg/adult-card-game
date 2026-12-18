@@ -1,4 +1,4 @@
 id: cavaleiros-037
-text: "{p1} dança com {p2} sem música por 30 segundos."
+text: "{p1} monta um cavalo imaginário e faz uma volta triunfal pela sala antes de parar diante de {p2} para um cumprimento de 10 segundos."
 minPlayers: 2
-contact: [[1,2]]
+contact: []

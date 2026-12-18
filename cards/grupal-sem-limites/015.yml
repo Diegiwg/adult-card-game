@@ -1,4 +1,4 @@
 id: grupal-sem-limites-015
-text: "{p3} faz sexo oral em {p1} e {p4} em {p2} por 30 segundos; depois eles decidem se continuam ou trocam para {p3} com {p2} e {p4} com {p1}."
+text: "{p3} faz sexo oral em {p1} e {p4} em {p2} por 30 segundos; depois os quatro decidem juntos se continuam ou trocam para {p3} com {p2} e {p4} com {p1}, se todos toparem — e qualquer um pode passar."
 minPlayers: 4
-contact: [[1,3],[2,4]]
+contact: [[1,3],[2,4],[2,3],[1,4]]

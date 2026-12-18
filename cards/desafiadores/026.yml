@@ -1,4 +1,4 @@
 id: desafiadores-026
-text: "{p1} faz uma pose de estátua até {p2} dizer \"pode sair\"."
+text: "{p1} faz uma pose de estátua e só se mexe quando {p2} disser \"pode se mexer\"; {p2} pode demorar até 20 segundos."
 minPlayers: 2
 contact: []

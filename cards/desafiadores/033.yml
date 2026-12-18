@@ -1,4 +1,4 @@
 id: desafiadores-033
-text: "{p1} tenta equilibrar 3 objetos imaginários nas mãos."
+text: "{p1} tenta equilibrar 3 objetos imaginários nas mãos por 15 segundos enquanto {p2} tenta fazê-lo rir descrevendo os objetos."
 minPlayers: 2
 contact: []

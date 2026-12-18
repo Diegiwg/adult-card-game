@@ -578,6 +578,7 @@ function createCardElement(card, displayNumber) {
       : labelNames.map(escapeHtml).join(' + ');
 
   if (text.length > 220) cardEl.classList.add('card-long-text');
+  if (text.length > 285) cardEl.classList.add('card-xlong-text');
   cardEl.classList.add('is-dealing');
   cardEl.innerHTML = `
     <div class="card-inner">

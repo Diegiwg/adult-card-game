@@ -1,4 +1,4 @@
 id: romanticos-009
-text: "{p1} faz um discurso romântico de 45 segundos para {p2}."
+text: "{p1} faz um discurso de 45 segundos para {p2} como se fosse o final de um filme romântico, terminando com uma frase de efeito."
 minPlayers: 2
 contact: []

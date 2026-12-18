@@ -1,4 +1,4 @@
 id: picantes-009
-text: "{p1}, sente no colo de {p2} por 15 segundos como se fosse um trono e agradeça com um selinho."
+text: "{p1}, se {p2} topar, sente no colo de {p2} por 15 segundos como se fosse um trono e agradeça com um selinho — ou com uma reverência se alguém preferir."
 minPlayers: 2
 contact: [[1,2]]

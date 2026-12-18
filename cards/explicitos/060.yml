@@ -1,4 +1,4 @@
 id: explicitos-060
-text: "{todos} escolhem uma pessoa para ser o centro de uma rodada de beijos, mãos e boca por 1 minuto."
+text: "{todos} escolhem uma pessoa que topar para ser o centro de uma rodada de beijos, mãos e boca por 1 minuto; ela pode pedir para parar e quem não quiser só assiste."
 minPlayers: 2
-contact: "anypair"
+contact: "spread"

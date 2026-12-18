@@ -1,4 +1,4 @@
 id: fetiches-066
-text: "{p1} fica de olhos vendados e tenta adivinhar quem {p1:o_a} beijou entre {p2}, {p3}, {p4}, {p5}, {p6} e {p7}; cada um beija uma vez e pode rir."
+text: "{p1} fica de olhos vendados (com combinado e palavra de segurança) e tenta adivinhar quem {p1:o_a} beijou entre {p2}, {p3}, {p4}, {p5}, {p6} e {p7}; cada um beija uma vez, quem não quiser pode passar e todos podem rir."
 minPlayers: 7
 contact: {"star":1}

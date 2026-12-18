@@ -1,4 +1,4 @@
 id: damas-038
-text: "{p1} faz uma promessa carinhosa a {p2} para a próxima rodada."
+text: "{p1} faz uma promessa carinhosa a {p2} e se compromete a cumpri-la até a próxima rodada."
 minPlayers: 2
 contact: []

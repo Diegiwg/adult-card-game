@@ -1,4 +1,4 @@
 id: explicitos-063
-text: "{p1} é {p1:chupado} por {p2} enquanto {p3} deda {p1}, {p4} beija {p5} e {p6} narra a cena; todos trocam de papel em 30 segundos."
+text: "Só se todos toparem: {p1} é {p1:chupado} por {p2}, {p3} deda {p1:receber} de {p1}, {p4} beija {p5} e {p6} narra a cena; em 30 segundos, quem quiser troca de papel entre os mesmos pares ou passa a vez."
 minPlayers: 6
 contact: [[1,2],[1,3],[4,5]]

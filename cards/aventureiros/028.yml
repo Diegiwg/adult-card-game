@@ -1,4 +1,4 @@
 id: aventureiros-028
-text: "{p1} conta uma história de \"era uma vez\" envolvendo {p2}."
+text: "{p1} conta em 30 segundos uma história que começa com \"era uma vez\" e tem {p2} como personagem principal — mas precisa terminar com \"e viveram felizes para sempre\"."
 minPlayers: 2
 contact: []

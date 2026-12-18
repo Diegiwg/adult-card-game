@@ -1,4 +1,4 @@
 id: cavaleiros-004
-text: "{p1} faz um juramento de cavalheiro a {p2} em 20 segundos."
+text: "{p1} faz um juramento de honra para {p2} em 20 segundos."
 minPlayers: 2
 contact: []

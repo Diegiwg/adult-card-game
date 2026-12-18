@@ -1,4 +1,4 @@
 id: aventureiros-019
-text: "{p1} finge que é um robô e obedece {p2} em voz mecanizada."
+text: "{p1} finge que é um robô e cumpre 3 ordens simples de {p2} — gestos, poses ou sons, sem sair do lugar — em voz mecanizada; pode passar quando quiser."
 minPlayers: 2
 contact: []

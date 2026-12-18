@@ -1,4 +1,4 @@
 id: desafiadores-049
-text: "{p1} cria um desafio extra para {p2} e aceita o resultado."
+text: "{p1} inventa um desafio engraçado e leve de até 15 segundos para {p2}, que pode aceitar ou dizer \"passo\" na hora."
 minPlayers: 2
 contact: []

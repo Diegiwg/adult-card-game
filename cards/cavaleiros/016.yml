@@ -1,4 +1,4 @@
 id: cavaleiros-016
-text: "{p1} faz uma reverência e pede licença para falar com {p2}."
+text: "{p1} faz uma reverência e pede licença para falar com {p2}; só continua depois que {p2} responder \"pois não\"."
 minPlayers: 2
 contact: []

@@ -1,0 +1,5 @@
+id: grupal-sem-limites-065
+text: "{p1} lê em segredo: escolhe entre beijar ou chupar {p2} por 20 segundos, e {p2} descobre qual na hora — só vale se {p2} aceitar a surpresa e pode pedir para trocar ou parar quando quiser; {p3} cronometra e garante o combinado."
+minPlayers: 3
+contact: [[1,2]]
+secret: 1

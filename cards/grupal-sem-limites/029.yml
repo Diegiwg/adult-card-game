@@ -1,4 +1,4 @@
 id: grupal-sem-limites-029
-text: "{p1} comanda uma gangue leve com {p2}, {p3}, {p4} e {p5} usando mãos, boca e brinquedos em {p1} por 30 segundos, enquanto {p6} assiste e elogia."
+text: "{p1} comanda uma gangue leve: {p2}, {p3}, {p4} e {p5} usam mãos, boca e brinquedos em {p1} por 30 segundos, só no que {p1} permitir, enquanto {p6} assiste e elogia; {p1} pode pausar e {p6} pode passar."
 minPlayers: 6
 contact: {"star":1,"members":[2,3,4,5]}

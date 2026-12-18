@@ -1,0 +1,4 @@
+id: grupal-sem-limites-063
+text: "{p3} e {p4} fazem uma massagem de 30 segundos em {p1} e {p2}, revezando as mãos e perguntando se o toque está bom; se os dois quiserem, o carinho pode virar um beijo, e qualquer pessoa pode passar."
+minPlayers: 4
+contact: [[1,3],[1,4],[2,3],[2,4]]

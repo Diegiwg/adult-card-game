@@ -1,4 +1,4 @@
 id: picantes-121
-text: "{p1}, {p2} e {p3} escolhem cada um uma pessoa do trio para elogiar com uma frase ousada; quem receber o elogio responde 'gostei', 'quase' ou 'passo'."
+text: "{p1}, {p2} e {p3} escolhem cada um outra pessoa do trio para elogiar com uma frase ousada; quem receber o elogio responde 'gostei', 'quase' ou 'passo'."
 minPlayers: 3
 contact: []

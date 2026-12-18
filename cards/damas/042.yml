@@ -1,4 +1,4 @@
 id: damas-042
-text: "{p1} faz uma massagem de 30 segundos nos dedos de {p2}."
+text: "{p1} faz uma massagem leve com as pontas dos dedos nas têmporas de {p2} por 30 segundos."
 minPlayers: 2
 contact: [[1,2]]

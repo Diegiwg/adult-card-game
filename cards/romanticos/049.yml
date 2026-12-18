@@ -1,4 +1,4 @@
 id: romanticos-049
-text: "{p1} inventa um apelido para {p2} e o usa até o fim da rodada."
+text: "{p1} inventa um apelido de filme para {p2} e passa a chamar {p2} assim até o fim da rodada."
 minPlayers: 2
 contact: []

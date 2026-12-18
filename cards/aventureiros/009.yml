@@ -1,4 +1,4 @@
 id: aventureiros-009
-text: "{p1} faz uma pose de super-herói por 20 segundos sem rir."
+text: "{p1} faz uma pose de super-herói por 20 segundos sem rir, enquanto {p2} inventa o nome e o poder do super-herói."
 minPlayers: 2
 contact: []

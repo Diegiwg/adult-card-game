@@ -1,5 +1,4 @@
 id: explicitos-001
-text: "{p1} deve chupar {p2:orgao_de} por 1 minuto, sem pressa; {p2} comanda o ritmo."
+text: "{p1} chupa {p2:orgao_de} por 1 minuto, sem pressa; {p2} comanda o ritmo e pode pedir para parar quando quiser."
 minPlayers: 2
 contact: [[1,2]]
-secret: 1

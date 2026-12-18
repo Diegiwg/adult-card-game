@@ -1,4 +1,4 @@
 id: desafiadores-012
-text: "{p1} fecha os olhos e segue a voz de {p2} por 15 segundos."
+text: "{p1} fecha os olhos e aponta para {p2} cada vez que {p2} chamar; {p2} muda de lugar até 3 vezes."
 minPlayers: 2
 contact: []

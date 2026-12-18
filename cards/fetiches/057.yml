@@ -1,4 +1,4 @@
 id: fetiches-057
-text: "{p1} escolhe uma palavra proibida para a noite e tenta fazer {p2} dizê-la com sussurros e provocações leves por 30 segundos; quem falar primeiro ganha um pedido leve."
+text: "{p1} escolhe uma palavra proibida para a noite e tenta fazer {p2} dizê-la com sussurros e provocações leves por 30 segundos; se {p2} falar a palavra, {p1} ganha um pedido leve; se {p1} falar primeiro, {p2} ganha."
 minPlayers: 2
 contact: [[1,2]]

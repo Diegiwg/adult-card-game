@@ -1,4 +1,4 @@
 id: picantes-086
-text: "Votação do grupo: {p1}, {p2} e {p3} votam em segredo em quem tem o melhor sorriso. Só o resultado unânime é anunciado; se não houver maioria, os votos continuam anônimos."
+text: "Votação do grupo: {p1}, {p2} e {p3} votam em segredo em quem tem o melhor sorriso. O nome mais votado é anunciado se tiver maioria; em caso de empate, todos recebem um elogio e os votos continuam anônimos."
 minPlayers: 3
 contact: []

@@ -1,4 +1,4 @@
 id: aventureiros-002
-text: "{p1} fica em pé sobre uma perna enquanto {p2} conta até 30."
+text: "{p1} tenta equilibrar-se em uma perna só enquanto {p2} conta até 30 — se cansar, pode trocar de perna."
 minPlayers: 2
 contact: []

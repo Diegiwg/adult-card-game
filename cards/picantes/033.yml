@@ -1,4 +1,4 @@
 id: picantes-033
 text: "{p1} sussurra uma confissão picante no ouvido de {p2}, e {p2} decide se revela o assunto em voz alta para {p3} — revelar só se quiser."
 minPlayers: 3
-contact: [[1,2]]
+contact: []

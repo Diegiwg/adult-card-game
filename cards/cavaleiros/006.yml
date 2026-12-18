@@ -1,4 +1,4 @@
 id: cavaleiros-006
-text: "{p1} coloca a mão no peito e declara lealdade a {p2}."
+text: "{p1} coloca a mão no próprio peito e declara lealdade a {p2}."
 minPlayers: 2
 contact: []

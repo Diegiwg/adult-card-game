@@ -1,4 +1,4 @@
 id: picantes-106
-text: "{p1} escreve com o dedo uma palavra picante nas costas de {p2}; {p2} tenta adivinhar e, se acertar, escolhe um elogio para {p1}."
+text: "{p1} desenha com o dedo uma forma nas costas de {p2} — coração, estrela ou raio — se {p2} topar; {p2} tenta adivinhar e, se acertar, escolhe um elogio para {p1}."
 minPlayers: 2
 contact: [[1,2]]

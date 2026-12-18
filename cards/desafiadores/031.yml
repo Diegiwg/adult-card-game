@@ -1,4 +1,4 @@
 id: desafiadores-031
-text: "{p1} faz uma careta diferente a cada 3 segundos por 30s."
+text: "{p1} faz uma careta diferente a cada 3 segundos por 30 segundos, enquanto {p2} aponta o tema de cada careta."
 minPlayers: 2
 contact: []

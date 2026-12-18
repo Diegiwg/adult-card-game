@@ -1,4 +1,4 @@
 id: explicitos-051
-text: "{p1} faz {p2} gozar com a boca e depois beija {p3} com o gosto de {p2} na boca, se {p3} aceitar."
+text: "Só se todos toparem: {p1} faz {p2} gozar com a boca (ou para quando {p2} pedir) e depois beija {p3} com o gosto de {p2} na boca, se {p1} e {p3} quiserem."
 minPlayers: 3
-contact: [[1,2]]
+contact: [[1,2],[1,3]]

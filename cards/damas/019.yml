@@ -1,4 +1,4 @@
 id: damas-019
-text: "{p1} faz uma pose de estátua romântica por 20 segundos."
+text: "{p1} faz uma pose de estátua com cara de quem está apaixonado para {p2} por 20 segundos, sem rir."
 minPlayers: 2
 contact: []

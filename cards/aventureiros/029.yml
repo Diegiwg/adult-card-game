@@ -1,4 +1,4 @@
 id: aventureiros-029
-text: "{p1} tenta equilibrar um objeto imaginário na cabeça por 15s."
+text: "{p1} tenta equilibrar na cabeça um objeto imaginário escolhido por {p2} por 15 segundos — sem deixar cair no chão de mentira."
 minPlayers: 2
 contact: []

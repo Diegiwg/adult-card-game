@@ -50,17 +50,22 @@ describe('integração: app estático com happy-dom', () => {
 
     const picantesIndex = 5;
     const twoMenEligible = window.getEligibleCards(picantesIndex).map((e: any) => e.index);
-    // carta 1 (índice 1): sussurra no ouvido de p2 (contato p1-p2) — deve estar bloqueada entre dois homens hétero
-    expect(twoMenEligible).not.toContain(1);
-    // carta 2 (índice 2): ação solo de p1 — deve continuar liberada
-    expect(twoMenEligible).toContain(2);
+    const picCards = window.challenges[picantesIndex].cards;
+    // Carta com contato fixo p1-p2 (ex.: massagem/abraço) fica bloqueada entre dois homens hétero
+    const pairIndex = picCards.findIndex((c: any) => JSON.stringify(c.requires.contact) === '[[1,2]]');
+    expect(pairIndex).toBeGreaterThanOrEqual(0);
+    expect(twoMenEligible).not.toContain(pairIndex);
+    // Carta sem contato físico continua liberada para qualquer mesa
+    const soloIndex = picCards.findIndex((c: any) => c.requires.minPlayers <= 2 && JSON.stringify(c.requires.contact) === '[]' && !c.requires.secret);
+    expect(soloIndex).toBeGreaterThanOrEqual(0);
+    expect(twoMenEligible).toContain(soloIndex);
 
     expect(await window.addPlayer('Maria', 'mulher', 'hetero')).toBe(true);
     expect(await window.addPlayer('Ana', 'mulher', 'hetero')).toBe(true);
     expect(document.getElementById('player-count-display').textContent).toBe('4/10 na mesa');
 
     const mixedEligible = window.getEligibleCards(picantesIndex).map((e: any) => e.index);
-    expect(mixedEligible).toContain(1);
+    expect(mixedEligible).toContain(pairIndex);
   });
 
   test('modal próprio substitui confirm/alert e inicia jogo adulto sem erros', async () => {

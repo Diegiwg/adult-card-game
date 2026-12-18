@@ -1,5 +1,5 @@
 id: aventureiros-018
-text: "{p1} descreve uma aventura imaginária com {p2} como herói."
+text: "{p1} descreve uma aventura imaginária de 30 segundos com {p2} como protagonista — e inclui um objeto escolhido por {p2} no meio da história."
 minPlayers: 2
 contact: []
 secret: 1

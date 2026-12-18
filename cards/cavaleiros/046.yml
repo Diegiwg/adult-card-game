@@ -1,4 +1,4 @@
 id: cavaleiros-046
-text: "{p1} improvisa um juramento engraçado a {p2}."
+text: "{p1} improvisa um juramento engraçado para {p2}, começando com \"Eu, {p1}, juro solenemente que...\"."
 minPlayers: 2
 contact: []

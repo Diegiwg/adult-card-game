@@ -1,4 +1,4 @@
 id: picantes-023
-text: "{p1} mostra a {p2} a última foto que tirou de {p2} e explica por que a guardou; {p2} pode pedir uma nova agora."
+text: "{p1} mostra a {p2} a última foto que tirou de {p2}, se tiver, e explica por que a guardou; se não tiver, descreve a foto que gostaria de tirar, e {p2} pode pedir uma nova agora."
 minPlayers: 2
 contact: []

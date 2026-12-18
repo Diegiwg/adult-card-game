@@ -1,4 +1,4 @@
 id: aventureiros-004
-text: "{p1} tenta adivinhar o que {p2} está pensando em 3 tentativas."
+text: "{p2} pensa em um objeto ou pessoa e {p1} tenta adivinhar em 3 tentativas, fazendo perguntas de \"sim\" ou \"não\"."
 minPlayers: 2
 contact: []

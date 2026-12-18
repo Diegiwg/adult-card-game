@@ -1,4 +1,4 @@
 id: aventureiros-039
-text: "{p1} corre no lugar por 15 segundos e depois fala normal."
+text: "{p1} corre no lugar por 15 segundos (ou marcha no ritmo, como preferir) e depois responde a uma pergunta de {p2} como se não estivesse ofegante."
 minPlayers: 2
 contact: []

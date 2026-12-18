@@ -1,4 +1,4 @@
 id: explicitos-043
-text: "{p1} deve transar com {p2} por 30 segundos em pé, encostados na parede, e {p3} segura a porta para ninguém interromper."
+text: "Só se todos toparem: {p1} transa com {p2} por 30 segundos em pé, encostados na parede, enquanto {p3} fica de olho na porta para ninguém interromper; qualquer um pode parar."
 minPlayers: 3
 contact: [[1,2]]

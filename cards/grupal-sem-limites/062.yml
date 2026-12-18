@@ -1,0 +1,4 @@
+id: grupal-sem-limites-062
+text: "Semáforo do tesão: {p1} e {p2} se pegam enquanto {p3} e {p4} alternam comandos de verde (pode intensificar o que já foi combinado) e vermelho (congela); cada comando vale 20 segundos, e {p1} e {p2} podem pausar ou sair quando quiserem."
+minPlayers: 4
+contact: [[1,2]]

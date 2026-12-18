@@ -1,4 +1,4 @@
 id: fetiches-050
-text: "{p1} fica no centro e recebe 3 elogios picantes dos outros participantes; se gostar de um, pode pedir um beijo ou um carinho como recompensa."
+text: "{p1} fica no centro e recebe 3 elogios picantes de {p2} e {p3}; se gostar de um dos elogios, pode pedir um brinde leve — ou um beijo de quem elogiou, só se a outra pessoa topar."
 minPlayers: 3
-contact: []
+contact: [{"anyOf":[[1,2],[1,3]]}]

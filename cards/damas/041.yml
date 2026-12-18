@@ -1,5 +1,5 @@
 id: damas-041
-text: "{p1} agradece em voz alta algo que {p2} fez hoje."
+text: "{p1} agradece a {p2} em voz alta por algo que {p2} fez por você recentemente."
 minPlayers: 2
 contact: []
 secret: 1

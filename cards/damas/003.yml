@@ -1,4 +1,4 @@
 id: damas-003
-text: "{p1} faz um sorriso sedutor por 5 segundos para {p2}."
+text: "{p1} dá um sorriso sedutor para {p2} por 5 segundos."
 minPlayers: 2
 contact: []

@@ -1,0 +1,5 @@
+id: cavaleiros-054
+text: "{p1} recebe uma missão secreta: durante os próximos 30 segundos, responda a tudo que {p2} disser com uma reverência e a palavra \"excelência\"."
+minPlayers: 2
+contact: []
+secret: 1

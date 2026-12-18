@@ -1,4 +1,4 @@
 id: desafiadores-032
-text: "{p1} canta em voz alta sem usar as palavras da música."
+text: "{p1} canta 20 segundos de uma música conhecida trocando todas as palavras por \"blá-blá-blá\"; {p2} tenta adivinhar qual é."
 minPlayers: 2
 contact: []

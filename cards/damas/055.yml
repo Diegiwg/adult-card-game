@@ -1,0 +1,5 @@
+id: damas-055
+text: "{p1} escolhe uma pessoa da mesa e guarda um elogio para dizer a ela no momento mais dramático da próxima rodada."
+minPlayers: 2
+contact: []
+secret: 1

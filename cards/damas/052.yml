@@ -1,0 +1,4 @@
+id: damas-052
+text: "{p1} estende o dedo mindinho para {p2} e os dois fecham uma promessa carinhosa para cumprir até a próxima rodada."
+minPlayers: 2
+contact: [[1,2]]

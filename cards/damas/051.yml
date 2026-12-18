@@ -1,0 +1,4 @@
+id: damas-051
+text: "{p1} faz um elogio sincero para {p2}, {p2} faz um elogio sincero para {p3} e {p3} fecha elogiando {p1} com uma palavra que defina o trio."
+minPlayers: 3
+contact: []

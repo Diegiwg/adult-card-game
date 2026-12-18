@@ -1,4 +1,4 @@
 id: aventureiros-025
-text: "{p1} anda de costas 5 passos seguindo as instruções de {p2}."
+text: "{p1} dá 5 passos lentos de costas em um espaço livre enquanto {p2} orienta o caminho e avisa se tiver algo por perto."
 minPlayers: 2
 contact: []

@@ -1,4 +1,4 @@
 id: explicitos-069
-text: "{p1} escolhe {p2}, {p3} e {p4} para chupar, dedar e beijar {p1} por 20 segundos; os demais formam a plateia e, a cada 20 segundos, a roda gira."
+text: "Só se todos toparem: {p1} escolhe {p2}, {p3} e {p4} para chupar, dedar {p1:receber} de {p1} e beijar {p1} por 20 segundos; os demais só assistem e, a cada 20 segundos, os três trocam de posição entre si."
 minPlayers: 9
 contact: [[1,2],[1,3],[1,4]]

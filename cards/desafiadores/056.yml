@@ -1,0 +1,4 @@
+id: desafiadores-056
+text: "{p1} e {p2} caminham 10 passos de mãos dadas pela sala, cada um mantendo a pose de manequim mais dramática que conseguir; quem rir primeiro faz uma reverência para o outro."
+minPlayers: 2
+contact: [[1,2]]

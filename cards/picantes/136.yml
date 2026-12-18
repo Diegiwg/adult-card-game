@@ -1,4 +1,4 @@
 id: picantes-136
-text: "{p1} faz uma pergunta ousada para {p2}; {p2} passa a pergunta para {p3}; {p3} passa para {p4}; quem quiser pode simplesmente dizer 'passo'."
+text: "{p1} faz uma pergunta ousada para {p2}; cada pessoa pode responder ou dizer 'passo' e passar a pergunta adiante, primeiro para {p3} e depois para {p4}, que também responde ou passa."
 minPlayers: 4
 contact: []

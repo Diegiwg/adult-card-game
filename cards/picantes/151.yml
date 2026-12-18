@@ -1,0 +1,4 @@
+id: picantes-151
+text: "{p1} desliza a ponta dos dedos pelo pescoço de {p2} por 10 segundos, só se {p2} inclinar a cabeça em sinal de sim; {p2} pode dizer 'chega' ou 'passo' quando quiser."
+minPlayers: 2
+contact: [[1,2]]

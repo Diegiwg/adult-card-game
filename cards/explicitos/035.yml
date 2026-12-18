@@ -1,4 +1,4 @@
 id: explicitos-035
-text: "{p1} e {p2} transam em uma posição que nunca tentaram por 1 minuto."
+text: "Só se os dois toparem: {p1} e {p2} transam por 1 minuto em uma posição que nenhum dos dois tenha tentado e que ambos queiram experimentar; se não rolar, escolham outra ou passem."
 minPlayers: 2
 contact: [[1,2]]

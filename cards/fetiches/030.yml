@@ -1,4 +1,4 @@
 id: fetiches-030
-text: "{p1} sussurra para o grupo o que faria se fosse {p1:exibido} agora; {p2} escolhe uma parte do corpo de {p1} para ficar à mostra por 1 minuto."
+text: "{p1} sussurra para {p2} o que faria se estivesse se exibindo agora; {p2} sugere uma parte do corpo de {p1} para ficar à mostra por 1 minuto, mas {p1} escolhe se aceita, até onde mostra e pode passar."
 minPlayers: 2
 contact: [[1,2]]

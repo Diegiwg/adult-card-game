@@ -1,4 +1,4 @@
 id: aventureiros-011
-text: "{p1} dança ao som da música que {p2} cantarolar."
+text: "{p1} dança no ritmo da música que {p2} cantarolar — e precisa acompanhar quando {p2} mudar o ritmo."
 minPlayers: 2
 contact: []

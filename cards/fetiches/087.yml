@@ -1,5 +1,5 @@
 id: fetiches-087
-text: "{p1} aperta {p2:saco_de} em 5 níveis crescentes, 3 segundos cada, mas só avança de nível se {p2} disser 'sim'; qualquer 'não' encerra."
+text: "{p1} aperta {p2:saco_de} em até 5 níveis crescentes, começando bem de leve, 3 segundos cada, mas só avança de nível se {p2} disser 'sim'; qualquer 'não' encerra."
 minPlayers: 2
 contact: [[1,2]]
 roles: {"2":"homem"}

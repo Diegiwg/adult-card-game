@@ -1,4 +1,4 @@
 id: aventureiros-040
-text: "{p1} faz uma pose de detetive e investiga {p2}."
+text: "{p1} faz uma pose de detetive e interroga {p2} com 3 perguntas para descobrir um \"crime\" imaginário — {p2} pode responder o que quiser."
 minPlayers: 2
 contact: []

@@ -1,4 +1,4 @@
 id: cavaleiros-040
-text: "{p1} faz uma pose de príncipe e pede um beijo na mão de {p2}."
+text: "{p1} faz uma pose de realeza e pede licença para dar um beijo cerimonioso na mão de {p2}."
 minPlayers: 2
 contact: [[1,2]]

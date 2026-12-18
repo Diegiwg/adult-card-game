@@ -1,5 +1,5 @@
 id: fetiches-090
-text: "{p1} prende {p2:saco_de} com uma mão e dá 2 tapas com a outra, nível 2; {p2} diz 'sim' antes de cada tapa e pode negar o resto."
+text: "{p1} prende {p2:saco_de} com uma mão e dá 2 tapas moderados com a outra; {p2} diz 'sim' antes de cada tapa e pode negar o resto."
 minPlayers: 2
 contact: [[1,2]]
 roles: {"2":"homem"}

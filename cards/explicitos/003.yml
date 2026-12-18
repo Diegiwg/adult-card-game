@@ -1,4 +1,4 @@
 id: explicitos-003
-text: "{p1} deve lamber {p2:sensivel_de} por 30 segundos, só com a ponta da língua, enquanto {p2} segura o cabelo de {p1} se quiser."
+text: "{p1} lambe {p2:sensivel_de} por 30 segundos, só com a ponta da língua, enquanto {p2} segura o cabelo de {p1} se quiser; {p2} guia o ritmo e pode pedir para parar."
 minPlayers: 2
 contact: [[1,2]]

@@ -1,4 +1,4 @@
 id: cavaleiros-031
-text: "{p1} dá um abraço de 45 segundos em {p2}, sem soltar."
+text: "{p1} pergunta se {p2} aceita um abraço de 20 segundos e, se aceitar, agradece como quem foi salvo de um dragão."
 minPlayers: 2
 contact: [[1,2]]

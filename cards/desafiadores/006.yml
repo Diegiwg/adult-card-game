@@ -1,4 +1,4 @@
 id: desafiadores-006
-text: "{p1} dá um abraço bem apertado em {p2} por 45 segundos."
+text: "{p1} dá um abraço bem apertado em {p2} por 45 segundos enquanto {p2} tenta fazer {p1} rir com uma história boba."
 minPlayers: 2
 contact: [[1,2]]

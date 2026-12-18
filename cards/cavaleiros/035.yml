@@ -1,4 +1,4 @@
 id: cavaleiros-035
-text: "{p1} faz uma mesura completa diante de {p2}."
+text: "{p1} faz uma mesura completa diante de {p2}, contando em voz alta até 3 antes de se levantar."
 minPlayers: 2
 contact: []

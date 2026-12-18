@@ -1,0 +1,5 @@
+id: fetiches-103
+text: "{p1} pergunta a {p2} a força que ele quer hoje (de 1 a 3) e dá um único tapa com a mão aberta {p2:saco_em} nessa medida; {p2} pode reduzir a força, negar ou passar antes e depois."
+minPlayers: 2
+contact: [[1,2]]
+roles: {"2":"homem"}

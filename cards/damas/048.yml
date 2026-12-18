@@ -1,4 +1,4 @@
 id: damas-048
-text: "{p1} faz uma careta de timidez quando {p2} olhar."
+text: "{p1} olha para {p2} e faz uma careta de timidez, como quem ficou sem graça."
 minPlayers: 2
 contact: []

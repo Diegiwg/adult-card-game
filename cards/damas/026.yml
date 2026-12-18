@@ -1,4 +1,4 @@
 id: damas-026
-text: "{p1} faz uma careta fofa e segura por 5 segundos."
+text: "{p1} faz uma careta fofa para {p2} e mantém a careta por 5 segundos, sem rir."
 minPlayers: 2
 contact: []

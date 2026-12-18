@@ -1,28 +1,28 @@
 // Service worker gerado/versionado pelo build (scripts/build.ts).
-const VERSION = '2c4cf0678b85';
+const VERSION = '22739778001b';
 const PRECACHE = [
   "./",
   "./index.html",
-  "./manifest.webmanifest?v=2c4cf0678b85",
-  "./css/style.css?v=2c4cf0678b85",
-  "./favicon.svg?v=2c4cf0678b85",
-  "./icons/icon-192.png?v=2c4cf0678b85",
-  "./icons/icon-512.png?v=2c4cf0678b85",
-  "./icons/icon-maskable-512.png?v=2c4cf0678b85",
-  "./icons/apple-touch-icon.png?v=2c4cf0678b85",
+  "./manifest.webmanifest?v=22739778001b",
+  "./css/style.css?v=22739778001b",
+  "./favicon.svg?v=22739778001b",
+  "./icons/icon-192.png?v=22739778001b",
+  "./icons/icon-512.png?v=22739778001b",
+  "./icons/icon-maskable-512.png?v=22739778001b",
+  "./icons/apple-touch-icon.png?v=22739778001b",
   "./assets/fonts/atkinson-hyperlegible-400-latin.woff2",
   "./assets/fonts/atkinson-hyperlegible-400-latin-ext.woff2",
   "./assets/fonts/atkinson-hyperlegible-700-latin.woff2",
   "./assets/fonts/atkinson-hyperlegible-700-latin-ext.woff2",
   "./assets/fonts/press-start-2p-400-latin.woff2",
   "./assets/fonts/press-start-2p-400-latin-ext.woff2",
-  "./js/storage.js?v=2c4cf0678b85",
-  "./js/compatibility.js?v=2c4cf0678b85",
-  "./js/modal.js?v=2c4cf0678b85",
-  "./js/app.js?v=2c4cf0678b85",
-  "./js/sounds.js?v=2c4cf0678b85",
-  "./js/pwa.js?v=2c4cf0678b85",
-  "./data/challenges.generated.js?v=2c4cf0678b85"
+  "./js/storage.js?v=22739778001b",
+  "./js/compatibility.js?v=22739778001b",
+  "./js/modal.js?v=22739778001b",
+  "./js/app.js?v=22739778001b",
+  "./js/sounds.js?v=22739778001b",
+  "./js/pwa.js?v=22739778001b",
+  "./data/challenges.generated.js?v=22739778001b"
 ];
 const CACHE_NAME = `desafios-perguntas-${VERSION}`;
 

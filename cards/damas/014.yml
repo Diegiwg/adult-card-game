@@ -1,4 +1,4 @@
 id: damas-014
-text: "{p1} desenha um coração no ar com o dedo olhando para {p2}."
+text: "{p1} desenha um coração no ar com o dedo, olhando para {p2}."
 minPlayers: 2
 contact: []

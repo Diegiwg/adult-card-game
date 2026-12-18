@@ -1,4 +1,4 @@
 id: damas-008
-text: "{p1} faz um discurso romântico de 45 segundos só para {p2}."
+text: "{p1} faz um discurso romântico de 45 segundos para {p2} sem usar a palavra \"amor\"."
 minPlayers: 2
 contact: []

@@ -1,4 +1,4 @@
 id: cavaleiros-042
-text: "{p1} faz carinho no cabelo de {p2} por 10 segundos."
+text: "{p1} pergunta se {p2} permite e faz um carinho de 10 segundos no cabelo de {p2}, ajeitando-o como se fosse uma coroa."
 minPlayers: 2
 contact: [[1,2]]
