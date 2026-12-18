@@ -4,12 +4,19 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <meta name="theme-color" content="#FFF7F2" />
+  <meta name="app-version" content="93cabd91f871" />
+  <meta name="mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+  <meta name="apple-mobile-web-app-title" content="Desafios" />
   <title>Desafios &amp; Perguntas</title>
-  <link rel="icon" type="image/svg+xml" href="favicon.svg?v=2af5ef015a3a" />
+  <link rel="manifest" href="manifest.webmanifest?v=93cabd91f871" />
+  <link rel="apple-touch-icon" href="icons/apple-touch-icon.png?v=93cabd91f871" />
+  <link rel="icon" type="image/svg+xml" href="favicon.svg?v=93cabd91f871" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:wght@400;700&family=Press+Start+2P&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="css/style.css?v=2af5ef015a3a" />
+  <link rel="stylesheet" href="css/style.css?v=93cabd91f871" />
 </head>
 <body>
   <div class="scanlines" aria-hidden="true"></div>
@@ -17,6 +24,7 @@
   <header class="top-bar">
     <button id="btn-nav-jogadores" class="nav-btn" type="button">👥 Jogadores</button>
     <span id="player-count-display" class="player-count">0 jogadores</span>
+    <button id="btn-install-pwa" class="nav-btn nav-btn-install hidden" type="button">📲 Instalar app</button>
     <button id="btn-reset-game" class="nav-btn nav-btn-exit hidden" type="button" title="Sair sem drama">↺ Sair</button>
   </header>
 
@@ -164,10 +172,11 @@
     </div>
   </div>
 
-  <script src="js/storage.js?v=2af5ef015a3a"></script>
-  <script src="js/compatibility.js?v=2af5ef015a3a"></script>
-  <script src="data/challenges.generated.js?v=2af5ef015a3a"></script>
-  <script src="js/modal.js?v=2af5ef015a3a"></script>
-  <script src="js/app.js?v=2af5ef015a3a"></script>
+  <script src="js/storage.js?v=93cabd91f871"></script>
+  <script src="js/compatibility.js?v=93cabd91f871"></script>
+  <script src="data/challenges.generated.js?v=93cabd91f871"></script>
+  <script src="js/modal.js?v=93cabd91f871"></script>
+  <script src="js/app.js?v=93cabd91f871"></script>
+  <script src="js/pwa.js?v=93cabd91f871"></script>
 </body>
 </html>

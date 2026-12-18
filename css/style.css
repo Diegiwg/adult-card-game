@@ -85,6 +85,10 @@ body {
 }
 .nav-btn:active { transform: translate(3px, 3px); box-shadow: none; }
 .nav-btn-exit { padding: 6px 10px; font-size: 12px; min-height: 40px; }
+.nav-btn-install { background: var(--px-success); }
+@media (display-mode: standalone) {
+  .nav-btn-install { display: none !important; }
+}
 
 /* ===== TELAS ===== */
 .screen { display: none; padding: 24px 16px 40px; }

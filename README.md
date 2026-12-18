@@ -32,6 +32,14 @@ As categorias e a quantidade de cartas são definidas em `cards/` e o build most
 - Cada categoria tem tema visual próprio nas cartas: cor, padrão de fundo, emoji e animação de entrada diferentes (especialmente perceptível no mix).
 - Os decks adultos têm aviso de consentimento antes de iniciar; qualquer pessoa pode passar, baixar o tom, pausar ou parar quando quiser.
 
+## PWA (instalável no celular)
+
+- `manifest.webmanifest` com `display: standalone`, `start_url: ./`, ícones PNG 192×192, 512×512 e maskable 512×512.
+- `sw.js` com precache versionado do app shell e funcionamento offline; a versão de cache muda a cada build.
+- `js/pwa.js` registra o service worker e mostra o botão **📲 Instalar app** quando o navegador dispara `beforeinstallprompt` (Android/Chrome/Edge); no iOS use Compartilhar → Adicionar à Tela de Início.
+- O `index.html` inclui `manifest`, `apple-touch-icon`, metas `apple-mobile-web-app-*` e `mobile-web-app-capable`.
+- O registro do service worker e instalação exigem **HTTPS** (GitHub Pages) ou `localhost`; em `http://192.168...` na LAN o celular não habilita instalação/offline.
+
 ## YAML e build
 
 - Fonte de conteúdo: `cards/categories.yml` + `cards/<slug>/NNN.yml` (uma carta por arquivo).
@@ -56,6 +64,10 @@ Tema pixel art claro "Doce Ameixa" — fundo `#FFF7F2`, superfície `#FFFDFB`, c
 | `js/compatibility.js` | Regras puras de atração, contatos, atribuição e validação (também usado nos testes) |
 | `js/modal.js` | Modal pixel art de avisos e confirmações (sem `alert`/`confirm` nativos) |
 | `js/app.js` | Navegação, cadastro, categorias, mix, baralho, placar e cartas |
+| `js/pwa.js` | Registro do service worker e botão de instalação do PWA |
+| `manifest.webmanifest` | Manifesto do app instalável e ícones |
+| `sw.js` | Service worker com precache/offline (versão injetada no build) |
+| `icons/` | Ícones PNG 192/512, maskable e apple-touch-icon |
 | `cards/categories.yml` | Metadados/ordem das 9 categorias |
 | `cards/**/*.yml` | Uma carta por arquivo no formato `id`, `text`, `minPlayers`, `contact` |
 | `scripts/build.ts` | Build/validação YAML -> `data/challenges.generated.js` |
@@ -73,6 +85,7 @@ bun run check        # build + todos os testes
 
 - `tests/unit.test.ts`: matriz de atração, cada tipo de regra de contato, validação de todos os YAMLs e do arquivo gerado.
 - `tests/integration.test.ts`: app real em `happy-dom` (cadastro, filtro por orientação, modal de consentimento, deck sem par viciado, placar +1/-1, temas e substituição de gênero).
+- `tests/pwa.test.ts`: valida manifest, ícones PNG/tamanhos, metas mobile, service worker versionado/precache e registro do PWA.
 - `tests/exhaustive-*.test.ts`: gera todas as composições de 2 a 10 jogadores para os perfis de gênero/orientação e valida cada assinatura de carta em todas elas (dividido em arquivos paralelos por tamanho de equipe); também testa cada carta com atribuição válida e texto 100% substituído.
 
 ## Deploy

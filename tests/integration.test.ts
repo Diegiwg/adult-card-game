@@ -31,7 +31,8 @@ describe('integração: app estático com happy-dom', () => {
       'js/compatibility.js',
       'data/challenges.generated.js',
       'js/modal.js',
-      'js/app.js'
+      'js/app.js',
+      'js/pwa.js'
     ].map(f => readFileSync(f, 'utf8')).join('\n');
     window.eval(scripts);
     document.dispatchEvent(new window.Event('DOMContentLoaded'));
