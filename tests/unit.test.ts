@@ -226,6 +226,21 @@ describe('dados YAML e build', () => {
       });
     });
     expect(total).toBe(expectedTotal);
+    const modifiers = ctx.window.roundModifiers;
+    expect(Array.isArray(modifiers)).toBe(true);
+    expect(modifiers.length).toBeGreaterThanOrEqual(2);
+    expect(new Set(modifiers.map((m: any) => m.id)).size).toBe(modifiers.length);
+
+    const allGenerated = data.flatMap((cat: any) => cat.cards);
+    const secretCards = allGenerated.filter((c: any) => c.requires && c.requires.secret);
+    expect(secretCards.length).toBeGreaterThanOrEqual(10);
+    for (const raw of secretCards) {
+      const info = cardInfo(raw);
+      expect(Number.isInteger(raw.requires.secret)).toBe(true);
+      expect(raw.requires.secret).toBeGreaterThanOrEqual(1);
+      expect(raw.requires.secret).toBeLessThanOrEqual(info.placeholderCount);
+    }
+
     const fetiches = data.find((cat: any) => cat.name === 'Fetiches 18+');
     const ballbusting = fetiches.cards.filter((c: any) => /ballbusting|saco/i.test(c.text));
     expect(ballbusting.length).toBeGreaterThanOrEqual(25);

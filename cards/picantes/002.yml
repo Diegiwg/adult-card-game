@@ -2,3 +2,4 @@ id: picantes-002
 text: "{p1}, sussurre no ouvido de {p2} a frase mais ousada que você consegue dizer sem rir; se rir, repita uma vez."
 minPlayers: 2
 contact: [[1,2]]
+secret: 1

@@ -2,3 +2,4 @@ id: desafiadores-039
 text: "{p1} faz um discurso de 1 minuto sobre por que {p2} é especial."
 minPlayers: 2
 contact: []
+secret: 1

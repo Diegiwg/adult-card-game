@@ -129,6 +129,20 @@ describe('integração: app estático com happy-dom', () => {
     // avança até o fim do baralho (revela manualmente para não esperar timers)
     for (let i = 0; i < deck.length + 10; i++) {
       if (document.querySelector('.screen.active')?.id === 'screen-result') break;
+      const handoff = document.getElementById('secret-handoff');
+      const reveal = document.getElementById('secret-reveal');
+      if (!handoff.classList.contains('hidden')) {
+        document.getElementById('btn-secret-show').click();
+        await tick(0);
+        document.getElementById('btn-secret-complete').click();
+        await tick(0);
+        continue;
+      }
+      if (!reveal.classList.contains('hidden')) {
+        document.getElementById('btn-secret-complete').click();
+        await tick(0);
+        continue;
+      }
       const cards = document.querySelectorAll('.card');
       if (cards.length) cards[cards.length - 1].click();
       await tick(0);
@@ -248,5 +262,197 @@ describe('integração: app estático com happy-dom', () => {
 
     document.getElementById('btn-settings-back').click();
     expect(document.querySelector('.screen.active').id).not.toBe('screen-settings');
+  });
+
+  test('cartas de poder: custos, aposta dobrada, troca e passar protegido', async () => {
+    await window.startGameCategories([0]);
+    await tick(20);
+    const stack = document.getElementById('card-stack-container');
+
+    async function revealNormalCard() {
+      for (let guard = 0; guard < 12; guard++) {
+        const handoff = document.getElementById('secret-handoff');
+        const reveal = document.getElementById('secret-reveal');
+        if (!handoff.classList.contains('hidden')) {
+          document.getElementById('btn-secret-show').click();
+          await tick(0);
+          document.getElementById('btn-secret-complete').click();
+          await tick(0);
+          continue;
+        }
+        if (!reveal.classList.contains('hidden')) {
+          document.getElementById('btn-secret-complete').click();
+          await tick(0);
+          continue;
+        }
+        if (!document.getElementById('btn-next-card').classList.contains('hidden')) return;
+        stack.lastElementChild.click();
+        await tick(0);
+      }
+      throw new Error('não encontrou carta normal para testar poderes');
+    }
+
+    await revealNormalCard();
+
+    // Configura 5 pontos para testar os poderes
+    let gs = window.loadGameState();
+    gs.score = 5;
+    gs.streak = 2;
+    gs.powerUsed = false;
+    gs.wagerActive = false;
+    window.saveGameState(gs);
+    window.updateScoreHUD(gs);
+    window.updatePowerUI();
+
+    const replaceBtn = () => document.querySelector('#power-bar [data-power="replace"]') as any;
+    const doubleBtn = () => document.querySelector('#power-bar [data-power="double"]') as any;
+    const shieldBtn = () => document.querySelector('#power-bar [data-power="shield"]') as any;
+
+    expect(replaceBtn().disabled).toBe(false);
+    expect(doubleBtn().disabled).toBe(false);
+    expect(shieldBtn().disabled).toBe(false);
+
+    // Dobrar: paga 1 antecipado e deixa aposta ativa
+    doubleBtn().click();
+    gs = window.loadGameState();
+    expect(gs.score).toBe(4);
+    expect(gs.wagerActive).toBe(true);
+    expect(gs.powerUsed).toBe(true);
+    expect(document.getElementById('wager-badge').classList.contains('hidden')).toBe(false);
+    expect(doubleBtn().disabled).toBe(true);
+    expect(replaceBtn().disabled).toBe(true);
+
+    // Fiz com aposta: +3 no placar (líquido +2) e sequência +1
+    document.getElementById('btn-next-card').click();
+    await tick(0);
+    gs = window.loadGameState();
+    expect(gs.score).toBe(7);
+    expect(gs.done).toBe(1);
+    expect(gs.streak).toBe(3);
+    expect(gs.wagerActive).toBe(false);
+    expect(gs.powerUsed).toBe(false);
+
+    // Próxima carta: prepara 5 pontos e testa Passar protegido
+    await revealNormalCard();
+    gs = window.loadGameState();
+    gs.score = 5;
+    gs.streak = 3;
+    gs.powerUsed = false;
+    gs.wagerActive = false;
+    window.saveGameState(gs);
+    window.updateScoreHUD(gs);
+    window.updatePowerUI();
+    shieldBtn().click();
+    await tick(0);
+    gs = window.loadGameState();
+    expect(gs.score).toBe(3);
+    expect(gs.skipped).toBe(1);
+    expect(gs.streak).toBe(3);
+    expect(gs.powerUsed).toBe(false);
+
+    // Trocar carta: custa 2 e não mexe em done/skipped/streak
+    await revealNormalCard();
+    gs = window.loadGameState();
+    gs.score = 5;
+    gs.streak = 3;
+    gs.done = 1;
+    gs.skipped = 1;
+    gs.powerUsed = false;
+    window.saveGameState(gs);
+    window.updatePowerUI();
+    const roundBefore = window.loadGameState().round;
+    replaceBtn().click();
+    await tick(0);
+    gs = window.loadGameState();
+    expect(gs.score).toBe(3);
+    expect(gs.done).toBe(1);
+    expect(gs.skipped).toBe(1);
+    expect(gs.streak).toBe(3);
+    expect(gs.round).toBe(roundBefore + 1);
+
+    // Sem pontos: botões ficam desabilitados
+    gs.score = 0;
+    gs.powerUsed = false;
+    window.saveGameState(gs);
+    window.updatePowerUI();
+    expect(replaceBtn().disabled).toBe(true);
+    expect(doubleBtn().disabled).toBe(true);
+    expect(shieldBtn().disabled).toBe(true);
+
+    window.updateResultSummary({ ...gs, score: -1, seed: 123, done: 1, skipped: 2, bestStreak: 0 });
+    expect(document.getElementById('result-prenda').classList.contains('hidden')).toBe(false);
+    expect(document.getElementById('result-prenda').textContent).toContain('Prenda da mesa');
+  });
+
+  test('regras da mesa: determinística por bloco de 5 e configurável', () => {
+    const mods = window.roundModifiers;
+    expect(Array.isArray(mods)).toBe(true);
+    expect(mods.length).toBeGreaterThanOrEqual(2);
+    const seed = 123456789;
+    const a0 = window.roundModifierForCard(seed, 0);
+    const a4 = window.roundModifierForCard(seed, 4);
+    const a5 = window.roundModifierForCard(seed, 5);
+    expect(a0.id).toBe(a4.id);
+    expect(a5.id).not.toBe(a0.id);
+    expect(window.roundModifierForCard(seed, 0).id).toBe(a0.id);
+    expect(window.roundModifierForCard(seed, 5).id).toBe(a5.id);
+
+    document.getElementById('btn-nav-settings').click();
+    document.getElementById('btn-toggle-round-rules').click();
+    expect(window.loadSettings().roundRules).toBe(false);
+    expect(window.roundModifierForCard(seed, 0)).toBeNull();
+    expect(document.getElementById('round-rule').classList.contains('hidden')).toBe(true);
+    document.getElementById('btn-toggle-round-rules').click();
+    expect(window.loadSettings().roundRules).toBe(true);
+    expect(window.roundModifierForCard(seed, 0)).not.toBeNull();
+
+    document.getElementById('btn-toggle-powers').click();
+    expect(window.loadSettings().powers).toBe(false);
+    expect(document.querySelector('#power-bar [data-power="double"]')!.disabled).toBe(true);
+    document.getElementById('btn-toggle-powers').click();
+    expect(window.loadSettings().powers).toBe(true);
+    document.getElementById('btn-settings-back').click();
+  });
+
+  test('carta secreta: esconde texto, faz handoff e resolve com placar', async () => {
+    await window.startGameCategories([0]);
+    await tick(20);
+    const stack = document.getElementById('card-stack-container');
+    if (stack.lastElementChild) stack.lastElementChild.click();
+    await tick(0);
+    // pega uma carta secreta real gerada para o deck
+    const secretEntry = window.buildDeck([5], 42).find((c: any) => c.secretRole);
+    expect(secretEntry).toBeTruthy();
+    const cardEl = window.createCardElement(secretEntry, 1);
+    expect(cardEl.innerHTML).not.toContain(secretEntry.text);
+    expect(cardEl.innerHTML).toContain('Carta secreta');
+    cardEl.click();
+    await tick(0);
+    const handoff = document.getElementById('secret-handoff');
+    expect(handoff.classList.contains('hidden')).toBe(false);
+    expect(document.getElementById('secret-handoff-text').textContent).toContain(secretEntry.participants[secretEntry.secretRole - 1]);
+
+    // Voltar não avança nem mostra o texto
+    document.getElementById('btn-secret-cancel').click();
+    expect(handoff.classList.contains('hidden')).toBe(true);
+    expect(document.getElementById('secret-reveal').classList.contains('hidden')).toBe(true);
+
+    // Abre de novo e revela só no modal
+    cardEl.click();
+    await tick(0);
+    document.getElementById('btn-secret-show').click();
+    await tick(0);
+    expect(document.getElementById('secret-handoff').classList.contains('hidden')).toBe(true);
+    expect(document.getElementById('secret-reveal').classList.contains('hidden')).toBe(false);
+    expect(document.getElementById('secret-text').textContent).toBe(secretEntry.text);
+    expect(document.getElementById('secret-rule').classList.contains('hidden')).toBe(false);
+
+    const before = window.loadGameState();
+    document.getElementById('btn-secret-complete').click();
+    await tick(0);
+    const after = window.loadGameState();
+    expect(after.done).toBe(before.done + 1);
+    expect(after.score).toBe(before.score + 1);
+    expect(document.getElementById('secret-reveal').classList.contains('hidden')).toBe(true);
   });
 });

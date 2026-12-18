@@ -32,10 +32,18 @@ As categorias e a quantidade de cartas são definidas em `cards/` e o build most
 - Cada categoria tem tema visual próprio nas cartas: cor, padrão de fundo, emoji e animação de entrada diferentes (especialmente perceptível no mix).
 - Os decks adultos têm aviso de consentimento antes de iniciar; qualquer pessoa pode passar, baixar o tom, pausar ou parar quando quiser.
 
+## Modos de jogo especiais
+
+- **⚡ Cartas de poder** (padrão ligado): gaste pontos do placar para **🎲 Trocar carta** (2 pts, não conta como passada), **🔥 Dobrar** (1 pt; Fiz vale +3 líquido +2, Passo perde -1 extra) ou **🛡️ Passar protegido** (2 pts; mantém a sequência). Limite de 1 poder por carta; botões desabilitados explicam o motivo.
+- **🎲 Regras da mesa** (padrão ligado): um modificador social temporário a cada bloco de 5 cartas, sorteado de forma determinística pela seed (`cards/round-modifiers.yml`). Pode ser desligado nas configurações.
+- **🤫 Cartas secretas**: cartas marcadas com `secret` no YAML mostram só “carta secreta para [nome]”; o celular é entregue para a pessoa, que lê o desafio em um overlay privado com poderes, regra da mesa e ações de Fiz/Passo. O texto não é inserido no card público.
+- **Prenda da mesa**: se o placar final ficar negativo, a tela de resultado sorteia uma prenda coletiva leve.
+
 ## Configurações locais (`⚙️ Config`)
 
 - **Efeitos sonoros**: liga/desliga bipes sintetizados via WebAudio (sem arquivos externos); padrão ligado.
 - **Desafios adultos**: liga/desliga os decks +18; quando desligado, as categorias adultas somem da seleção e não podem ser iniciadas.
+- **Cartas de poder** e **Regras da mesa**: liga/desliga individualmente os modos acima.
 - **PIN para abrir o app**: PIN local de 4 a 6 dígitos, salvo com hash simples no `localStorage`; ao reabrir/recarregar o app, a tela de bloqueio pede o PIN. É proteção simples local (não criptografia forte); para remover sem lembrar, limpe os dados do site no navegador.
 - Tudo fica salvo em `cardgame_settings`, só neste aparelho.
 
@@ -49,8 +57,8 @@ As categorias e a quantidade de cartas são definidas em `cards/` e o build most
 
 ## YAML e build
 
-- Fonte de conteúdo: `cards/categories.yml` + `cards/<slug>/NNN.yml` (uma carta por arquivo).
-- `bun run build` valida todos os YAMLs, gera `data/challenges.generated.js` e aplica cache busting (`?v=<hash>`) nos assets do `index.html`.
+- Fonte de conteúdo: `cards/categories.yml` + `cards/<slug>/NNN.yml` (uma carta por arquivo); modificadores em `cards/round-modifiers.yml`.
+- `bun run build` valida todos os YAMLs e modificadores, gera `data/challenges.generated.js` (`window.challenges` + `window.roundModifiers`) e aplica cache busting (`?v=<hash>`) nos assets do `index.html`.
 - O jogo publicado continua estático: `index.html` + CSS + JS + arquivo gerado.
 
 ## Baralho sem repetição
@@ -77,7 +85,8 @@ Tema pixel art claro "Doce Ameixa" — fundo `#FFF7F2`, superfície `#FFFDFB`, c
 | `sw.js` | Service worker com precache/offline (versão injetada no build) |
 | `icons/` | Ícones PNG 192/512, maskable e apple-touch-icon |
 | `cards/categories.yml` | Metadados/ordem das 9 categorias |
-| `cards/**/*.yml` | Uma carta por arquivo no formato `id`, `text`, `minPlayers`, `contact` |
+| `cards/round-modifiers.yml` | Modificadores sociais temporários (Regra da mesa) |
+| `cards/**/*.yml` | Uma carta por arquivo no formato `id`, `text`, `minPlayers`, `contact` (+ `roles`/`secret` opcionais) |
 | `scripts/build.ts` | Build/validação YAML -> `data/challenges.generated.js` |
 | `data/challenges.generated.js` | Array estático gerado pelo build (não editar manualmente) |
 | `tests/*.test.ts` | Testes unitários, exaustivos e de integração em Bun + happy-dom |
@@ -92,7 +101,7 @@ bun run check        # build + todos os testes
 ```
 
 - `tests/unit.test.ts`: matriz de atração, cada tipo de regra de contato, validação de todos os YAMLs e do arquivo gerado.
-- `tests/integration.test.ts`: app real em `happy-dom` (cadastro, filtro por orientação, modal de consentimento, deck sem par viciado, placar +1/-1, temas, substituição de gênero, configurações de sons/adultos e bloqueio/remoção de PIN).
+- `tests/integration.test.ts`: app real em `happy-dom` (cadastro, filtro por orientação, modal de consentimento, deck sem par viciado, placar +1/-1, temas, substituição de gênero, configurações de sons/adultos, bloqueio/remoção de PIN, poderes, regras da mesa e fluxo de carta secreta).
 - `tests/pwa.test.ts`: valida manifest, ícones PNG/tamanhos, metas mobile, service worker versionado/precache e registro do PWA.
 - `tests/exhaustive-*.test.ts`: gera todas as composições de 2 a 10 jogadores para os perfis de gênero/orientação e valida cada assinatura de carta em todas elas (dividido em arquivos paralelos por tamanho de equipe); também testa cada carta com atribuição válida e texto 100% substituído.
 

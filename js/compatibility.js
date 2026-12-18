@@ -44,6 +44,7 @@
       minPlayers: Number(req.minPlayers) || 2,
       contact,
       roles,
+      secret: req.secret === undefined ? null : Number(req.secret),
       referenced,
       placeholderCount,
       usesAll: text.includes('{todos}')

@@ -19,6 +19,14 @@ type CardDef = {
   minPlayers: number;
   contact: any;
   roles?: Record<string, string>;
+  secret?: number | boolean;
+};
+
+type ModifierDef = {
+  id: string;
+  emoji: string;
+  title: string;
+  description: string;
 };
 
 function fail(message: string): never {
@@ -70,6 +78,13 @@ for (const category of categories) {
     if (ruleErrors.length) fail(`${dir}/${file}: contact inválido: ${ruleErrors.join('; ')}`);
     const roleErrors = compatibility.validateRoles(card.roles, info);
     if (roleErrors.length) fail(`${dir}/${file}: roles inválido: ${roleErrors.join('; ')}`);
+    if (card.secret !== undefined) {
+      const secretRole = card.secret === true ? 1 : Number(card.secret);
+      if (!Number.isInteger(secretRole) || secretRole < 1 || secretRole > info.placeholderCount) {
+        fail(`${dir}/${file}: secret inválido (precisa apontar para um placeholder existente)`);
+      }
+      rawRequires.secret = secretRole;
+    }
     cards.push({
       id: card.id,
       text: card.text,
@@ -93,7 +108,22 @@ const header = [
   '// Não edite manualmente: rode `bun run build`.',
   ''
 ].join('\n');
-writeFileSync('data/challenges.generated.js', `${header}window.challenges = ${JSON.stringify(output, null, 2)};\n`);
+const modifiersDoc = Bun.YAML.parse(readFileSync('cards/round-modifiers.yml', 'utf8')) as { modifiers?: ModifierDef[] };
+const modifiers = modifiersDoc?.modifiers;
+if (!Array.isArray(modifiers) || modifiers.length < 2) fail('cards/round-modifiers.yml precisa de pelo menos 2 modificadores');
+const modifierIds = new Set<string>();
+const normalizedModifiers = modifiers.map((mod, idx) => {
+  if (!mod || typeof mod !== 'object') fail(`modificador #${idx + 1} inválido`);
+  if (!mod.id || modifierIds.has(mod.id)) fail(`modificador com id ausente/duplicado: ${mod?.id}`);
+  modifierIds.add(mod.id);
+  if (!mod.emoji || !mod.title || !mod.description) fail(`modificador ${mod.id} incompleto`);
+  return { id: mod.id, emoji: mod.emoji, title: mod.title, description: mod.description };
+});
+
+writeFileSync(
+  'data/challenges.generated.js',
+  `${header}window.challenges = ${JSON.stringify(output, null, 2)};\nwindow.roundModifiers = ${JSON.stringify(normalizedModifiers, null, 2)};\n`
+);
 
 // Cache busting estável: os assets mudam de URL quando qualquer fonte muda.
 const indexFile = readFileSync('index.html', 'utf8');

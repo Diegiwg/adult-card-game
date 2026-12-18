@@ -4,19 +4,19 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <meta name="theme-color" content="#FFF7F2" />
-  <meta name="app-version" content="1a88e97f1b32" />
+  <meta name="app-version" content="cc3ae3f6e7b3" />
   <meta name="mobile-web-app-capable" content="yes" />
   <meta name="apple-mobile-web-app-capable" content="yes" />
   <meta name="apple-mobile-web-app-status-bar-style" content="default" />
   <meta name="apple-mobile-web-app-title" content="Desafios" />
   <title>Desafios &amp; Perguntas</title>
-  <link rel="manifest" href="manifest.webmanifest?v=1a88e97f1b32" />
-  <link rel="apple-touch-icon" href="icons/apple-touch-icon.png?v=1a88e97f1b32" />
-  <link rel="icon" type="image/svg+xml" href="favicon.svg?v=1a88e97f1b32" />
+  <link rel="manifest" href="manifest.webmanifest?v=cc3ae3f6e7b3" />
+  <link rel="apple-touch-icon" href="icons/apple-touch-icon.png?v=cc3ae3f6e7b3" />
+  <link rel="icon" type="image/svg+xml" href="favicon.svg?v=cc3ae3f6e7b3" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:wght@400;700&family=Press+Start+2P&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="css/style.css?v=1a88e97f1b32" />
+  <link rel="stylesheet" href="css/style.css?v=cc3ae3f6e7b3" />
 </head>
 <body>
   <div class="scanlines" aria-hidden="true"></div>
@@ -129,6 +129,27 @@
           <span id="streak-display" class="score-pill">🔥 0 seq</span>
         </div>
 
+        <div id="round-rule" class="round-rule hidden" aria-live="polite">
+          <div class="round-rule-head">
+            <span id="round-rule-title" class="round-rule-title"></span>
+            <span id="round-rule-left" class="round-rule-left"></span>
+          </div>
+          <span id="round-rule-desc" class="round-rule-desc"></span>
+        </div>
+
+        <div id="power-bar" class="power-bar hidden" aria-label="Cartas de poder">
+          <div class="power-bar-head">
+            <span class="power-label">⚡ PODERES</span>
+            <span class="power-hint">1 por carta</span>
+          </div>
+          <div class="power-buttons">
+            <button class="btn btn-small power-btn" type="button" data-power="replace">🎲 Trocar <small>(2 pts)</small></button>
+            <button class="btn btn-small power-btn" type="button" data-power="double">🔥 Dobrar <small>(1 pt)</small></button>
+            <button class="btn btn-small power-btn" type="button" data-power="shield">🛡️ Passar protegido <small>(2 pts)</small></button>
+          </div>
+          <span id="wager-badge" class="wager-badge hidden">🔥 Aposta ativa: Fiz +3 / Passo -1 extra</span>
+        </div>
+
         <div class="progress-wrap">
           <div class="progress-meta">
             <span id="round-counter" class="progress-round">Rodada 1</span>
@@ -158,6 +179,7 @@
         <p id="result-score" class="result-score">Placar final: 0 pontos</p>
         <p id="result-breakdown" class="result-breakdown"></p>
         <p id="result-rank" class="result-rank"></p>
+        <p id="result-prenda" class="result-prenda hidden"></p>
         <button class="btn btn-primary btn-wide" type="button" onclick="goToCategories()">🎲 Jogar de novo</button>
         <button class="btn btn-ghost btn-wide" type="button" onclick="showScreen('register')">👥 Trocar a galera</button>
       </div>
@@ -184,6 +206,20 @@
               <span class="setting-desc">Mostrar os decks +18 e desafios explícitos.</span>
             </div>
             <button id="btn-toggle-adult" class="btn btn-small setting-toggle" type="button" role="switch" aria-checked="true">Ligado</button>
+          </div>
+          <div class="setting-row">
+            <div class="setting-copy">
+              <span class="setting-title">⚡ Cartas de poder</span>
+              <span class="setting-desc">Gastar pontos para trocar carta, dobrar a aposta ou passar protegido.</span>
+            </div>
+            <button id="btn-toggle-powers" class="btn btn-small setting-toggle" type="button" role="switch" aria-checked="true">Ligado</button>
+          </div>
+          <div class="setting-row">
+            <div class="setting-copy">
+              <span class="setting-title">🎲 Regras da mesa</span>
+              <span class="setting-desc">Um modificador social temporário a cada 5 cartas.</span>
+            </div>
+            <button id="btn-toggle-round-rules" class="btn btn-small setting-toggle" type="button" role="switch" aria-checked="true">Ligado</button>
           </div>
         </div>
 
@@ -215,6 +251,44 @@
     </div>
   </div>
 
+  <!-- CARTA SECRETA: ENTREGA DO CELULAR -->
+  <div id="secret-handoff" class="secret-overlay hidden" role="dialog" aria-modal="true" aria-labelledby="secret-handoff-title">
+    <div class="secret-panel">
+      <span class="secret-emoji" aria-hidden="true">🤫</span>
+      <h2 id="secret-handoff-title" class="modal-title">Carta secreta</h2>
+      <p id="secret-handoff-text" class="modal-message"></p>
+      <button id="btn-secret-show" class="btn btn-primary btn-wide" type="button">Mostrar segredo</button>
+      <button id="btn-secret-cancel" class="btn btn-ghost btn-wide" type="button">← Voltar</button>
+    </div>
+  </div>
+
+  <!-- CARTA SECRETA: REVELAÇÃO -->
+  <div id="secret-reveal" class="secret-overlay hidden" role="dialog" aria-modal="true" aria-labelledby="secret-reveal-title">
+    <div id="secret-reveal-panel" class="secret-panel secret-reveal-panel">
+      <span id="secret-category" class="card-kicker"></span>
+      <span class="secret-emoji" aria-hidden="true">🤫</span>
+      <h2 id="secret-reveal-title" class="modal-title"></h2>
+      <p id="secret-text" class="secret-text"></p>
+      <p id="secret-rule" class="secret-rule hidden"></p>
+      <div id="secret-power-bar" class="power-bar">
+        <div class="power-bar-head">
+          <span class="power-label">⚡ PODERES</span>
+          <span class="power-hint">1 por carta</span>
+        </div>
+        <div class="power-buttons">
+          <button class="btn btn-small power-btn" type="button" data-power="replace">🎲 Trocar <small>(2 pts)</small></button>
+          <button class="btn btn-small power-btn" type="button" data-power="double">🔥 Dobrar <small>(1 pt)</small></button>
+          <button class="btn btn-small power-btn" type="button" data-power="shield">🛡️ Passar protegido <small>(2 pts)</small></button>
+        </div>
+        <span id="secret-wager-badge" class="wager-badge hidden">🔥 Aposta ativa: Fiz +3 / Passo -1 extra</span>
+      </div>
+      <div class="secret-actions">
+        <button id="btn-secret-complete" class="btn btn-primary" type="button">✅ Fiz, próxima</button>
+        <button id="btn-secret-skip" class="btn btn-ghost" type="button">🙈 Passo essa</button>
+      </div>
+    </div>
+  </div>
+
   <!-- MODAL PIXEL (substitui alert/confirm do navegador) -->
   <div id="modal-root" class="modal-root hidden" role="dialog" aria-modal="true" aria-labelledby="modal-title" aria-describedby="modal-message" aria-hidden="true">
     <div id="modal-backdrop" class="modal-backdrop"></div>
@@ -228,12 +302,12 @@
     </div>
   </div>
 
-  <script src="js/storage.js?v=1a88e97f1b32"></script>
-  <script src="js/compatibility.js?v=1a88e97f1b32"></script>
-  <script src="data/challenges.generated.js?v=1a88e97f1b32"></script>
-  <script src="js/modal.js?v=1a88e97f1b32"></script>
-  <script src="js/sounds.js?v=1a88e97f1b32"></script>
-  <script src="js/app.js?v=1a88e97f1b32"></script>
-  <script src="js/pwa.js?v=1a88e97f1b32"></script>
+  <script src="js/storage.js?v=cc3ae3f6e7b3"></script>
+  <script src="js/compatibility.js?v=cc3ae3f6e7b3"></script>
+  <script src="data/challenges.generated.js?v=cc3ae3f6e7b3"></script>
+  <script src="js/modal.js?v=cc3ae3f6e7b3"></script>
+  <script src="js/sounds.js?v=cc3ae3f6e7b3"></script>
+  <script src="js/app.js?v=cc3ae3f6e7b3"></script>
+  <script src="js/pwa.js?v=cc3ae3f6e7b3"></script>
 </body>
 </html>

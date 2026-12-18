@@ -8,6 +8,8 @@ const S_KEY_SETTINGS = 'cardgame_settings';
 const DEFAULT_SETTINGS = {
   sounds: true,
   adults: true,
+  powers: true,
+  roundRules: true,
   pinEnabled: false,
   pinHash: null
 };

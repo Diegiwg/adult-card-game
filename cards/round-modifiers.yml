@@ -1,0 +1,33 @@
+modifiers:
+  - id: whisper
+    emoji: "🤫"
+    title: "Sussurrando"
+    description: "Fale apenas sussurrando até o fim da carta."
+  - id: no-hands
+    emoji: "🙌"
+    title: "Sem as mãos"
+    description: "Nada de gestos ou mãos: só voz e olhar."
+  - id: eye-contact
+    emoji: "👀"
+    title: "Olho no olho"
+    description: "Mantenha contato visual com alguém do grupo enquanto fala ou age."
+  - id: standing
+    emoji: "🧍"
+    title: "Em pé"
+    description: "Todo mundo fica de pé durante a carta."
+  - id: no-laugh
+    emoji: "😐"
+    title: "Sem rir"
+    description: "Quem rir primeiro paga uma prenda leve escolhida pelo grupo."
+  - id: echo
+    emoji: "🦜"
+    title: "Eco"
+    description: "Antes de falar, repita a última palavra dita pela pessoa anterior."
+  - id: telenovela
+    emoji: "🎭"
+    title: "Personagem"
+    description: "Todo mundo fala e age como personagem de novela dramática."
+  - id: slow-motion
+    emoji: "🐌"
+    title: "Câmera lenta"
+    description: "Faça os movimentos e fale em câmera lenta até terminar a carta."

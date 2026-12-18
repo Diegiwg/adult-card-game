@@ -158,7 +158,8 @@ window.challenges = [
         "text": "{p1} descreve {p2} como se fosse uma obra de arte.",
         "requires": {
           "minPlayers": 2,
-          "contact": []
+          "contact": [],
+          "secret": 1
         }
       },
       {
@@ -521,7 +522,8 @@ window.challenges = [
         "text": "{p1} entrega um bilhete imaginário com 3 motivos para amar {p2}.",
         "requires": {
           "minPlayers": 2,
-          "contact": []
+          "contact": [],
+          "secret": 1
         }
       },
       {
@@ -851,7 +853,8 @@ window.challenges = [
         "text": "{p1} agradece em voz alta algo que {p2} fez hoje.",
         "requires": {
           "minPlayers": 2,
-          "contact": []
+          "contact": [],
+          "secret": 1
         }
       },
       {
@@ -1083,7 +1086,8 @@ window.challenges = [
         "text": "{p1} descreve uma aventura imaginária com {p2} como herói.",
         "requires": {
           "minPlayers": 2,
-          "contact": []
+          "contact": [],
+          "secret": 1
         }
       },
       {
@@ -1227,7 +1231,8 @@ window.challenges = [
         "text": "{p1} fica em silêncio por 20 segundos, mesmo se {p2} gritar.",
         "requires": {
           "minPlayers": 2,
-          "contact": []
+          "contact": [],
+          "secret": 1
         }
       },
       {
@@ -1667,7 +1672,8 @@ window.challenges = [
         "text": "{p1} coloca a mão no coração e diz algo sincero a {p2}.",
         "requires": {
           "minPlayers": 2,
-          "contact": []
+          "contact": [],
+          "secret": 1
         }
       },
       {
@@ -1720,7 +1726,8 @@ window.challenges = [
         "text": "{p1} diz algo que faria {p2} sorrir mesmo de mau humor.",
         "requires": {
           "minPlayers": 2,
-          "contact": []
+          "contact": [],
+          "secret": 1
         }
       },
       {
@@ -2161,7 +2168,8 @@ window.challenges = [
         "text": "{p1} faz um discurso de 1 minuto sobre por que {p2} é especial.",
         "requires": {
           "minPlayers": 2,
-          "contact": []
+          "contact": [],
+          "secret": 1
         }
       },
       {
@@ -2238,7 +2246,8 @@ window.challenges = [
               1,
               2
             ]
-          ]
+          ],
+          "secret": 1
         }
       },
       {
@@ -2286,7 +2295,8 @@ window.challenges = [
               1,
               2
             ]
-          ]
+          ],
+          "secret": 1
         }
       },
       {
@@ -2378,7 +2388,8 @@ window.challenges = [
         "text": "{p1}, confesse a mentira mais inocente que já contou só para conseguir um abraço, e conte a verdade agora.",
         "requires": {
           "minPlayers": 2,
-          "contact": []
+          "contact": [],
+          "secret": 1
         }
       },
       {
@@ -2399,7 +2410,8 @@ window.challenges = [
         "text": "{p1}, mande um beijo no ar, segure por três segundos e diga para quem é sem falar o nome.",
         "requires": {
           "minPlayers": 2,
-          "contact": []
+          "contact": [],
+          "secret": 1
         }
       },
       {
@@ -2415,7 +2427,8 @@ window.challenges = [
         "text": "{p1}, faça sua melhor cara de apaixonado, tire uma foto e peça a {p2} para dar uma nota de 0 a 10.",
         "requires": {
           "minPlayers": 2,
-          "contact": []
+          "contact": [],
+          "secret": 1
         }
       },
       {
@@ -3518,7 +3531,8 @@ window.challenges = [
         "text": "[1 jogador] {p1}, confesse uma 'quase' que aconteceu na sua vida amorosa, sem nomes, e pare por aí se achar melhor.",
         "requires": {
           "minPlayers": 2,
-          "contact": []
+          "contact": [],
+          "secret": 1
         }
       },
       {
@@ -4151,7 +4165,8 @@ window.challenges = [
               1,
               2
             ]
-          ]
+          ],
+          "secret": 1
         }
       },
       {
@@ -4181,7 +4196,8 @@ window.challenges = [
               1,
               2
             ]
-          ]
+          ],
+          "secret": 1
         }
       },
       {
@@ -4628,7 +4644,8 @@ window.challenges = [
               1,
               2
             ]
-          ]
+          ],
+          "secret": 1
         }
       },
       {
@@ -5230,7 +5247,8 @@ window.challenges = [
               1,
               2
             ]
-          ]
+          ],
+          "secret": 1
         }
       },
       {
@@ -5243,7 +5261,8 @@ window.challenges = [
               1,
               2
             ]
-          ]
+          ],
+          "secret": 1
         }
       },
       {
@@ -7157,5 +7176,55 @@ window.challenges = [
     ],
     "consent": true,
     "minPlayers": 2
+  }
+];
+window.roundModifiers = [
+  {
+    "id": "whisper",
+    "emoji": "🤫",
+    "title": "Sussurrando",
+    "description": "Fale apenas sussurrando até o fim da carta."
+  },
+  {
+    "id": "no-hands",
+    "emoji": "🙌",
+    "title": "Sem as mãos",
+    "description": "Nada de gestos ou mãos: só voz e olhar."
+  },
+  {
+    "id": "eye-contact",
+    "emoji": "👀",
+    "title": "Olho no olho",
+    "description": "Mantenha contato visual com alguém do grupo enquanto fala ou age."
+  },
+  {
+    "id": "standing",
+    "emoji": "🧍",
+    "title": "Em pé",
+    "description": "Todo mundo fica de pé durante a carta."
+  },
+  {
+    "id": "no-laugh",
+    "emoji": "😐",
+    "title": "Sem rir",
+    "description": "Quem rir primeiro paga uma prenda leve escolhida pelo grupo."
+  },
+  {
+    "id": "echo",
+    "emoji": "🦜",
+    "title": "Eco",
+    "description": "Antes de falar, repita a última palavra dita pela pessoa anterior."
+  },
+  {
+    "id": "telenovela",
+    "emoji": "🎭",
+    "title": "Personagem",
+    "description": "Todo mundo fala e age como personagem de novela dramática."
+  },
+  {
+    "id": "slow-motion",
+    "emoji": "🐌",
+    "title": "Câmera lenta",
+    "description": "Faça os movimentos e fale em câmera lenta até terminar a carta."
   }
 ];
