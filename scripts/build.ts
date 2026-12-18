@@ -97,11 +97,55 @@ writeFileSync('data/challenges.generated.js', `${header}window.challenges = ${JS
 
 // Cache busting estável: os assets mudam de URL quando qualquer fonte muda.
 const hash = createHash('sha256');
-for (const file of ['css/style.css', 'js/app.js', 'js/compatibility.js', 'js/modal.js', 'js/storage.js', 'data/challenges.generated.js']) {
+for (const file of [
+  'css/style.css',
+  'js/app.js',
+  'js/compatibility.js',
+  'js/modal.js',
+  'js/storage.js',
+  'js/pwa.js',
+  'data/challenges.generated.js',
+  'icons/icon-192.png',
+  'icons/icon-512.png',
+  'icons/icon-maskable-512.png',
+  'icons/apple-touch-icon.png'
+]) {
   hash.update(file).update(readFileSync(file));
 }
+const manifestSource = readFileSync('manifest.webmanifest', 'utf8');
+hash.update('manifest.webmanifest').update(manifestSource.replace(/\?v=(?:__BUILD__|[a-f0-9]+)/g, '?v=__BUILD__'));
 const version = hash.digest('hex').slice(0, 12);
+
 const indexFile = readFileSync('index.html', 'utf8');
-const nextIndex = indexFile.replace(/\?v=(?:__BUILD__|[a-f0-9]+)/g, `?v=${version}`);
+const nextIndex = indexFile
+  .replace(/\?v=(?:__BUILD__|[a-f0-9]+)/g, `?v=${version}`)
+  .replace(/(<meta name="app-version" content=")(?:__BUILD__|[a-f0-9]+)(")/, `$1${version}$2`);
 if (nextIndex !== indexFile) writeFileSync('index.html', nextIndex);
+
+const nextManifest = manifestSource.replace(/\?v=(?:__BUILD__|[a-f0-9]+)/g, `?v=${version}`);
+if (nextManifest !== manifestSource) writeFileSync('manifest.webmanifest', nextManifest);
+
+const precache = [
+  './',
+  './index.html',
+  `./manifest.webmanifest?v=${version}`,
+  `./css/style.css?v=${version}`,
+  `./favicon.svg?v=${version}`,
+  `./icons/icon-192.png?v=${version}`,
+  `./icons/icon-512.png?v=${version}`,
+  `./icons/icon-maskable-512.png?v=${version}`,
+  `./icons/apple-touch-icon.png?v=${version}`,
+  `./js/storage.js?v=${version}`,
+  `./js/compatibility.js?v=${version}`,
+  `./js/modal.js?v=${version}`,
+  `./js/app.js?v=${version}`,
+  `./js/pwa.js?v=${version}`,
+  `./data/challenges.generated.js?v=${version}`
+];
+const swFile = readFileSync('sw.js', 'utf8');
+const nextSw = swFile
+  .replace(/const VERSION = '[^']*';/, `const VERSION = '${version}';`)
+  .replace(/const PRECACHE = \[[\s\S]*?\];/, `const PRECACHE = ${JSON.stringify(precache, null, 2)};`);
+writeFileSync('sw.js', nextSw);
+
 console.log(`[build] ${categories.length} categorias, ${totalCards} cartas -> data/challenges.generated.js (v=${version})`);
