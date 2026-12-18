@@ -1,4 +1,4 @@
 id: picantes-135
-text: "[4 jogadores] {p1} e {p3} conversam de olhos fechados por 15 segundos enquanto {p2} e {p4} escolhem uma música e observam em silêncio."
+text: "{p1} e {p3} conversam de olhos fechados por 15 segundos enquanto {p2} e {p4} escolhem uma música e observam em silêncio."
 minPlayers: 4
 contact: []

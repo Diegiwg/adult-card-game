@@ -1,4 +1,4 @@
 id: picantes-129
-text: "[3 jogadores] {p1} faz uma massagem de 20 segundos nos ombros de {p2}; {p3} escolhe uma frase de spa e narra em tom de comercial."
+text: "{p1} faz uma massagem de 20 segundos nos ombros de {p2}; {p3} escolhe uma frase de spa e narra em tom de comercial."
 minPlayers: 3
 contact: [[1,2]]

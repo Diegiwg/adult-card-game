@@ -46,7 +46,7 @@ describe('integração: app estático com happy-dom', () => {
   test('cadastro, gênero e orientação alimentam o motor de compatibilidade', async () => {
     expect(await window.addPlayer('João', 'homem', 'hetero')).toBe(true);
     expect(await window.addPlayer('Pedro', 'homem', 'hetero')).toBe(true);
-    expect(document.getElementById('player-count-display').textContent).toBe('2/10 jogadores');
+    expect(document.getElementById('player-count-display').textContent).toBe('2/10 na mesa');
 
     const picantesIndex = 5;
     const twoMenEligible = window.getEligibleCards(picantesIndex).map((e: any) => e.index);
@@ -57,7 +57,7 @@ describe('integração: app estático com happy-dom', () => {
 
     expect(await window.addPlayer('Maria', 'mulher', 'hetero')).toBe(true);
     expect(await window.addPlayer('Ana', 'mulher', 'hetero')).toBe(true);
-    expect(document.getElementById('player-count-display').textContent).toBe('4/10 jogadores');
+    expect(document.getElementById('player-count-display').textContent).toBe('4/10 na mesa');
 
     const mixedEligible = window.getEligibleCards(picantesIndex).map((e: any) => e.index);
     expect(mixedEligible).toContain(1);
@@ -65,7 +65,7 @@ describe('integração: app estático com happy-dom', () => {
 
   test('modal próprio substitui confirm/alert e inicia jogo adulto sem erros', async () => {
     window.showScreen('categories');
-    const start = window.startGameCategories([5]);
+    const start = window.startGameCategories([5], { limit: 50 });
     await tick();
     const modal = document.getElementById('modal-root');
     expect(modal.classList.contains('hidden')).toBe(false);
@@ -77,7 +77,7 @@ describe('integração: app estático com happy-dom', () => {
     await start;
     expect(document.querySelector('.screen.active').id).toBe('screen-categories');
 
-    const start2 = window.startGameCategories([5]);
+    const start2 = window.startGameCategories([5], { limit: 50 });
     await tick();
     document.getElementById('modal-confirm').click();
     await start2;
@@ -87,6 +87,9 @@ describe('integração: app estático com happy-dom', () => {
 
     const deck = getState().deck;
     expect(deck.length).toBeGreaterThan(5);
+    expect(deck.length).toBeLessThanOrEqual(50);
+    // Texto das cartas não fica no localStorage (anti-spoiler / deck leve)
+    expect(deck.every((entry: any) => !('text' in entry))).toBe(true);
 
     const storedPlayers = getPlayers();
     const byName = new Map(storedPlayers.map((p: any) => [p.name, p]));
@@ -109,14 +112,14 @@ describe('integração: app estático com happy-dom', () => {
     const deck = getState().deck;
     // garante que a primeira carta está revelada e os botões visíveis
     await tick(600);
-    expect(document.getElementById('score-display').textContent).toBe('⭐ 0 pts');
+    expect(document.getElementById('score-display').textContent).toBe('⭐ 0');
 
     document.getElementById('btn-next-card').click(); // +1
     await tick();
     expect(getState().score).toBe(1);
     expect(getState().streak).toBe(1);
-    expect(document.getElementById('score-display').textContent).toBe('⭐ 1 pt');
-    expect(document.getElementById('streak-display').textContent).toBe('🔥 1 seq');
+    expect(document.getElementById('score-display').textContent).toBe('⭐ 1');
+    expect(document.getElementById('streak-display').textContent).toBe('🔥 1');
 
     await tick(600);
     document.getElementById('btn-skip-card').click(); // -1 e zera sequência
@@ -124,7 +127,7 @@ describe('integração: app estático com happy-dom', () => {
     expect(getState().score).toBe(0);
     expect(getState().skipped).toBe(1);
     expect(getState().streak).toBe(0);
-    expect(document.getElementById('score-display').textContent).toBe('⭐ 0 pts');
+    expect(document.getElementById('score-display').textContent).toBe('⭐ 0');
 
     // avança até o fim do baralho (revela manualmente para não esperar timers)
     for (let i = 0; i < deck.length + 10; i++) {
@@ -155,16 +158,24 @@ describe('integração: app estático com happy-dom', () => {
     }
     await tick(20);
     expect(document.querySelector('.screen.active').id).toBe('screen-result');
-    expect(document.getElementById('result-score').textContent).toMatch(/^Placar final: -?\d+ pontos?$/);
-    expect(document.getElementById('result-breakdown').textContent).toMatch(/feitas? · \d+ passadas? · melhor sequência: \d+/);
+    expect(getState().finished).toBe(true);
+    expect(document.getElementById('result-score').textContent).toMatch(/^Placar final: -?\d+ estrelas?$/);
+    expect(document.getElementById('result-breakdown').textContent).toMatch(/carta aceita|cartas aceitas/);
+    expect(document.getElementById('result-breakdown').textContent).toMatch(/passada|passadas/);
+    expect(document.getElementById('result-breakdown').textContent).toContain('maior sequência:');
     expect(document.getElementById('result-rank').textContent.length).toBeGreaterThan(0);
   });
 
   test('carta tem tema da categoria e substituição anatômica respeita gênero cadastrado', () => {
     const deck = getState().deck;
-    const sample = deck.find((c: any) => c.category === 5);
+    const sample = window.hydrateCard(deck.find((c: any) => c.category === 5));
+    expect(sample.text.length).toBeGreaterThan(0);
     const cardEl = window.createCardElement(sample, 1);
     expect(cardEl.className).toContain('card-theme-spicy');
+    // Imersão: sem índice de desafio nem requisito técnico no herói da carta
+    expect(cardEl.innerHTML).not.toContain('DESAFIO');
+    expect(cardEl.innerHTML).not.toContain('pessoas');
+    expect(cardEl.innerHTML).toContain('Picantes 18+');
 
     const maria = getPlayers().find((p: any) => p.name === 'Maria');
     const beto = { name: 'Beto', gender: 'homem', orientation: 'hetero' };
@@ -298,7 +309,7 @@ describe('integração: app estático com happy-dom', () => {
     let gs = window.loadGameState();
     const baseDone = Number(gs.done) || 0;
     gs.score = 5;
-    gs.streak = 2;
+    gs.streak = 1;
     gs.powerUsed = false;
     gs.wagerActive = false;
     window.saveGameState(gs);
@@ -313,6 +324,12 @@ describe('integração: app estático com happy-dom', () => {
     expect(doubleBtn().disabled).toBe(false);
     expect(shieldBtn().disabled).toBe(false);
 
+    // Bottom sheet de coringas abre pelo botão da dock e mostra os custos
+    document.getElementById('btn-power-sheet').click();
+    expect(document.getElementById('power-sheet').classList.contains('hidden')).toBe(false);
+    expect(document.getElementById('btn-power-sheet').getAttribute('aria-expanded')).toBe('true');
+    expect(document.querySelector('#power-bar [data-power="replace"]').textContent).toContain('−2 ⭐');
+
     // Dobrar: paga 1 antecipado e deixa aposta ativa
     doubleBtn().click();
     gs = window.loadGameState();
@@ -320,22 +337,26 @@ describe('integração: app estático com happy-dom', () => {
     expect(gs.wagerActive).toBe(true);
     expect(gs.powerUsed).toBe(true);
     expect(document.getElementById('wager-badge').classList.contains('hidden')).toBe(false);
+    expect(document.getElementById('btn-next-card').textContent).toContain('+2');
     expect(doubleBtn().disabled).toBe(true);
     expect(replaceBtn().disabled).toBe(true);
+    expect(document.querySelector('[data-power-why="double"]').textContent).toContain('já usou');
 
-    // Fiz com aposta: +3 no placar (líquido +2) e sequência +1
+    // Fiz com aposta: +2 base (líquido +1) e sequência +1
     document.getElementById('btn-next-card').click();
     await tick(0);
     gs = window.loadGameState();
-    expect(gs.score).toBe(7);
+    expect(gs.score).toBe(6);
     expect(gs.done).toBe(baseDone + 1);
-    expect(gs.streak).toBe(3);
+    expect(gs.streak).toBe(2);
     expect(gs.wagerActive).toBe(false);
     expect(gs.powerUsed).toBe(false);
 
-    // Próxima carta: prepara 5 pontos e testa Passar protegido
+    // Próxima carta: Passar protegido custa 2, NÃO conta como passada e mantém a sequência
     await revealNormalCard();
     gs = window.loadGameState();
+    const skippedBeforeShield = Number(gs.skipped) || 0;
+    const doneBeforeShield = Number(gs.done) || 0;
     gs.score = 5;
     gs.streak = 3;
     gs.powerUsed = false;
@@ -347,7 +368,8 @@ describe('integração: app estático com happy-dom', () => {
     await tick(0);
     gs = window.loadGameState();
     expect(gs.score).toBe(3);
-    expect(gs.skipped).toBe(1);
+    expect(gs.skipped).toBe(skippedBeforeShield);
+    expect(gs.done).toBe(doneBeforeShield);
     expect(gs.streak).toBe(3);
     expect(gs.powerUsed).toBe(false);
 
@@ -379,6 +401,25 @@ describe('integração: app estático com happy-dom', () => {
     expect(replaceBtn().disabled).toBe(true);
     expect(doubleBtn().disabled).toBe(true);
     expect(shieldBtn().disabled).toBe(true);
+    expect(document.getElementById('power-sheet-hint').textContent).toContain('não tem estrelas');
+
+    // Sequência de 3: a terceira carta seguida rende +1 estrela de bônus
+    await revealNormalCard();
+    gs = window.loadGameState();
+    const doneBeforeBonus = Number(gs.done) || 0;
+    gs.score = 0;
+    gs.streak = 2;
+    gs.powerUsed = false;
+    gs.wagerActive = false;
+    window.saveGameState(gs);
+    window.updateScoreHUD(gs);
+    window.updatePowerUI();
+    document.getElementById('btn-next-card').click();
+    await tick(0);
+    gs = window.loadGameState();
+    expect(gs.score).toBe(2);
+    expect(gs.streak).toBe(3);
+    expect(gs.done).toBe(doneBeforeBonus + 1);
 
     window.updateResultSummary({ ...gs, score: -1, seed: 123, done: 1, skipped: 2, bestStreak: 0 });
     expect(document.getElementById('result-prenda').classList.contains('hidden')).toBe(false);
@@ -455,5 +496,118 @@ describe('integração: app estático com happy-dom', () => {
     expect(after.done).toBe(before.done + 1);
     expect(after.score).toBe(before.score + 1);
     expect(document.getElementById('secret-reveal').classList.contains('hidden')).toBe(true);
+  });
+
+  test('carta secreta: esconder, Esc e foco preso no diálogo', async () => {
+    const secretEntry = window.buildDeck([5], 42).find((c: any) => c.secretRole);
+    const cardEl = window.createCardElement(secretEntry, 1);
+    document.body.appendChild(cardEl);
+    cardEl.click();
+    await tick(0);
+    const handoff = document.getElementById('secret-handoff');
+    const reveal = document.getElementById('secret-reveal');
+    expect(handoff.classList.contains('hidden')).toBe(false);
+    expect(document.activeElement).toBe(document.getElementById('btn-secret-show'));
+
+    document.getElementById('btn-secret-show').click();
+    await tick(0);
+    expect(reveal.classList.contains('hidden')).toBe(false);
+    expect(document.getElementById('secret-text').textContent).toBe(secretEntry.text);
+    expect(document.activeElement).toBe(document.getElementById('btn-secret-complete'));
+
+    // Esconder limpa o texto do DOM e volta para a entrega
+    document.getElementById('btn-secret-hide').click();
+    await tick(0);
+    expect(reveal.classList.contains('hidden')).toBe(true);
+    expect(handoff.classList.contains('hidden')).toBe(false);
+    expect(document.getElementById('secret-text').textContent).toBe('');
+    expect(document.activeElement).toBe(document.getElementById('btn-secret-show'));
+
+    // Esc alterna: revelação -> handoff -> fecha
+    document.getElementById('btn-secret-show').click();
+    await tick(0);
+    document.dispatchEvent(new window.KeyboardEvent('keydown', { key: 'Escape', bubbles: true }));
+    await tick(0);
+    expect(reveal.classList.contains('hidden')).toBe(true);
+    expect(handoff.classList.contains('hidden')).toBe(false);
+    expect(document.getElementById('secret-text').textContent).toBe('');
+    document.dispatchEvent(new window.KeyboardEvent('keydown', { key: 'Escape', bubbles: true }));
+    await tick(0);
+    expect(handoff.classList.contains('hidden')).toBe(true);
+    expect(document.getElementById('secret-reveal').classList.contains('hidden')).toBe(true);
+    cardEl.remove();
+  });
+
+  test('duração da rodada, encerrar cedo e jogar de novo', async () => {
+    window.goToCategories();
+    const chip10 = document.querySelector('[data-round-length="10"]') as any;
+    chip10.click();
+    expect(chip10.classList.contains('is-active')).toBe(true);
+    expect(chip10.getAttribute('aria-pressed')).toBe('true');
+
+    await window.startGameCategories([0], { skipConsent: true });
+    await tick(20);
+    let gs = window.loadGameState();
+    expect(gs.roundLimit).toBe(10);
+    expect(gs.deck.length).toBe(10);
+
+    // Encerrar antes do fim mostra o placar atual e marca a rodada como encerrada
+    document.getElementById('btn-game-menu').click();
+    expect(document.getElementById('game-menu').classList.contains('hidden')).toBe(false);
+    document.getElementById('btn-end-round').click();
+    await tick(0);
+    expect(document.querySelector('.screen.active').id).toBe('screen-result');
+    expect(window.loadGameState().finished).toBe(true);
+    expect(window.resumableGameState()).toBeNull();
+
+    window.showScreen('categories');
+    window.updateResumeBanner();
+    expect(document.getElementById('btn-resume-game').classList.contains('hidden')).toBe(true);
+
+    // Jogar de novo usa as mesmas categorias e a mesma duração, zerando o placar
+    window.showScreen('result');
+    document.getElementById('btn-play-again').click();
+    await tick(20);
+    gs = window.loadGameState();
+    expect(document.querySelector('.screen.active').id).toBe('screen-game');
+    expect(gs.activeCategories).toEqual([0]);
+    expect(gs.roundLimit).toBe(10);
+    expect(gs.deck.length).toBe(10);
+    expect(gs.score).toBe(0);
+    expect(gs.done).toBe(0);
+    expect(gs.round).toBe(1);
+  });
+
+  test('retomada: sair da tela e continuar mantém carta, placar e deck sem texto', async () => {
+    await tick(600);
+    document.getElementById('btn-next-card').click();
+    await tick(0);
+    let gs = window.loadGameState();
+    expect(gs.round).toBe(2);
+    const scoreBefore = gs.score;
+    expect(scoreBefore).toBe(1);
+
+    // simula recarregar/voltar para categorias sem limpar o estado
+    window.showScreen('categories');
+    window.updateResumeBanner();
+    const resumeBtn = document.getElementById('btn-resume-game');
+    expect(resumeBtn.classList.contains('hidden')).toBe(false);
+    expect(resumeBtn.textContent).toContain('carta 2');
+
+    expect(window.resumeSavedRound()).toBe(true);
+    expect(document.querySelector('.screen.active').id).toBe('screen-game');
+    expect(document.querySelectorAll('#card-stack-container .card').length).toBe(1);
+    gs = window.loadGameState();
+    expect(gs.round).toBe(2);
+    expect(gs.score).toBe(scoreBefore);
+
+    // Persistência sem texto das cartas (anti-spoiler)
+    const stored = window.localStorage.getItem('cardgame_gamestate') || '';
+    expect(stored).not.toContain('"text"');
+    expect(stored).toContain('"secretRole"');
+    expect(gs.deck.every((entry: any) => !('text' in entry))).toBe(true);
+    const hydrated = window.hydrateCard(gs.deck[gs.round - 1]);
+    expect(hydrated.text.length).toBeGreaterThan(0);
+    expect(hydrated.text).not.toMatch(/\{p\d+(?::[a-z_]+)?\}|\{todos\}/);
   });
 });

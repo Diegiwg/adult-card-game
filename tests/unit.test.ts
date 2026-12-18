@@ -232,6 +232,9 @@ describe('dados YAML e build', () => {
     expect(new Set(modifiers.map((m: any) => m.id)).size).toBe(modifiers.length);
 
     const allGenerated = data.flatMap((cat: any) => cat.cards);
+    // Imersão: nenhuma carta começa com tag de sistema (ex.: [1 jogador])
+    const bracketTags = allGenerated.filter((c: any) => /^\s*\[[^\]]+\]/.test(c.text));
+    expect(bracketTags.length).toBe(0);
     const secretCards = allGenerated.filter((c: any) => c.requires && c.requires.secret);
     expect(secretCards.length).toBeGreaterThanOrEqual(10);
     for (const raw of secretCards) {

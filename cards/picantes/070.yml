@@ -1,4 +1,4 @@
 id: picantes-070
-text: "[1 jogador] {p1}, pense em um limite que quer respeitado nesta rodada e escreva uma palavra para ele. Mantenha a palavra à sua frente e troque-a se mudar de ideia."
+text: "{p1}, pense em um limite que quer respeitado nesta rodada e escreva uma palavra para ele. Mantenha a palavra à sua frente e troque-a se mudar de ideia."
 minPlayers: 2
 contact: []

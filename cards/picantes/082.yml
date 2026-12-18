@@ -1,4 +1,4 @@
 id: picantes-082
-text: "[3 jogadores] {p1} e {p2} decidem juntos um gesto carinhoso curto para {p3}. {p3} dá o veredito: aceita, pula ou pede uma versão mais leve."
+text: "{p1} e {p2} decidem juntos um gesto carinhoso curto para {p3}. {p3} dá o veredito: aceita, pula ou pede uma versão mais leve."
 minPlayers: 3
 contact: [[1,3],[2,3]]

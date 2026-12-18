@@ -1,4 +1,4 @@
 id: picantes-124
-text: "[3 jogadores] {p1} sussurra uma palavra picante para {p2}; {p2} tenta fazer {p3} adivinhar com mímica, sem falar."
+text: "{p1} sussurra uma palavra picante para {p2}; {p2} tenta fazer {p3} adivinhar com mímica, sem falar."
 minPlayers: 3
 contact: [[1,2]]

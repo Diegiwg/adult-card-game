@@ -64,6 +64,9 @@ for (const category of categories) {
     if (ids.has(card.id)) fail(`${dir}/${file}: id duplicado ${card.id}`);
     ids.add(card.id);
     if (typeof card.text !== 'string' || !card.text.trim()) fail(`${dir}/${file}: text ausente`);
+    if (/^\s*\[[^\]]+\]/.test(card.text)) {
+      fail(`${dir}/${file}: tag de sistema no início do text (ex.: [1 jogador]); remova a tag e use o campo estruturado`);
+    }
     if (!Number.isInteger(card.minPlayers) || card.minPlayers < 2 || card.minPlayers > 10) {
       fail(`${dir}/${file}: minPlayers fora de 2..10`);
     }
@@ -144,7 +147,13 @@ for (const file of [
   'icons/icon-192.png',
   'icons/icon-512.png',
   'icons/icon-maskable-512.png',
-  'icons/apple-touch-icon.png'
+  'icons/apple-touch-icon.png',
+  'assets/fonts/atkinson-hyperlegible-400-latin.woff2',
+  'assets/fonts/atkinson-hyperlegible-400-latin-ext.woff2',
+  'assets/fonts/atkinson-hyperlegible-700-latin.woff2',
+  'assets/fonts/atkinson-hyperlegible-700-latin-ext.woff2',
+  'assets/fonts/press-start-2p-400-latin.woff2',
+  'assets/fonts/press-start-2p-400-latin-ext.woff2'
 ]) {
   hash.update(file).update(readFileSync(file));
 }
@@ -170,6 +179,12 @@ const precache = [
   `./icons/icon-512.png?v=${version}`,
   `./icons/icon-maskable-512.png?v=${version}`,
   `./icons/apple-touch-icon.png?v=${version}`,
+  './assets/fonts/atkinson-hyperlegible-400-latin.woff2',
+  './assets/fonts/atkinson-hyperlegible-400-latin-ext.woff2',
+  './assets/fonts/atkinson-hyperlegible-700-latin.woff2',
+  './assets/fonts/atkinson-hyperlegible-700-latin-ext.woff2',
+  './assets/fonts/press-start-2p-400-latin.woff2',
+  './assets/fonts/press-start-2p-400-latin-ext.woff2',
   `./js/storage.js?v=${version}`,
   `./js/compatibility.js?v=${version}`,
   `./js/modal.js?v=${version}`,

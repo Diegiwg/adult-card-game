@@ -4,6 +4,7 @@ const CHALLENGES_DATA = loadChallenges();
 const Compat = window.GameCompatibility;
 const MAX_CARDS_ON_STACK = 5;
 const MAX_PLAYERS = 10;
+const ROUND_LENGTH_OPTIONS = [10, 20, 30, 0];
 
 // Paleta "Doce Ameixa" (cores claras, contraste AA com tinta escura).
 const CATEGORY_COLORS = ['#A7C7E7', '#F4A6B8', '#A9C484', '#D3CDD1', '#FCDFE1', '#D9B8E8', '#B8D8D8', '#F2C9A0', '#E7A9C4'];
@@ -31,9 +32,13 @@ const TABLE_PRENDAS = [
 
 let currentCardIndex = -1;
 let selectedCategories = new Set();
+let selectedRoundLength = 20;
 let screenBeforeSettings = 'register';
 let activeSecret = null;
+let secretPreviousFocus = null;
 let powerBarVisible = false;
+let powerSheetOpen = false;
+let powerPreviousFocus = null;
 let lastShownRuleId = null;
 
 /** Configurações locais: desafios adultos habilitados? */
@@ -91,6 +96,8 @@ function renderRoundRule(gs = loadGameState()) {
   const rule = roundModifierForCard(gs.seed, currentCardIndex);
   if (!rule) {
     el.classList.add('hidden');
+    el.classList.remove('is-open');
+    el.setAttribute('aria-expanded', 'false');
     lastShownRuleId = null;
     return;
   }
@@ -101,12 +108,53 @@ function renderRoundRule(gs = loadGameState()) {
   const titleEl = document.getElementById('round-rule-title');
   const descEl = document.getElementById('round-rule-desc');
   const leftEl = document.getElementById('round-rule-left');
-  if (titleEl) titleEl.textContent = `⚡ Regra da mesa: ${rule.emoji} ${rule.title}`;
+  if (titleEl) titleEl.textContent = `⚡ ${rule.emoji} ${rule.title}`;
   if (descEl) descEl.textContent = rule.description;
   if (leftEl) leftEl.textContent = `${left} carta${left === 1 ? '' : 's'}`;
   el.classList.remove('hidden');
+  el.setAttribute('aria-expanded', String(el.classList.contains('is-open')));
   if (lastShownRuleId !== null && lastShownRuleId !== rule.id) playGameSound('toggle');
   lastShownRuleId = rule.id;
+}
+
+function toggleRoundRuleOpen() {
+  const el = document.getElementById('round-rule');
+  if (!el || el.classList.contains('hidden')) return;
+  const open = !el.classList.contains('is-open');
+  el.classList.toggle('is-open', open);
+  el.setAttribute('aria-expanded', String(open));
+}
+
+function closeGameMenu() {
+  const menu = document.getElementById('game-menu');
+  const btn = document.getElementById('btn-game-menu');
+  if (menu) menu.classList.add('hidden');
+  if (btn) btn.setAttribute('aria-expanded', 'false');
+}
+
+function toggleGameMenu() {
+  const menu = document.getElementById('game-menu');
+  const btn = document.getElementById('btn-game-menu');
+  if (!menu || !btn) return;
+  const open = menu.classList.contains('hidden');
+  menu.classList.toggle('hidden', !open);
+  btn.setAttribute('aria-expanded', String(open));
+}
+
+function updateResumeBanner() {
+  const gs = loadGameState();
+  const active = Array.isArray(gs.activeCategories)
+    ? gs.activeCategories.filter(idx => CHALLENGES_DATA[idx])
+    : [];
+  const deck = Array.isArray(gs.deck) ? gs.deck : [];
+  const round = Number(gs.round) || 0;
+  const resumable = active.length > 0 && !gs.finished && deck.length > 0 && round >= 1 && round <= deck.length;
+  ['btn-resume-game', 'btn-resume-game-register'].forEach(id => {
+    const btn = document.getElementById(id);
+    if (!btn) return;
+    btn.classList.toggle('hidden', !resumable);
+    if (resumable) btn.textContent = `▶ Continuar partida (carta ${round})`;
+  });
 }
 
 function markTopCardPast() {
@@ -120,6 +168,8 @@ function showScreen(name) {
   document.querySelectorAll('.screen').forEach(s => s.classList.remove('active'));
   const target = document.getElementById(`screen-${name}`);
   if (target) target.classList.add('active');
+  document.body.classList.toggle('in-game', name === 'game');
+  closeGameMenu();
   window.scrollTo({ top: 0, behavior: 'auto' });
 }
 
@@ -129,28 +179,28 @@ function renderRegistration() {
   if (!list) return;
 
   if (players.length === 0) {
-    list.innerHTML = '<li class="player-item player-empty">(nenhum jogador ainda)</li>';
+    list.innerHTML = '<li class="player-item player-empty">(ninguém na mesa ainda)</li>';
   } else {
     list.innerHTML = players.map((p, idx) => `
       <li class="player-item">
         <span class="player-name">${escapeHtml(p.name)}</span>
         <span class="player-meta">${p.gender ? escapeHtml(p.gender) : '—'} · ${p.orientation ? escapeHtml(p.orientation) : '—'}</span>
-        <button class="icon-btn" aria-label="Remover ${escapeHtml(p.name)}" onclick="removePlayer(${idx})">✕</button>
+        <button class="icon-btn" aria-label="Tirar ${escapeHtml(p.name)} da mesa" onclick="removePlayer(${idx})">✕</button>
       </li>
     `).join('');
   }
 
   document.getElementById('player-count-display').textContent =
-    `${players.length}/${MAX_PLAYERS} jogador${players.length === 1 ? '' : 'es'}`;
+    `${players.length}/${MAX_PLAYERS} na mesa`;
 
   const goBtn = document.getElementById('btn-go-categories');
   const hint = document.getElementById('register-hint');
   const locked = players.length < 2;
   const hintText = locked
     ? players.length === 0
-      ? 'Cadastre pelo menos 2 jogadores para liberar as categorias.'
-      : `Falta 1 jogador: o jogo precisa de pelo menos 2 para começar.`
-    : `Mesa pronta com ${players.length} jogador${players.length === 1 ? '' : 'es'}! Toque para escolher as categorias.`;
+      ? 'Chame pelo menos 2 pessoas para a mesa.'
+      : 'Falta 1 pessoa: a mesa precisa de pelo menos 2 para começar.'
+    : `Mesa pronta com ${players.length} pessoa${players.length === 1 ? '' : 's'}! Toque para escolher as categorias.`;
 
   if (goBtn) {
     goBtn.disabled = locked;
@@ -161,6 +211,7 @@ function renderRegistration() {
     hint.classList.toggle('is-warning', locked);
     hint.classList.toggle('is-ready', !locked);
   }
+  updateResumeBanner();
 }
 
 /** Remove um jogador do jogo. */
@@ -168,9 +219,9 @@ async function removePlayer(idx) {
   const p = players[idx];
   if (!p) return;
   const ok = await uiConfirm(
-    'Remover jogador?',
-    `${p.name} sairá da rodada e não aparecerá mais nas cartas.`,
-    { confirmText: 'Remover', cancelText: 'Deixar' }
+    'Tirar da mesa?',
+    `${p.name} sai da mesa e não aparece mais nas cartas.`,
+    { confirmText: 'Tirar', cancelText: 'Deixar' }
   );
   if (!ok) return;
 
@@ -185,13 +236,13 @@ async function removePlayer(idx) {
 /** Adiciona um novo jogador. */
 async function addPlayer(name, gender, orientation) {
   if (!name.trim()) {
-    await uiAlert('Faltou o nome', 'Digite um nome para cadastrar o jogador.', 'Beleza');
+    await uiAlert('Faltou o nome', 'Digite um nome para chamar a pessoa pra mesa.', 'Beleza');
     return false;
   }
   if (players.length >= MAX_PLAYERS) {
     await uiAlert(
-      'Limite de jogadores',
-      `O jogo suporta no máximo ${MAX_PLAYERS} jogadores para caberem todas as combinações.`,
+      'Mesa cheia',
+      `A mesa suporta no máximo ${MAX_PLAYERS} pessoas para caberem todas as combinações.`,
       'Entendi'
     );
     return false;
@@ -205,7 +256,7 @@ async function addPlayer(name, gender, orientation) {
 /** Entra na tela de categorias. */
 async function startGame() {
   if (players.length < 2) {
-    await uiAlert('Bora completar a mesa?', 'Cadastre pelo menos 2 jogadores para começar.', 'Ok');
+    await uiAlert('Bora completar a mesa?', 'Chame pelo menos 2 pessoas para começar.', 'Ok');
     return;
   }
   renderCategories();
@@ -261,8 +312,8 @@ function updateCategoryControls() {
   let hintText = '';
   if (selected.length === 0) {
     hintText = available.length === 0
-      ? `Nenhuma categoria disponível com ${players.length} jogador${players.length === 1 ? '' : 'es'}. Cadastre mais jogadores para liberar os decks.`
-      : 'Selecione pelo menos uma categoria acima para liberar o botão de jogar.';
+      ? `Nenhum baralho disponível com ${players.length} pessoa${players.length === 1 ? '' : 's'} na mesa. Chame mais gente para liberar.`
+      : 'Escolha pelo menos uma categoria acima para liberar o botão de jogar.';
   } else {
     hintText = selected.length === 1
       ? '1 categoria selecionada — pronto para jogar!'
@@ -323,17 +374,17 @@ function renderCategories() {
     const selected = selectedCategories.has(idx);
     const icon = cat.consent ? '🔞' : CATEGORY_ICONS[idx % CATEGORY_ICONS.length];
 
-    let countLabel = `${availableCount} desafios`;
+    let countLabel = `${availableCount} carta${availableCount === 1 ? '' : 's'}`;
     let lockedReason = '';
     let lockNote = '';
     if (missingPlayers > 0) {
-      countLabel = `mín. ${min} jogadores`;
-      lockedReason = `Bloqueada: precisa de pelo menos ${min} jogadores (você tem ${players.length}).`;
-      lockNote = `Falta${missingPlayers === 1 ? '' : 'm'} ${missingPlayers} jogador${missingPlayers === 1 ? '' : 'es'}`;
+      countLabel = `mesa de ${min}+`;
+      lockedReason = `Esse baralho pede ${min} pessoas na mesa (a mesa tem ${players.length}).`;
+      lockNote = `Chama mais ${missingPlayers} pessoa${missingPlayers === 1 ? '' : 's'}`;
     } else if (availableCount === 0) {
-      countLabel = 'sem combinações';
-      lockedReason = 'Bloqueada: nenhuma carta compatível com as preferências do grupo.';
-      lockNote = 'Sem combinações compatíveis com este grupo';
+      countLabel = 'sem cartas';
+      lockedReason = 'Nenhuma carta combina com a mesa hoje.';
+      lockNote = 'Sem cartas compatíveis com a mesa';
     }
 
     return `
@@ -362,6 +413,7 @@ function renderCategories() {
   if (adultGroup) adultGroup.classList.toggle('hidden', adultCards.length === 0);
 
   updateCategoryControls();
+  updateResumeBanner();
 }
 
 /** Uma carta só aparece se houver pessoas suficientes e uma combinação compatível. */
@@ -437,10 +489,37 @@ function buildDeck(categoryIndices, seed) {
       index: item.index,
       text: substituteChallenge(item.template, participants, allNames),
       participants: participants.map(p => p.name),
+      participantProfiles: participants.map(p => ({ name: p.name, gender: p.gender || '', orientation: p.orientation || '' })),
       usesAll: item.template.includes('{todos}'),
       secretRole: Number.isInteger(secretRole) && secretRole > 0 ? secretRole : null
     }];
   });
+}
+
+/** Remove o texto das cartas antes de salvar o deck: evita spoilers no localStorage. */
+function stripDeckForStorage(deck) {
+  return (Array.isArray(deck) ? deck : []).map(entry => {
+    if (!entry || typeof entry !== 'object') return entry;
+    const { text, ...rest } = entry;
+    return rest;
+  });
+}
+
+/** Reidrata o texto de uma carta do deck na hora do sorteio. */
+function hydrateCard(entry) {
+  if (!entry || typeof entry !== 'object') return entry;
+  if (typeof entry.text === 'string' && entry.text) return entry;
+  const category = CHALLENGES_DATA[entry.category];
+  const raw = category && Array.isArray(category.cards) ? category.cards[entry.index] : null;
+  const template = typeof raw === 'string' ? raw : (raw && raw.text) || '';
+  const profiles = Array.isArray(entry.participantProfiles) && entry.participantProfiles.length
+    ? entry.participantProfiles
+    : (Array.isArray(entry.participants) ? entry.participants : []).map(name => {
+      const found = players.find(p => p.name === name);
+      return found || { name, gender: '', orientation: '' };
+    });
+  const allNames = players.map(p => p.name);
+  return { ...entry, text: substituteChallenge(template, profiles, allNames) };
 }
 
 /** Tema visual/animação de cada categoria. */
@@ -485,20 +564,20 @@ function createCardElement(card, displayNumber) {
     return cardEl;
   }
 
-  const raw = CHALLENGES_DATA[categoryIndex].cards[card.index];
+  const raw = CHALLENGES_DATA[categoryIndex] && CHALLENGES_DATA[categoryIndex].cards
+    ? CHALLENGES_DATA[categoryIndex].cards[card.index]
+    : null;
+  const hydrated = hydrateCard(card);
+  const text = String(hydrated.text || '');
   const participantNames = [...new Set(card.participants || [])];
-  const rawLabelNames = participantNames.length
-    ? participantNames
-    : (card.usesAll ? players.map(p => p.name) : []);
-  const labelNames = rawLabelNames.filter(Boolean);
-  const playersLabel = labelNames.length > 4
-    ? `${labelNames.slice(0, 3).map(escapeHtml).join(' + ')} + ${labelNames.length - 3}`
-    : labelNames.map(escapeHtml).join(' + ');
+  const labelNames = participantNames.filter(Boolean);
+  const playersLabel = card.usesAll
+    ? 'mesa toda'
+    : labelNames.length > 4
+      ? `${labelNames.slice(0, 3).map(escapeHtml).join(' + ')} + mais ${labelNames.length - 3}`
+      : labelNames.map(escapeHtml).join(' + ');
 
-  const req = raw && raw.requires;
-  const reqLabel = req && req.minPlayers ? ` · 🔒 ${req.minPlayers}+ pessoas` : '';
-
-  if (card.text.length > 220) cardEl.classList.add('card-long-text');
+  if (text.length > 220) cardEl.classList.add('card-long-text');
   cardEl.classList.add('is-dealing');
   cardEl.innerHTML = `
     <div class="card-inner">
@@ -508,10 +587,10 @@ function createCardElement(card, displayNumber) {
         <span class="card-front-hint">a carta tá escolhendo…</span>
       </div>
       <div class="card-back">
-        <span class="card-kicker">${categoryName} · DESAFIO ${displayNumber}${reqLabel}</span>
-        <p class="challenge-text">${escapeHtml(card.text)}</p>
+        <span class="card-kicker">${categoryName}</span>
+        <p class="challenge-text">${escapeHtml(text)}</p>
         <span class="card-players">👉 ${playersLabel || 'vocês'}</span>
-        <span class="card-safe-hint">pular tira 1 ponto, sem drama 🙈</span>
+        <span class="card-safe-hint">pular tira 1 ⭐, sem drama 🙈</span>
       </div>
     </div>`;
 
@@ -526,15 +605,30 @@ function createCardElement(card, displayNumber) {
   return cardEl;
 }
 
+/** Atualiza o contador de cartas da rodada. */
+function roundCounterText(gs, cardIndex) {
+  const total = Array.isArray(gs.deck) ? gs.deck.length : 0;
+  const n = Math.max(1, cardIndex + 1);
+  if (!total) return `Carta ${n}`;
+  return Number(gs.roundLimit) > 0 ? `Carta ${n} de ${total}` : `Carta ${n}`;
+}
+
+function updateRoundCounter(gs = loadGameState()) {
+  const el = document.getElementById('round-counter');
+  if (el) el.textContent = roundCounterText(gs, currentCardIndex);
+}
+
 /** Revela a carta e libera os botões de reação. */
-function revealCard(cardEl) {
+function revealCard(cardEl, options = {}) {
   if (cardEl.dataset.revealed === '1') return;
   cardEl.dataset.revealed = '1';
   cardEl.classList.remove('is-dealing');
   cardEl.classList.add('flipped');
 
-  if (navigator.vibrate) navigator.vibrate(35);
-  playGameSound('reveal');
+  if (!options.silent) {
+    if (navigator.vibrate) navigator.vibrate(35);
+    playGameSound('reveal');
+  }
 
   const container = document.getElementById('card-stack-container');
   Array.from(container.children).forEach(other => {
@@ -545,9 +639,11 @@ function revealCard(cardEl) {
   const total = Array.isArray(gs.deck) ? gs.deck.length : 0;
   document.getElementById('btn-next-card').classList.remove('hidden');
   document.getElementById('btn-skip-card').classList.remove('hidden');
-  document.getElementById('round-counter').textContent = `Rodada ${currentCardIndex + 1} de ${total}`;
-  setGameToast(['Boa! Bora ver o que vem 😄', 'Essa vai boa… 👀', 'Respira, é só um jogo! 💖'][currentCardIndex % 3]);
+  updateRoundCounter(gs);
   updateProgress(currentCardIndex + 1, total);
+  setGameToast(options.silent
+    ? `De volta à mesa — carta ${currentCardIndex + 1} 🎴`
+    : ['Boa! Bora ver o que vem 😄', 'Essa vai boa… 👀', 'Respira, é só um jogo! 💖'][currentCardIndex % 3]);
   powerBarVisible = true;
   updatePowerUI();
 }
@@ -566,13 +662,15 @@ function updateScoreHUD(gs = loadGameState()) {
   const streakEl = document.getElementById('streak-display');
 
   if (scoreEl) {
-    scoreEl.textContent = `⭐ ${score} ${Math.abs(score) === 1 ? 'pt' : 'pts'}`;
+    scoreEl.textContent = `⭐ ${score}`;
     scoreEl.classList.toggle('is-negative', score < 0);
     scoreEl.classList.toggle('is-positive', score > 0);
+    scoreEl.setAttribute('aria-label', `${score} ${Math.abs(score) === 1 ? 'estrela' : 'estrelas'}`);
   }
   if (streakEl) {
-    streakEl.textContent = `🔥 ${streak} seq`;
+    streakEl.textContent = `🔥 ${streak}`;
     streakEl.classList.toggle('is-hot', streak >= 3);
+    streakEl.setAttribute('aria-label', `sequência de ${streak}`);
   }
 }
 
@@ -592,25 +690,104 @@ function secretTargetName(card) {
   return names[slot - 1] || names[0] || 'alguém';
 }
 
+function focusElement(el) {
+  if (el && typeof el.focus === 'function') {
+    try { el.focus(); } catch { /* segue o jogo */ }
+  }
+}
+
+function setSecretBackgroundInert(on) {
+  [document.querySelector('main'), document.querySelector('.top-bar')].forEach(el => {
+    if (!el) return;
+    if (on) {
+      el.setAttribute('aria-hidden', 'true');
+      el.setAttribute('inert', '');
+    } else {
+      el.removeAttribute('aria-hidden');
+      el.removeAttribute('inert');
+    }
+  });
+}
+
+function secretOverlayVisible() {
+  const handoff = document.getElementById('secret-handoff');
+  const reveal = document.getElementById('secret-reveal');
+  return {
+    handoff: handoff && !handoff.classList.contains('hidden') ? handoff : null,
+    reveal: reveal && !reveal.classList.contains('hidden') ? reveal : null
+  };
+}
+
+function trapFocusIn(container, event) {
+  if (!container) return;
+  const focusables = Array.from(container.querySelectorAll('button, input, [href], select, textarea'))
+    .filter(el => !el.disabled && !el.classList.contains('hidden'));
+  if (!focusables.length) return;
+  const first = focusables[0];
+  const last = focusables[focusables.length - 1];
+  if (event.shiftKey && (document.activeElement === first || !container.contains(document.activeElement))) {
+    event.preventDefault();
+    focusElement(last);
+  } else if (!event.shiftKey && (document.activeElement === last || !container.contains(document.activeElement))) {
+    event.preventDefault();
+    focusElement(first);
+  }
+}
+
 function openSecretHandoff(card, cardEl) {
+  if (!activeSecret && document.activeElement instanceof HTMLElement) {
+    secretPreviousFocus = document.activeElement;
+  }
   activeSecret = { card, cardEl, revealed: false };
   const target = secretTargetName(card);
   const text = document.getElementById('secret-handoff-text');
   if (text) text.innerHTML = `Passe o celular para <strong>${escapeHtml(target)}</strong>. Ninguém mais precisa ver o desafio.`;
   const showBtn = document.getElementById('btn-secret-show');
-  if (showBtn) showBtn.textContent = `Sou ${target}, mostrar segredo`;
+  if (showBtn) showBtn.textContent = `Sou ${target} · mostrar segredo`;
   document.getElementById('secret-handoff')?.classList.remove('hidden');
   document.getElementById('secret-reveal')?.classList.add('hidden');
   document.body.classList.add('secret-open');
+  setSecretBackgroundInert(true);
   updatePowerUI();
+  focusElement(showBtn);
+}
+
+function clearSecretRevealDom() {
+  const textEl = document.getElementById('secret-text');
+  if (textEl) textEl.textContent = '';
+  const categoryEl = document.getElementById('secret-category');
+  if (categoryEl) categoryEl.textContent = '';
+  const titleEl = document.getElementById('secret-reveal-title');
+  if (titleEl) titleEl.textContent = '';
+  const ruleEl = document.getElementById('secret-rule');
+  if (ruleEl) {
+    ruleEl.textContent = '';
+    ruleEl.classList.add('hidden');
+  }
+}
+
+function hideSecretReveal() {
+  if (!activeSecret) return;
+  clearSecretRevealDom();
+  document.getElementById('secret-reveal')?.classList.add('hidden');
+  document.getElementById('secret-handoff')?.classList.remove('hidden');
+  activeSecret.revealed = false;
+  document.body.classList.add('secret-open');
+  updatePowerUI();
+  focusElement(document.getElementById('btn-secret-show'));
 }
 
 function closeSecretModal() {
   document.getElementById('secret-handoff')?.classList.add('hidden');
   document.getElementById('secret-reveal')?.classList.add('hidden');
+  clearSecretRevealDom();
   document.body.classList.remove('secret-open');
+  setSecretBackgroundInert(false);
   activeSecret = null;
   updatePowerUI();
+  const previous = secretPreviousFocus;
+  secretPreviousFocus = null;
+  if (previous && document.contains(previous) && !previous.closest('.hidden')) focusElement(previous);
 }
 
 function dismissSecretForNextCard() {
@@ -631,7 +808,7 @@ function showSecretReveal() {
   const panel = document.getElementById('secret-reveal-panel');
   if (panel) panel.style.setProperty('--secret-accent', CATEGORY_COLORS[card.category % CATEGORY_COLORS.length]);
   const categoryEl = document.getElementById('secret-category');
-  if (categoryEl) categoryEl.textContent = `${categoryName} · DESAFIO ${currentCardIndex + 1}`;
+  if (categoryEl) categoryEl.textContent = categoryName;
   const titleEl = document.getElementById('secret-reveal-title');
   if (titleEl) titleEl.textContent = `Segredo de ${target}`;
   const textEl = document.getElementById('secret-text');
@@ -650,11 +827,43 @@ function showSecretReveal() {
   document.getElementById('secret-handoff')?.classList.add('hidden');
   document.getElementById('secret-reveal')?.classList.remove('hidden');
   activeSecret.revealed = true;
+  document.body.classList.add('secret-open');
+  setSecretBackgroundInert(true);
   playGameSound('reveal');
   updatePowerUI();
+  focusElement(document.getElementById('btn-secret-complete'));
 }
 
-// ===== CARTAS DE PODER =====
+// ===== CARTAS NA MANGA =====
+function setPowerSheetOpen(open) {
+  const sheet = document.getElementById('power-sheet');
+  if (!sheet) return;
+  if (open) {
+    powerPreviousFocus = document.activeElement instanceof HTMLElement ? document.activeElement : null;
+    powerSheetOpen = true;
+  } else {
+    powerSheetOpen = false;
+  }
+  updatePowerUI();
+  if (open) {
+    focusElement(document.getElementById('btn-power-close'));
+  } else {
+    const previous = powerPreviousFocus;
+    powerPreviousFocus = null;
+    if (previous && document.contains(previous) && !previous.closest('.hidden')) focusElement(previous);
+  }
+}
+
+function openPowerSheet() {
+  if (!powersEnabled() || currentCardIndex < 0 || activeSecret || !powerBarVisible) return;
+  setPowerSheetOpen(true);
+}
+
+function closePowerSheet() {
+  if (!powerSheetOpen) return;
+  setPowerSheetOpen(false);
+}
+
 function updatePowerUI() {
   const on = powersEnabled();
   const gs = loadGameState();
@@ -664,21 +873,26 @@ function updatePowerUI() {
   const deck = Array.isArray(gs.deck) ? gs.deck : [];
   const active = currentCardIndex >= 0;
   const isLast = active && currentCardIndex >= deck.length - 1;
+  const sheetAllowed = on && active && !activeSecret && powerBarVisible;
+
+  if (!sheetAllowed && powerSheetOpen) powerSheetOpen = false;
 
   document.querySelectorAll('[data-power]').forEach(btn => {
     const power = btn.dataset.power;
     let reason = '';
     let disabled = !on || !active || used;
-    if (!on) reason = 'Cartas de poder desativadas nas configurações.';
-    else if (!active) reason = 'Nenhuma carta ativa.';
-    else if (used) reason = 'Você já usou um poder nesta carta.';
-    else if (power === 'replace' && score < 2) { disabled = true; reason = 'Precisa de 2 pontos.'; }
+    if (!on) reason = 'Coringas desligados nos ajustes.';
+    else if (!active) reason = 'Sem carta na mesa.';
+    else if (used) reason = 'Você já usou seu coringa nesta carta.';
+    else if (power === 'replace' && score < 2) { disabled = true; reason = 'Precisa de 2 ⭐.'; }
     else if (power === 'replace' && isLast) { disabled = true; reason = 'Não há próxima carta.'; }
-    else if (power === 'double' && score < 1) { disabled = true; reason = 'Precisa de 1 ponto.'; }
-    else if (power === 'shield' && score < 2) { disabled = true; reason = 'Precisa de 2 pontos.'; }
+    else if (power === 'double' && score < 1) { disabled = true; reason = 'Precisa de 1 ⭐.'; }
+    else if (power === 'shield' && score < 2) { disabled = true; reason = 'Precisa de 2 ⭐.'; }
     btn.disabled = disabled;
     btn.setAttribute('aria-disabled', String(disabled));
-    btn.title = reason || 'Usar poder';
+    btn.title = reason || 'Usar coringa';
+    const why = btn.querySelector('.power-why');
+    if (why) why.textContent = disabled ? reason : '';
   });
 
   ['wager-badge', 'secret-wager-badge'].forEach(id => {
@@ -686,10 +900,31 @@ function updatePowerUI() {
     if (el) el.classList.toggle('hidden', !wager);
   });
 
-  const mainBar = document.getElementById('power-bar');
-  if (mainBar) {
-    const shouldShow = on && powerBarVisible && !activeSecret && active;
-    mainBar.classList.toggle('hidden', !shouldShow);
+  let hint = '';
+  if (!on) hint = 'Coringas desligados nos ajustes.';
+  else if (!active) hint = 'Sem carta na mesa.';
+  else if (used) hint = 'Você já usou seu coringa nesta carta.';
+  else if (score < 1) hint = 'Você ainda não tem estrelas para gastar.';
+  else if (score < 2) hint = 'Com 1 ⭐ dá pra dobrar a aposta.';
+  ['power-sheet-hint', 'secret-power-hint'].forEach(id => {
+    const el = document.getElementById(id);
+    if (el) el.textContent = hint;
+  });
+
+  const nextBtn = document.getElementById('btn-next-card');
+  if (nextBtn) nextBtn.textContent = wager ? '✅ Fiz +2 🔥' : '✅ Fiz';
+
+  const sheet = document.getElementById('power-sheet');
+  if (sheet) sheet.classList.toggle('hidden', !(powerSheetOpen && sheetAllowed));
+  const trigger = document.getElementById('btn-power-sheet');
+  if (trigger) {
+    trigger.disabled = !sheetAllowed;
+    trigger.setAttribute('aria-expanded', String(powerSheetOpen && sheetAllowed));
+    trigger.title = !on ? 'Coringas desligados nos ajustes.'
+      : !active ? 'Sem carta na mesa.'
+        : activeSecret ? 'Resolva a carta secreta primeiro.'
+          : !powerBarVisible ? 'Revele a carta primeiro.'
+            : 'Cartas na manga';
   }
   const secretBar = document.getElementById('secret-power-bar');
   if (secretBar) secretBar.classList.toggle('hidden', !on);
@@ -711,10 +946,11 @@ function usePower(power) {
     updateScoreHUD(gs);
     bumpScoreHud('score-display');
     playGameSound('toggle');
+    closePowerSheet();
     if (activeSecret) dismissSecretForNextCard();
     else markTopCardPast();
     drawNextCard();
-    setGameToast('Carta trocada! -2 pontos 🎲');
+    setGameToast('Carta trocada! −2 ⭐ 🎲');
   } else if (power === 'double') {
     if (score < 1) return;
     gs.score = score - 1;
@@ -724,36 +960,40 @@ function usePower(power) {
     updateScoreHUD(gs);
     bumpScoreHud('score-display');
     playGameSound('toggle');
+    closePowerSheet();
     updatePowerUI();
-    setGameToast('Aposta dobrada: Fiz vale +3 / Passo perde -1 extra 🔥');
+    setGameToast('Aposta dobrada: Fiz +2 / Passo −1 extra 🔥');
   } else if (power === 'shield') {
     if (score < 2) return;
     gs.score = score - 2;
-    gs.skipped = (Number(gs.skipped) || 0) + 1;
     gs.wagerActive = false;
     gs.powerUsed = true;
     saveGameState(gs);
     updateScoreHUD(gs);
     bumpScoreHud('score-display');
     playGameSound('skip');
+    closePowerSheet();
     if (activeSecret) dismissSecretForNextCard();
     else markTopCardPast();
     drawNextCard();
-    setGameToast(`Passou protegido! -2 pontos · sequência ${Number(gs.streak) || 0} mantida 🛡️`);
+    setGameToast(`Passou protegido! −2 ⭐ · sequência ${Number(gs.streak) || 0} mantida 🛡️`);
   }
 }
 
-/** Marca a carta como cumprida: +1 ponto (+3 com aposta) e aumenta a sequência. */
+/** Marca a carta como cumprida: +1 ⭐ (+2 com aposta), +1 a cada 3 seguidas. */
 function completeCard() {
   if (currentCardIndex < 0) return;
   if (activeSecret) dismissSecretForNextCard();
   const gs = loadGameState();
   const wager = !!gs.wagerActive;
-  const gain = wager ? 3 : 1;
+  const base = wager ? 2 : 1;
+  const nextStreak = (Number(gs.streak) || 0) + 1;
+  const streakBonus = nextStreak % 3 === 0 ? 1 : 0;
+  const gain = base + streakBonus;
   gs.score = (Number(gs.score) || 0) + gain;
   gs.done = (Number(gs.done) || 0) + 1;
-  gs.streak = (Number(gs.streak) || 0) + 1;
-  gs.bestStreak = Math.max(Number(gs.bestStreak) || 0, gs.streak);
+  gs.streak = nextStreak;
+  gs.bestStreak = Math.max(Number(gs.bestStreak) || 0, nextStreak);
   gs.wagerActive = false;
   gs.powerUsed = true;
   saveGameState(gs);
@@ -761,13 +1001,15 @@ function completeCard() {
   bumpScoreHud('score-display');
   bumpScoreHud('streak-display');
   playGameSound('complete');
+  closePowerSheet();
   drawNextCard();
-  setGameToast(wager
-    ? `Aposta paga! +3 pontos · sequência ${gs.streak} 🔥`
-    : (gs.streak >= 3 ? `Boa! +1 ponto · sequência ${gs.streak} 🔥` : 'Boa! +1 ponto'));
+  if (wager && streakBonus) setGameToast(`Aposta paga! +${base} ⭐ · sequência de ${nextStreak}: +1 ⭐ 🔥`);
+  else if (wager) setGameToast(`Aposta paga! +${base} ⭐ · sequência ${nextStreak} 🔥`);
+  else if (streakBonus) setGameToast(`Sequência de ${nextStreak}! +${gain} ⭐ 🔥`);
+  else setGameToast(nextStreak >= 3 ? `Boa! +1 ⭐ · sequência ${nextStreak} 🔥` : 'Boa! +1 ⭐');
 }
 
-/** Pular carta pesa no placar: -1 ponto e zera a sequência. */
+/** Passar pesa no placar: −1 ⭐ e zera a sequência. */
 function skipCard() {
   if (currentCardIndex < 0) return;
   if (activeSecret) dismissSecretForNextCard();
@@ -783,10 +1025,11 @@ function skipCard() {
   updateScoreHUD(gs);
   bumpScoreHud('score-display');
   playGameSound('skip');
+  closePowerSheet();
   drawNextCard();
   setGameToast(wager
-    ? `Passou! Aposta perdida: -1 ponto extra · placar ${gs.score} 🙈`
-    : `Passou! -1 ponto · placar ${gs.score} 🙈`);
+    ? `Passou! Aposta perdida: −1 ⭐ extra · placar ${gs.score} 🙈`
+    : `Passou! −1 ⭐ · placar ${gs.score} 🙈`);
 }
 
 /** Resumo do placar exibido no fim de jogo. */
@@ -799,9 +1042,9 @@ function updateResultSummary(gs = loadGameState()) {
   const scoreEl = document.getElementById('result-score');
   const breakdownEl = document.getElementById('result-breakdown');
   const rankEl = document.getElementById('result-rank');
-  if (scoreEl) scoreEl.textContent = `Placar final: ${score} ${Math.abs(score) === 1 ? 'ponto' : 'pontos'}`;
+  if (scoreEl) scoreEl.textContent = `Placar final: ${score} ${Math.abs(score) === 1 ? 'estrela' : 'estrelas'}`;
   if (breakdownEl) {
-    breakdownEl.textContent = `${done} ${done === 1 ? 'feita' : 'feitas'} · ${skipped} ${skipped === 1 ? 'passada' : 'passadas'} · melhor sequência: ${bestStreak}`;
+    breakdownEl.textContent = `${done} ${done === 1 ? 'carta aceita' : 'cartas aceitas'} · ${skipped} ${skipped === 1 ? 'passada' : 'passadas'} · maior sequência: ${bestStreak}`;
   }
   if (rankEl) {
     rankEl.textContent = done > 0 && skipped === 0
@@ -825,35 +1068,61 @@ function updateResultSummary(gs = loadGameState()) {
   }
 }
 
-/** Atualiza a barra de progresso em blocos. */
+/** Atualiza a barra de progresso. */
 function updateProgress(current, total) {
   const fill = document.getElementById('progress-fill');
-  const label = document.getElementById('progress-label');
-  if (fill) fill.style.width = `${total > 0 ? Math.round((current / total) * 100) : 0}%`;
-  if (label) label.textContent = `${current}/${total}`;
+  const track = document.querySelector('.progress-track');
+  const percent = total > 0 ? Math.round((current / total) * 100) : 0;
+  if (fill) fill.style.width = `${percent}%`;
+  if (track) track.setAttribute('aria-valuenow', String(percent));
+}
+
+/** Limpa a mesa e encerra a rodada atual sem apagar jogadores/histórico. */
+function clearRoundUi() {
+  const container = document.getElementById('card-stack-container');
+  if (container) container.innerHTML = '';
+  currentCardIndex = -1;
+  activeSecret = null;
+  powerBarVisible = false;
+  lastShownRuleId = null;
+  closeSecretModal();
+  setPowerSheetOpen(false);
+  closeGameMenu();
+  document.getElementById('btn-next-card')?.classList.add('hidden');
+  document.getElementById('btn-skip-card')?.classList.add('hidden');
+  document.getElementById('round-rule')?.classList.add('hidden');
+  document.getElementById('round-rule')?.classList.remove('is-open');
+  updatePowerUI();
 }
 
 /** Reinicia o stack, monta o baralho e sorteia a primeira carta. */
-function startRound(categoryIndices) {
+function startRound(categoryIndices, options = {}) {
+  const limit = options.limit !== undefined ? Number(options.limit) : selectedRoundLength;
   const container = document.getElementById('card-stack-container');
   container.innerHTML = '';
   currentCardIndex = -1;
   activeSecret = null;
   powerBarVisible = false;
   lastShownRuleId = null;
+  closeSecretModal();
+  setPowerSheetOpen(false);
+  closeGameMenu();
   document.getElementById('btn-next-card').classList.add('hidden');
   document.getElementById('btn-skip-card').classList.add('hidden');
-  document.getElementById('power-bar')?.classList.add('hidden');
   document.getElementById('round-rule')?.classList.add('hidden');
+  document.getElementById('round-rule')?.classList.remove('is-open');
 
   // Seed = timestamp atual do início do jogo; a ordem fica salva no state.
   const seed = Date.now();
-  const deck = buildDeck(categoryIndices, seed);
+  const fullDeck = buildDeck(categoryIndices, seed);
+  const deck = Number.isFinite(limit) && limit > 0 ? fullDeck.slice(0, limit) : fullDeck;
   saveGameState({
     activeCategories: categoryIndices.slice(),
     round: 0,
+    finished: false,
+    roundLimit: Number.isFinite(limit) && limit > 0 ? limit : 0,
     seed,
-    deck,
+    deck: stripDeckForStorage(deck),
     score: 0,
     streak: 0,
     bestStreak: 0,
@@ -867,6 +1136,8 @@ function startRound(categoryIndices) {
   updatePowerUI();
   setGameToast('Sorteando a primeira carta… 🎴');
   updateProgress(0, deck.length);
+  updateRoundCounter(loadGameState());
+  updateResumeBanner();
   drawNextCard();
 }
 
@@ -881,7 +1152,7 @@ function gameTitleFor(categoryIndices) {
 }
 
 /** Inicia uma ou mais categorias (mix ou todas). */
-async function startGameCategories(categoryIndices) {
+async function startGameCategories(categoryIndices, options = {}) {
   const active = [...new Set(categoryIndices)]
     .filter(idx => typeof idx === 'number' && CHALLENGES_DATA[idx]);
   if (!active.length) {
@@ -889,7 +1160,7 @@ async function startGameCategories(categoryIndices) {
     return;
   }
   if (players.length < 2) {
-    await uiAlert('Faltam jogadores', 'Precisa de pelo menos 2 jogadores para jogar.', 'Ok');
+    await uiAlert('Faltam pessoas', 'Chame pelo menos 2 pessoas para a mesa.', 'Ok');
     return;
   }
   if (active.some(idx => CHALLENGES_DATA[idx].consent) && !adultsEnabled()) {
@@ -906,16 +1177,16 @@ async function startGameCategories(categoryIndices) {
     const min = categoryMinPlayers(cat);
     if (players.length < min) {
       await uiAlert(
-        'Faltam jogadores',
-        `O deck ${cat.name} precisa de pelo menos ${min} jogadores. Chame mais gente ou escolha outra categoria.`,
+        'Falta gente na mesa',
+        `O baralho ${cat.name} pede pelo menos ${min} pessoas. Chame mais alguém ou escolha outro.`,
         'Entendi'
       );
       return;
     }
     if (!getEligibleCards(idx).length) {
       await uiAlert(
-        'Categoria bloqueada',
-        'Nenhuma carta compatível com os jogadores e preferências atuais. Ajuste o grupo ou escolha outra categoria.',
+        'Baralho bloqueado',
+        'Nenhuma carta combina com a mesa e as preferências atuais. Ajuste a mesa ou escolha outro baralho.',
         'Entendi'
       );
       return;
@@ -923,7 +1194,7 @@ async function startGameCategories(categoryIndices) {
   }
 
   const hasConsent = active.some(idx => CHALLENGES_DATA[idx].consent);
-  if (hasConsent) {
+  if (hasConsent && !options.skipConsent) {
     const ok = await uiConfirm(
       'Desafios 18+',
       'Todo mundo aqui está de boa com desafios ousados? Qualquer pessoa pode passar, baixar o tom ou parar quando quiser, sem explicação.',
@@ -933,9 +1204,8 @@ async function startGameCategories(categoryIndices) {
   }
 
   document.getElementById('game-category-name').textContent = gameTitleFor(active);
-  document.getElementById('btn-reset-game').classList.remove('hidden');
   showScreen('game');
-  startRound(active);
+  startRound(active, options);
 }
 
 /** Joga com as categorias selecionadas (uma, um mix ou todas). */
@@ -958,6 +1228,25 @@ async function randomCategory() {
   await startGameCategories([available[Math.floor(Math.random() * available.length)]]);
 }
 
+/** Encerra a rodada atual (fim do baralho ou botão de encerrar) e abre o resultado. */
+function finishRound() {
+  const gs = loadGameState();
+  const finishedState = {
+    ...gs,
+    finished: true,
+    round: Math.max(Number(gs.round) || 0, currentCardIndex + 1)
+  };
+  saveGameState(finishedState);
+  closeSecretModal();
+  setPowerSheetOpen(false);
+  closeGameMenu();
+  if (navigator.vibrate) navigator.vibrate([40, 60, 90]);
+  playGameSound('win');
+  updateResultSummary(finishedState);
+  showScreen('result');
+  updateResumeBanner();
+}
+
 /** Desenha a próxima carta do stack. */
 function drawNextCard() {
   const container = document.getElementById('card-stack-container');
@@ -973,26 +1262,25 @@ function drawNextCard() {
 
   const deck = Array.isArray(gs.deck) ? gs.deck : [];
   if (currentCardIndex + 1 >= deck.length) {
-    if (navigator.vibrate) navigator.vibrate([40, 60, 90]);
-    playGameSound('win');
-    updateResultSummary(gs);
-    showScreen('result');
+    finishRound();
     return;
   }
 
   document.getElementById('btn-next-card').classList.add('hidden');
   document.getElementById('btn-skip-card').classList.add('hidden');
   powerBarVisible = false;
+  setPowerSheetOpen(false);
   updatePowerUI();
   if (activeSecret) closeSecretModal();
   setGameToast('A carta tá escolhendo… 🎴');
 
   currentCardIndex += 1;
-  const card = deck[currentCardIndex];
-  if (!card || typeof card !== 'object' || typeof card.category !== 'number' || typeof card.index !== 'number') {
+  const rawCard = deck[currentCardIndex];
+  if (!rawCard || typeof rawCard !== 'object' || typeof rawCard.category !== 'number' || typeof rawCard.index !== 'number') {
     startRound(active);
     return;
   }
+  const card = hydrateCard(rawCard);
 
   const cardEl = createCardElement(card, currentCardIndex + 1);
   container.appendChild(cardEl);
@@ -1002,11 +1290,15 @@ function drawNextCard() {
     container.removeChild(container.firstElementChild);
   }
 
+  const nextState = { ...gs, round: currentCardIndex + 1, finished: false, powerUsed: false, wagerActive: false };
+  saveGameState(nextState);
+  updateRoundCounter(nextState);
+  updateProgress(currentCardIndex + 1, deck.length);
+  renderRoundRule(nextState);
+
   const isSecret = !!card.secretRole;
   if (isSecret) {
     const target = secretTargetName(card);
-    document.getElementById('round-counter').textContent = `Rodada ${currentCardIndex + 1} de ${deck.length}`;
-    updateProgress(currentCardIndex + 1, deck.length);
     setGameToast(`🤫 Carta secreta para ${target} — toque para entregar o celular`);
   } else {
     // Revelação automática após meio segundo; o toque na carta antecipa a revelação.
@@ -1016,40 +1308,107 @@ function drawNextCard() {
     }, 550);
   }
 
-  const nextState = { ...gs, round: currentCardIndex + 1, powerUsed: false, wagerActive: false };
-  saveGameState(nextState);
-  renderRoundRule(nextState);
   updatePowerUI();
 }
 
 /** Volta para categorias e limpa a partida atual. */
 function goToCategories() {
-  const container = document.getElementById('card-stack-container');
-  if (container) container.innerHTML = '';
-  currentCardIndex = -1;
-  activeSecret = null;
-  powerBarVisible = false;
-  lastShownRuleId = null;
-  closeSecretModal();
-  document.getElementById('power-bar')?.classList.add('hidden');
-  document.getElementById('round-rule')?.classList.add('hidden');
-  saveGameState({ activeCategories: [], round: 0 });
-  document.getElementById('btn-reset-game').classList.add('hidden');
-  document.getElementById('btn-next-card').classList.add('hidden');
-  document.getElementById('btn-skip-card').classList.add('hidden');
-  updatePowerUI();
+  clearRoundUi();
+  saveGameState({ activeCategories: [], round: 0, finished: false });
   renderCategories();
   showScreen('categories');
 }
 
-/** Reinicia a partida atual, mantendo os jogadores. */
-async function resetGame() {
+/** Pede confirmação antes de abandonar uma partida em andamento. */
+async function requestExitGame() {
+  const gs = loadGameState();
+  const hasRound = currentCardIndex >= 0 || (Array.isArray(gs.activeCategories) && gs.activeCategories.length > 0);
+  if (!hasRound) {
+    goToCategories();
+    return;
+  }
   const ok = await uiConfirm(
-    'Reiniciar partida?',
-    'A partida atual será encerrada. Os jogadores cadastrados serão mantidos.',
-    { confirmText: 'Reiniciar', cancelText: 'Continuar' }
+    'Sair da partida?',
+    'O placar desta rodada será perdido. Você pode voltar quando quiser — é só continuar.',
+    { confirmText: 'Sair', cancelText: 'Continuar' }
   );
   if (ok) goToCategories();
+}
+
+function resumableGameState() {
+  const gs = loadGameState();
+  if (gs.finished) return null;
+  const active = Array.isArray(gs.activeCategories)
+    ? gs.activeCategories.filter(idx => CHALLENGES_DATA[idx])
+    : [];
+  const deck = Array.isArray(gs.deck) ? gs.deck : [];
+  const round = Number(gs.round) || 0;
+  if (!active.length || !deck.length || round < 1 || round > deck.length) return null;
+  return gs;
+}
+
+/** Retoma a partida salva (reload ou volta da tela de categorias). */
+function resumeSavedRound() {
+  const gs = resumableGameState();
+  if (!gs) return false;
+  const deck = gs.deck;
+  currentCardIndex = Number(gs.round) - 1;
+  activeSecret = null;
+  powerBarVisible = false;
+  lastShownRuleId = null;
+  closeSecretModal();
+  setPowerSheetOpen(false);
+  closeGameMenu();
+  const container = document.getElementById('card-stack-container');
+  if (container) container.innerHTML = '';
+  document.getElementById('btn-next-card')?.classList.add('hidden');
+  document.getElementById('btn-skip-card')?.classList.add('hidden');
+  document.getElementById('round-rule')?.classList.add('hidden');
+
+  const active = (gs.activeCategories || []).filter(idx => CHALLENGES_DATA[idx]);
+  document.getElementById('game-category-name').textContent = gameTitleFor(active);
+  showScreen('game');
+
+  const card = hydrateCard(deck[currentCardIndex]);
+  if (!card || typeof card.category !== 'number' || typeof card.index !== 'number') return false;
+  const cardEl = createCardElement(card, currentCardIndex + 1);
+  if (container) container.appendChild(cardEl);
+
+  updateScoreHUD(gs);
+  updateRoundCounter(gs);
+  updateProgress(currentCardIndex + 1, deck.length);
+  renderRoundRule(gs);
+
+  if (card.secretRole) {
+    setGameToast(`🤫 Carta secreta para ${secretTargetName(card)} — toque para entregar o celular`);
+    updatePowerUI();
+  } else {
+    revealCard(cardEl, { silent: true });
+  }
+  return true;
+}
+
+/** Joga de novo com as mesmas categorias e duração, sem repetir o consentimento. */
+async function playAgain() {
+  const gs = loadGameState();
+  const active = Array.isArray(gs.activeCategories)
+    ? gs.activeCategories.filter(idx => CHALLENGES_DATA[idx])
+    : [];
+  if (!active.length) {
+    goToCategories();
+    return;
+  }
+  const limit = Number.isInteger(gs.roundLimit) ? gs.roundLimit : selectedRoundLength;
+  await startGameCategories(active, { limit, skipConsent: true });
+}
+
+/** Volta para o cadastro e limpa a partida. */
+function goToRegisterFromResult() {
+  clearRoundUi();
+  saveGameState({ activeCategories: [], round: 0, finished: false });
+  renderRegistration();
+  renderCategories();
+  showScreen('register');
 }
 
 // ===== CONFIGURAÇÕES LOCAIS =====
@@ -1115,18 +1474,14 @@ function toggleAdultsSetting() {
       ? gs.activeCategories.filter(idx => CHALLENGES_DATA[idx])
       : [];
     if (active.some(idx => CHALLENGES_DATA[idx].consent)) {
-      const container = document.getElementById('card-stack-container');
-      if (container) container.innerHTML = '';
-      currentCardIndex = -1;
-      saveGameState({ activeCategories: [], round: 0 });
-      document.getElementById('btn-reset-game')?.classList.add('hidden');
-      document.getElementById('btn-next-card')?.classList.add('hidden');
-      document.getElementById('btn-skip-card')?.classList.add('hidden');
+      clearRoundUi();
+      saveGameState({ activeCategories: [], round: 0, finished: false });
       if (screenBeforeSettings === 'game') screenBeforeSettings = 'categories';
     }
   }
   renderSettings();
   renderCategories();
+  updateResumeBanner();
 }
 
 function togglePowersSetting() {
@@ -1134,6 +1489,7 @@ function togglePowersSetting() {
   const next = settings.powers === false;
   saveSettings({ ...settings, powers: next });
   renderSettings();
+  if (!next) setPowerSheetOpen(false);
   updatePowerUI();
   if (next) playGameSound('toggle');
 }
@@ -1151,6 +1507,7 @@ function openSettings() {
   const active = document.querySelector('.screen.active');
   const current = active ? active.id.replace(/^screen-/, '') : 'register';
   if (current !== 'settings') screenBeforeSettings = current;
+  closeGameMenu();
   renderSettings();
   showScreen('settings');
 }
@@ -1160,6 +1517,29 @@ function closeSettings() {
     ? screenBeforeSettings
     : 'register';
   showScreen(target);
+  if (target === 'game') updatePowerUI();
+  if (target === 'categories') updateResumeBanner();
+}
+
+function renderRoundLength() {
+  document.querySelectorAll('[data-round-length]').forEach(btn => {
+    const active = Number(btn.dataset.roundLength) === selectedRoundLength;
+    btn.classList.toggle('is-active', active);
+    btn.setAttribute('aria-pressed', String(active));
+  });
+}
+
+function setRoundLength(value) {
+  const next = Number(value);
+  if (!ROUND_LENGTH_OPTIONS.includes(next)) return;
+  selectedRoundLength = next;
+  renderRoundLength();
+  playGameSound('toggle');
+}
+
+async function finishRoundFromMenu() {
+  closeGameMenu();
+  finishRound();
 }
 
 async function savePinFromSettings() {
@@ -1246,6 +1626,31 @@ document.getElementById('btn-nav-jogadores').addEventListener('click', () => {
   showScreen('register');
 });
 
+function handleSecretKeydown(event) {
+  if (!activeSecret) return;
+  if (event.key === 'Escape') {
+    event.preventDefault();
+    if (activeSecret.revealed) hideSecretReveal();
+    else closeSecretModal();
+    return;
+  }
+  if (event.key === 'Tab') {
+    const { handoff, reveal } = secretOverlayVisible();
+    trapFocusIn(reveal || handoff, event);
+  }
+}
+
+document.addEventListener('keydown', handleSecretKeydown);
+
+document.addEventListener('keydown', event => {
+  if (event.key === 'Escape' && powerSheetOpen) {
+    event.preventDefault();
+    closePowerSheet();
+  } else if (event.key === 'Escape') {
+    closeGameMenu();
+  }
+});
+
 document.getElementById('btn-nav-settings').addEventListener('click', openSettings);
 document.getElementById('btn-settings-back').addEventListener('click', closeSettings);
 document.getElementById('btn-toggle-sounds').addEventListener('click', toggleSoundsSetting);
@@ -1259,16 +1664,31 @@ document.getElementById('btn-pin-unlock').addEventListener('click', tryUnlockPin
 document.querySelectorAll('[data-power]').forEach(btn => {
   btn.addEventListener('click', () => usePower(btn.dataset.power));
 });
+document.getElementById('btn-power-sheet').addEventListener('click', openPowerSheet);
+document.getElementById('btn-power-close').addEventListener('click', closePowerSheet);
+document.getElementById('power-sheet-backdrop').addEventListener('click', closePowerSheet);
+document.getElementById('round-rule').addEventListener('click', toggleRoundRuleOpen);
+document.getElementById('btn-game-menu').addEventListener('click', toggleGameMenu);
+document.getElementById('btn-end-round').addEventListener('click', finishRoundFromMenu);
+document.getElementById('btn-game-settings').addEventListener('click', () => {
+  closeGameMenu();
+  openSettings();
+});
+document.getElementById('btn-game-exit').addEventListener('click', requestExitGame);
+document.getElementById('btn-resume-game').addEventListener('click', () => {
+  if (!resumeSavedRound()) updateResumeBanner();
+});
+document.getElementById('btn-resume-game-register').addEventListener('click', () => {
+  if (!resumeSavedRound()) updateResumeBanner();
+});
+document.getElementById('btn-play-again').addEventListener('click', playAgain);
+document.getElementById('btn-change-categories').addEventListener('click', goToCategories);
+document.getElementById('btn-change-crew').addEventListener('click', goToRegisterFromResult);
 document.getElementById('btn-secret-show').addEventListener('click', showSecretReveal);
 document.getElementById('btn-secret-cancel').addEventListener('click', closeSecretModal);
 document.getElementById('btn-secret-complete').addEventListener('click', completeCard);
 document.getElementById('btn-secret-skip').addEventListener('click', skipCard);
-document.addEventListener('keydown', event => {
-  if (event.key === 'Escape' && activeSecret && !activeSecret.revealed) {
-    event.preventDefault();
-    closeSecretModal();
-  }
-});
+document.getElementById('btn-secret-hide').addEventListener('click', hideSecretReveal);
 
 document.getElementById('pin-unlock-input').addEventListener('keydown', event => {
   if (event.key === 'Enter') tryUnlockPin();
@@ -1292,8 +1712,9 @@ document.getElementById('btn-select-all').addEventListener('click', toggleAllCat
 document.getElementById('btn-random-category').addEventListener('click', randomCategory);
 document.getElementById('btn-next-card').addEventListener('click', completeCard);
 document.getElementById('btn-skip-card').addEventListener('click', skipCard);
-document.getElementById('btn-reset-game').addEventListener('click', resetGame);
-document.getElementById('btn-back-categories').addEventListener('click', goToCategories);
+document.querySelectorAll('[data-round-length]').forEach(btn => {
+  btn.addEventListener('click', () => setRoundLength(btn.dataset.roundLength));
+});
 
 document.getElementById('input-name').addEventListener('keydown', event => {
   if (event.key === 'Enter') document.getElementById('btn-add-player').click();
@@ -1305,22 +1726,32 @@ document.getElementById('input-name').addEventListener('keydown', event => {
 document.addEventListener('DOMContentLoaded', () => {
   cleanupLegacyRelationships();
   renderRegistration();
-  renderCategories();
+  renderRoundLength();
   renderSettings();
   updatePowerUI();
   showPinLock();
 
-  const gs = loadGameState();
-  const active = Array.isArray(gs.activeCategories)
-    ? gs.activeCategories.filter(idx => CHALLENGES_DATA[idx])
-    : [];
-  if (active.length) {
-    document.getElementById('game-category-name').textContent = gameTitleFor(active);
+  if (!resumeSavedRound()) {
+    renderCategories();
+    const gs = loadGameState();
+    const active = Array.isArray(gs.activeCategories)
+      ? gs.activeCategories.filter(idx => CHALLENGES_DATA[idx])
+      : [];
+    if (active.length) {
+      document.getElementById('game-category-name').textContent = gameTitleFor(active);
+    }
   }
+  updateResumeBanner();
 });
 
-// Persistência automática enquanto o jogo está ativo.
-setInterval(() => {
+// Persistência ao sair/minimizar a aba, só se houver rodada em andamento.
+function saveActiveRoundIfAny() {
   const gs = loadGameState();
-  if (Array.isArray(gs.activeCategories) && gs.activeCategories.length) saveGameState(gs);
-}, 5000);
+  if (Array.isArray(gs.activeCategories) && gs.activeCategories.length && !gs.finished) {
+    saveGameState(gs);
+  }
+}
+document.addEventListener('visibilitychange', () => {
+  if (document.visibilityState === 'hidden') saveActiveRoundIfAny();
+});
+window.addEventListener('pagehide', saveActiveRoundIfAny);

@@ -8,12 +8,13 @@ Jogo de cartas web para casal e amigos, em português do Brasil. É uma SPA est�
 
 ## Como jogar
 
-1. **Cadastre jogadores** (nome, gênero, orientação) — mínimo 2, máximo 10.
-2. **Escolha as categorias**: a tela é dividida em **Clássicos** e **+18**. Selecione uma, várias para montar um mix ou todas de uma vez; o botão "Surpresa!" sorteia uma categoria disponível.
-3. **Toque na carta** para revelar o desafio. **"Fiz, próxima"** dá **+1 ponto** e aumenta a sequência; **"Passo essa"** custa **-1 ponto** e zera a sequência.
-4. Ao terminar o baralho, tela de fim de jogo com placar final, feitas/passadas, melhor sequência e um título de desempenho.
+1. **Cadastre a mesa** (nome, gênero, orientação) — mínimo 2, máximo 10 pessoas.
+2. **Escolha as categorias e a duração**: a tela é dividida em **Clássicos** e **+18**. Selecione uma, várias para montar um mix ou todas de uma vez; o botão "Surpresa!" sorteia uma categoria disponível. A rodada tem **10, 20 (padrão), 30 ou todas** as cartas elegíveis.
+3. **Toque na carta** para revelar o desafio. **"✅ Fiz"** dá **+1 ⭐** e aumenta a sequência (a cada 3 seguidas ganha **+1 ⭐ de bônus**); **"🙈 Passo"** custa **-1 ⭐** e zera a sequência.
+4. A qualquer momento o menu `⋯` da mesa permite **🏁 Encerrar e ver placar** ou abrir os ajustes; `✕` sai da partida com confirmação. Ao terminar o baralho (ou encerrar), a tela de resultado mostra placar, cartas aceitas/passadas, maior sequência, título de desempenho e a prenda da mesa se o placar ficou negativo.
+5. Partida em andamento sobrevive a reload/volta para categorias: dá para **continuar de onde parou**, e "Jogar de novo" no resultado repete as mesmas categorias e duração.
 
-Tudo fica salvo no `localStorage` (`cardgame_players`, `cardgame_gamestate`, `cardgame_history`). A chave antiga de relações é removida automaticamente.
+Tudo fica salvo no `localStorage` (`cardgame_players`, `cardgame_gamestate`, `cardgame_history`). A chave antiga de relações é removida automaticamente. O deck salvo guarda só categoria/índice/pessoas — **o texto das cartas não é persistido** e é reidratado na hora do sorteio, evitando spoilers acidentais no armazenamento local.
 
 ## Conteúdo
 
@@ -34,23 +35,30 @@ As categorias e a quantidade de cartas são definidas em `cards/` e o build most
 
 ## Modos de jogo especiais
 
-- **⚡ Cartas de poder** (padrão ligado): gaste pontos do placar para **🎲 Trocar carta** (2 pts, não conta como passada), **🔥 Dobrar** (1 pt; Fiz vale +3 líquido +2, Passo perde -1 extra) ou **🛡️ Passar protegido** (2 pts; mantém a sequência). Limite de 1 poder por carta; botões desabilitados explicam o motivo.
-- **🎲 Regras da mesa** (padrão ligado): um modificador social temporário a cada bloco de 5 cartas, sorteado de forma determinística pela seed (`cards/round-modifiers.yml`). Pode ser desligado nas configurações.
-- **🤫 Cartas secretas**: cartas marcadas com `secret` no YAML mostram só “carta secreta para [nome]”; o celular é entregue para a pessoa, que lê o desafio em um overlay privado com poderes, regra da mesa e ações de Fiz/Passo. O texto não é inserido no card público.
+- **🃏 Cartas na manga** (padrão ligado): gaste ⭐ do placar para **🎲 Trocar carta** (−2 ⭐, não conta como passada), **🔥 Dobrar aposta** (−1 ⭐; se fizer rende +2 ⭐ no total, se passar perde −1 ⭐ extra) ou **🛡️ Passar protegido** (−2 ⭐; **não** conta como passada e mantém a sequência). Limite de 1 coringa por carta; ficam numa bottom sheet aberta pelo botão 🃏 da dock, com custo, saldo e motivo visível quando indisponível.
+- **🎲 Regras da mesa** (padrão ligado): um modificador social temporário a cada bloco de 5 cartas, sorteado de forma determinística pela seed (`cards/round-modifiers.yml`). Fica num chip recolhível no HUD; toque para ler a descrição. Pode ser desligado nas configurações.
+- **🤫 Cartas secretas**: cartas marcadas com `secret` no YAML mostram só “carta secreta para [nome]”; o celular é entregue para a pessoa, que lê o desafio em um overlay privado com poderes, regra da mesa e ações de Fiz/Passo. O texto não é inserido no card público; “Esconder e voltar”/Esc limpam o texto do DOM, o foco fica preso no diálogo e o fundo fica inerte.
 - **Prenda da mesa**: se o placar final ficar negativo, a tela de resultado sorteia uma prenda coletiva leve.
+- **Imersão**: nenhuma carta começa com tag de sistema (ex.: `[1 jogador]`); o build rejeita esse padrão. A interface de jogo evita metadados técnicos (“DESAFIO 1”, “1/430”, “pts”) e usa linguagem de mesa (estrelas ⭐, “mesa toda”, “Carta 1 de 20”).
+
+## Layout de mesa no celular
+
+- A tela de jogo é uma **mesa em tela cheia (`100dvh`, sem scroll de página)**: barra superior própria (sair, categoria, menu), HUD compacto (⭐, 🔥, regra da mesa recolhível), carta dimensionada pela altura disponível, progresso enxuto e **dock fixa no rodapé** com 🃏, Passo e Fiz na zona do polegar (respeitando `safe-area-inset-bottom`).
+- A barra global (Mesa · Config) só aparece fora da partida e cabe em uma linha no celular.
+- Resultado mantém “Jogar de novo” (mesmas categorias/duração), “Trocar categorias” e “Trocar a galera”.
 
 ## Configurações locais (`⚙️ Config`)
 
 - **Efeitos sonoros**: liga/desliga bipes sintetizados via WebAudio (sem arquivos externos); padrão ligado.
 - **Desafios adultos**: liga/desliga os decks +18; quando desligado, as categorias adultas somem da seleção e não podem ser iniciadas.
-- **Cartas de poder** e **Regras da mesa**: liga/desliga individualmente os modos acima.
+- **Cartas na manga** e **Regras da mesa**: liga/desliga individualmente os modos acima.
 - **PIN para abrir o app**: PIN local de 4 a 6 dígitos, salvo com hash simples no `localStorage`; ao reabrir/recarregar o app, a tela de bloqueio pede o PIN. É proteção simples local (não criptografia forte); para remover sem lembrar, limpe os dados do site no navegador.
 - Tudo fica salvo em `cardgame_settings`, só neste aparelho.
 
 ## PWA (instalável no celular)
 
 - `manifest.webmanifest` com `display: standalone`, `start_url: ./`, ícones PNG 192×192, 512×512 e maskable 512×512.
-- `sw.js` com precache versionado do app shell e funcionamento offline; a versão de cache muda a cada build.
+- `sw.js` com precache versionado do app shell (incluindo as fontes `.woff2` locais) e funcionamento offline; a versão de cache muda a cada build.
 - `js/pwa.js` registra o service worker e mostra o botão **📲 Instalar na tela inicial** no rodapé da tela inicial quando o navegador dispara `beforeinstallprompt` (Android/Chrome/Edge); é apenas um atalho do site (não baixa APK nem vem de loja de apps) e dá acesso sem internet após a primeira visita. No iOS use Compartilhar → Adicionar à Tela de Início.
 - O `index.html` inclui `manifest`, `apple-touch-icon`, metas `apple-mobile-web-app-*` e `mobile-web-app-capable`.
 - O registro do service worker e instalação exigem **HTTPS** (GitHub Pages) ou `localhost`; em `http://192.168...` na LAN o celular não habilita instalação/offline.
@@ -67,7 +75,7 @@ Cada partida/mix cria uma seed com o **timestamp atual (`Date.now()`)**, embaral
 
 ## Design
 
-Tema pixel art claro "Doce Ameixa" — fundo `#FFF7F2`, superfície `#FFFDFB`, contorno `#5B4A63`, rosa `#F4A6B8`, azul `#A7C7E7`, verde `#A9C484`, tinta `#3A2E3A`. Sombras duras, cantos retos, scanlines discretas, fontes Press Start 2P (títulos) e Atkinson Hyperlegible (texto) carregadas do Google Fonts (sem conexão, usa fallback do sistema — o jogo continua funcionando). Layout adaptativo: 2 colunas no celular, 3 no tablet e 4 no desktop. Respeita `prefers-reduced-motion` e permite zoom. Referências em [`docs/ux-references.md`](docs/ux-references.md).
+Tema pixel art claro "Doce Ameixa" — fundo `#FFF7F2`, superfície `#FFFDFB`, contorno `#5B4A63`, rosa `#F4A6B8`, azul `#A7C7E7`, verde `#A9C484`, tinta `#3A2E3A`. Sombras duras, cantos retos, scanlines discretas, fontes **Press Start 2P** (títulos) e **Atkinson Hyperlegible** (texto) **hospedadas localmente** em `assets/fonts/` e precached no service worker — offline mantém a tipografia e não há requisição ao Google Fonts. Layout adaptativo: 2 colunas no celular, 3 no tablet e 4 no desktop, além do shell dedicado da mesa. Respeita `prefers-reduced-motion` e permite zoom. Referências em [`docs/ux-references.md`](docs/ux-references.md).
 
 ## Arquivos
 
@@ -84,6 +92,7 @@ Tema pixel art claro "Doce Ameixa" — fundo `#FFF7F2`, superfície `#FFFDFB`, c
 | `manifest.webmanifest` | Manifesto do app instalável e ícones |
 | `sw.js` | Service worker com precache/offline (versão injetada no build) |
 | `icons/` | Ícones PNG 192/512, maskable e apple-touch-icon |
+| `assets/fonts/` | Fontes `.woff2` locais (Atkinson Hyperlegible e Press Start 2P) precached no PWA |
 | `cards/categories.yml` | Metadados/ordem das 9 categorias |
 | `cards/round-modifiers.yml` | Modificadores sociais temporários (Regra da mesa) |
 | `cards/**/*.yml` | Uma carta por arquivo no formato `id`, `text`, `minPlayers`, `contact` (+ `roles`/`secret` opcionais) |
@@ -101,7 +110,7 @@ bun run check        # build + todos os testes
 ```
 
 - `tests/unit.test.ts`: matriz de atração, cada tipo de regra de contato, validação de todos os YAMLs e do arquivo gerado.
-- `tests/integration.test.ts`: app real em `happy-dom` (cadastro, filtro por orientação, modal de consentimento, deck sem par viciado, placar +1/-1, temas, substituição de gênero, configurações de sons/adultos, bloqueio/remoção de PIN, poderes, regras da mesa e fluxo de carta secreta).
+- `tests/integration.test.ts`: app real em `happy-dom` (cadastro, filtro por orientação, modal de consentimento, deck sem par viciado e sem spoilers no storage, placar +1/-1 com bônus de sequência, temas, substituição de gênero, configurações de sons/adultos, bloqueio/remoção de PIN, coringas com bottom sheet, regras da mesa, carta secreta com esconder/Esc/foco, duração de rodada, encerrar cedo, jogar de novo e retomada).
 - `tests/pwa.test.ts`: valida manifest, ícones PNG/tamanhos, metas mobile, service worker versionado/precache e registro do PWA.
 - `tests/exhaustive-*.test.ts`: gera todas as composições de 2 a 10 jogadores para os perfis de gênero/orientação e valida cada assinatura de carta em todas elas (dividido em arquivos paralelos por tamanho de equipe); também testa cada carta com atribuição válida e texto 100% substituído.
 

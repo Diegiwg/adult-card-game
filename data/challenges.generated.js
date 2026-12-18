@@ -2988,7 +2988,7 @@ window.challenges = [
       },
       {
         "id": "picantes-066",
-        "text": "[1 jogador] {p1}, feche os olhos e pense em um elogio que adoraria ouvir hoje. Guarde essa frase: ela pode voltar na rodada de confissões.",
+        "text": "{p1}, feche os olhos e pense em um elogio que adoraria ouvir hoje. Guarde essa frase: ela pode voltar na rodada de confissões.",
         "requires": {
           "minPlayers": 2,
           "contact": []
@@ -2996,7 +2996,7 @@ window.challenges = [
       },
       {
         "id": "picantes-067",
-        "text": "[1 jogador] {p1}, diga em voz alta qual temperatura combina com você agora: suave, brincalhão, quente ou ousado. Você pode mudar de ideia quando quiser.",
+        "text": "{p1}, diga em voz alta qual temperatura combina com você agora: suave, brincalhão, quente ou ousado. Você pode mudar de ideia quando quiser.",
         "requires": {
           "minPlayers": 2,
           "contact": []
@@ -3004,7 +3004,7 @@ window.challenges = [
       },
       {
         "id": "picantes-068",
-        "text": "[1 jogador] {p1}, escreva sem assinar um desejo pequeno que nunca disse em voz alta. Dobre o papel e guarde: ninguém lê sem o seu ok.",
+        "text": "{p1}, escreva sem assinar um desejo pequeno que nunca disse em voz alta. Dobre o papel e guarde: ninguém lê sem o seu ok.",
         "requires": {
           "minPlayers": 2,
           "contact": []
@@ -3012,7 +3012,7 @@ window.challenges = [
       },
       {
         "id": "picantes-069",
-        "text": "[1 jogador] {p1}, conte até dez em silêncio e diga uma coisa que te deixa confortável quando a noite esquenta. Se não quiser responder, diga apenas 'passo'.",
+        "text": "{p1}, conte até dez em silêncio e diga uma coisa que te deixa confortável quando a noite esquenta. Se não quiser responder, diga apenas 'passo'.",
         "requires": {
           "minPlayers": 2,
           "contact": []
@@ -3020,7 +3020,7 @@ window.challenges = [
       },
       {
         "id": "picantes-070",
-        "text": "[1 jogador] {p1}, pense em um limite que quer respeitado nesta rodada e escreva uma palavra para ele. Mantenha a palavra à sua frente e troque-a se mudar de ideia.",
+        "text": "{p1}, pense em um limite que quer respeitado nesta rodada e escreva uma palavra para ele. Mantenha a palavra à sua frente e troque-a se mudar de ideia.",
         "requires": {
           "minPlayers": 2,
           "contact": []
@@ -3028,7 +3028,7 @@ window.challenges = [
       },
       {
         "id": "picantes-071",
-        "text": "[1 jogador] {p1}, lembre-se de um beijo que te deu arrepio, sem nome nem detalhes. Descreva-o em uma única palavra e diga essa palavra em voz alta.",
+        "text": "{p1}, lembre-se de um beijo que te deu arrepio, sem nome nem detalhes. Descreva-o em uma única palavra e diga essa palavra em voz alta.",
         "requires": {
           "minPlayers": 2,
           "contact": []
@@ -3036,7 +3036,7 @@ window.challenges = [
       },
       {
         "id": "picantes-072",
-        "text": "[2 jogadores] Escolha quem beija quem: {p1} aponta para si ou para {p2} para dar o primeiro beijo. Quem for escolhido só age se a outra pessoa confirmar com um sim na hora.",
+        "text": "Escolha quem beija quem: {p1} aponta para si ou para {p2} para dar o primeiro beijo. Quem for escolhido só age se a outra pessoa confirmar com um sim na hora.",
         "requires": {
           "minPlayers": 2,
           "contact": [
@@ -3049,7 +3049,7 @@ window.challenges = [
       },
       {
         "id": "picantes-073",
-        "text": "[2 jogadores] {p1} pede a {p2} um gesto pequeno: um toque no ombro, o cabelo ajeitado ou um abraço. {p2} pode aceitar, pular ou sugerir outro gesto — nada acontece sem o sim explícito.",
+        "text": "{p1} pede a {p2} um gesto pequeno: um toque no ombro, o cabelo ajeitado ou um abraço. {p2} pode aceitar, pular ou sugerir outro gesto — nada acontece sem o sim explícito.",
         "requires": {
           "minPlayers": 2,
           "contact": [
@@ -3062,7 +3062,7 @@ window.challenges = [
       },
       {
         "id": "picantes-074",
-        "text": "[2 jogadores] Carta de confissão: {p1} e {p2} escrevem cada um uma frase que nunca disseram ao outro. Dobram, trocam e leem só quando os dois estiverem prontos; ninguém é obrigado a ler em voz alta.",
+        "text": "Carta de confissão: {p1} e {p2} escrevem cada um uma frase que nunca disseram ao outro. Dobram, trocam e leem só quando os dois estiverem prontos; ninguém é obrigado a ler em voz alta.",
         "requires": {
           "minPlayers": 2,
           "contact": []
@@ -3070,7 +3070,7 @@ window.challenges = [
       },
       {
         "id": "picantes-075",
-        "text": "[2 jogadores] Troca consentida: {p1} e {p2} oferecem cada um uma peça que topam emprestar por 30 segundos (um chapéu, um cachecol, uma jaqueta). Se alguém disser não, tentem outro acessório — ou não troquem.",
+        "text": "Troca consentida: {p1} e {p2} oferecem cada um uma peça que topam emprestar por 30 segundos (um chapéu, um cachecol, uma jaqueta). Se alguém disser não, tentem outro acessório — ou não troquem.",
         "requires": {
           "minPlayers": 2,
           "contact": []
@@ -3078,7 +3078,7 @@ window.challenges = [
       },
       {
         "id": "picantes-076",
-        "text": "[2 jogadores] {p1} pergunta a {p2}: 'O que eu faço que te faz querer se aproximar?'. {p2} responde com uma palavra só.",
+        "text": "{p1} pergunta a {p2}: 'O que eu faço que te faz querer se aproximar?'. {p2} responde com uma palavra só.",
         "requires": {
           "minPlayers": 2,
           "contact": []
@@ -3086,7 +3086,7 @@ window.challenges = [
       },
       {
         "id": "picantes-077",
-        "text": "[2 jogadores] {p1} e {p2} se olham nos olhos em silêncio por dez segundos. Quem rir primeiro escolhe o próximo tema, mas ninguém ganha nem perde pontos.",
+        "text": "{p1} e {p2} se olham nos olhos em silêncio por dez segundos. Quem rir primeiro escolhe o próximo tema, mas ninguém ganha nem perde pontos.",
         "requires": {
           "minPlayers": 2,
           "contact": []
@@ -3094,7 +3094,7 @@ window.challenges = [
       },
       {
         "id": "picantes-078",
-        "text": "[2 jogadores] Escolha quem beija quem, versão secreta: {p1} e {p2} escrevem num papel o nome de quem gostariam de beijar. Os papéis só aparecem se os dois escolherem um ao outro; se não, ninguém fica sabendo.",
+        "text": "Escolha quem beija quem, versão secreta: {p1} e {p2} escrevem num papel o nome de quem gostariam de beijar. Os papéis só aparecem se os dois escolherem um ao outro; se não, ninguém fica sabendo.",
         "requires": {
           "minPlayers": 2,
           "contact": []
@@ -3102,7 +3102,7 @@ window.challenges = [
       },
       {
         "id": "picantes-079",
-        "text": "[2 jogadores] {p1} pede a {p2} um 'sim de teste': {p2} pode responder sim, não, talvez ou 'preciso de mais info'. {p1} agradece qualquer resposta e segue em frente.",
+        "text": "{p1} pede a {p2} um 'sim de teste': {p2} pode responder sim, não, talvez ou 'preciso de mais info'. {p1} agradece qualquer resposta e segue em frente.",
         "requires": {
           "minPlayers": 2,
           "contact": []
@@ -3110,7 +3110,7 @@ window.challenges = [
       },
       {
         "id": "picantes-080",
-        "text": "[2 jogadores] {p2} escolhe um elogio para {p1} e entrega com um toque consentido — mão, ombro ou rosto, a critério de {p1}. Se {p1} preferir, o elogio fica só nas palavras.",
+        "text": "{p2} escolhe um elogio para {p1} e entrega com um toque consentido — mão, ombro ou rosto, a critério de {p1}. Se {p1} preferir, o elogio fica só nas palavras.",
         "requires": {
           "minPlayers": 2,
           "contact": [
@@ -3123,7 +3123,7 @@ window.challenges = [
       },
       {
         "id": "picantes-081",
-        "text": "[3 jogadores] Escolha quem beija quem: {p1}, {p2} e {p3} escrevem cada um o nome de uma pessoa do grupo. Só se revela o par que se escolheu mutuamente; os outros votos ficam em segredo.",
+        "text": "Escolha quem beija quem: {p1}, {p2} e {p3} escrevem cada um o nome de uma pessoa do grupo. Só se revela o par que se escolheu mutuamente; os outros votos ficam em segredo.",
         "requires": {
           "minPlayers": 3,
           "contact": [
@@ -3148,7 +3148,7 @@ window.challenges = [
       },
       {
         "id": "picantes-082",
-        "text": "[3 jogadores] {p1} e {p2} decidem juntos um gesto carinhoso curto para {p3}. {p3} dá o veredito: aceita, pula ou pede uma versão mais leve.",
+        "text": "{p1} e {p2} decidem juntos um gesto carinhoso curto para {p3}. {p3} dá o veredito: aceita, pula ou pede uma versão mais leve.",
         "requires": {
           "minPlayers": 3,
           "contact": [
@@ -3165,7 +3165,7 @@ window.challenges = [
       },
       {
         "id": "picantes-083",
-        "text": "[3 jogadores] Carta de confissão: {p1}, {p2} e {p3} escrevem cada um uma frase anônima sobre o que admiram no grupo. As folhas são embaralhadas e a leitura é voluntária — se ninguém quiser ler, ninguém lê.",
+        "text": "Carta de confissão: {p1}, {p2} e {p3} escrevem cada um uma frase anônima sobre o que admiram no grupo. As folhas são embaralhadas e a leitura é voluntária — se ninguém quiser ler, ninguém lê.",
         "requires": {
           "minPlayers": 3,
           "contact": []
@@ -3173,7 +3173,7 @@ window.challenges = [
       },
       {
         "id": "picantes-084",
-        "text": "[3 jogadores] Troca consentida: {p1}, {p2} e {p3} oferecem cada um um acessório (chapéu, cachecol, óculos) para circular. A peça só passa adiante se quem a oferece e quem a recebe disserem sim; caso contrário, fica parada.",
+        "text": "Troca consentida: {p1}, {p2} e {p3} oferecem cada um um acessório (chapéu, cachecol, óculos) para circular. A peça só passa adiante se quem a oferece e quem a recebe disserem sim; caso contrário, fica parada.",
         "requires": {
           "minPlayers": 3,
           "contact": []
@@ -3181,7 +3181,7 @@ window.challenges = [
       },
       {
         "id": "picantes-085",
-        "text": "[3 jogadores] {p1} conta a {p2} e a {p3} uma qualidade que ganhou com o tempo. Cada um responde com uma palavra.",
+        "text": "{p1} conta a {p2} e a {p3} uma qualidade que ganhou com o tempo. Cada um responde com uma palavra.",
         "requires": {
           "minPlayers": 3,
           "contact": []
@@ -3189,7 +3189,7 @@ window.challenges = [
       },
       {
         "id": "picantes-086",
-        "text": "[3 jogadores] Votação do grupo: {p1}, {p2} e {p3} votam em segredo em quem tem o melhor sorriso. Só o resultado unânime é anunciado; se não houver maioria, os votos continuam anônimos.",
+        "text": "Votação do grupo: {p1}, {p2} e {p3} votam em segredo em quem tem o melhor sorriso. Só o resultado unânime é anunciado; se não houver maioria, os votos continuam anônimos.",
         "requires": {
           "minPlayers": 3,
           "contact": []
@@ -3197,7 +3197,7 @@ window.challenges = [
       },
       {
         "id": "picantes-087",
-        "text": "[N jogadores] Votação do grupo: {todos} votam em segredo na pergunta 'Quem daqui sabe ouvir sem interromper?'. O nome só é anunciado se receber maioria; se não, o voto permanece anônimo.",
+        "text": "Votação do grupo: {todos} votam em segredo na pergunta 'Quem daqui sabe ouvir sem interromper?'. O nome só é anunciado se receber maioria; se não, o voto permanece anônimo.",
         "requires": {
           "minPlayers": 2,
           "contact": []
@@ -3205,7 +3205,7 @@ window.challenges = [
       },
       {
         "id": "picantes-088",
-        "text": "[N jogadores] Escolha quem beija quem: {todos} escrevem um nome do grupo e depositam na caixa. Os papéis só são abertos se formarem um par recíproco, e mesmo assim o beijo depende do sim das duas pessoas envolvidas, na hora.",
+        "text": "Escolha quem beija quem: {todos} escrevem um nome do grupo e depositam na caixa. Os papéis só são abertos se formarem um par recíproco, e mesmo assim o beijo depende do sim das duas pessoas envolvidas, na hora.",
         "requires": {
           "minPlayers": 2,
           "contact": "spread"
@@ -3213,7 +3213,7 @@ window.challenges = [
       },
       {
         "id": "picantes-089",
-        "text": "[N jogadores] Troca consentida em cadeia: cada pessoa de {todos} oferece um acessório. Ele anda para a pessoa à direita só se quem oferece e quem recebe disserem sim; quem não quiser, passa a vez.",
+        "text": "Troca consentida em cadeia: cada pessoa de {todos} oferece um acessório. Ele anda para a pessoa à direita só se quem oferece e quem recebe disserem sim; quem não quiser, passa a vez.",
         "requires": {
           "minPlayers": 2,
           "contact": []
@@ -3221,7 +3221,7 @@ window.challenges = [
       },
       {
         "id": "picantes-090",
-        "text": "[N jogadores] Carta de confissão coletiva: {todos} escrevem uma frase curta, sem assinar, sobre algo que gostariam que o grupo soubesse. As folhas são embaralhadas e a leitura é voluntária — ninguém lê o que não quer.",
+        "text": "Carta de confissão coletiva: {todos} escrevem uma frase curta, sem assinar, sobre algo que gostariam que o grupo soubesse. As folhas são embaralhadas e a leitura é voluntária — ninguém lê o que não quer.",
         "requires": {
           "minPlayers": 2,
           "contact": []
@@ -3229,7 +3229,7 @@ window.challenges = [
       },
       {
         "id": "picantes-091",
-        "text": "[N jogadores] Votação do grupo: {todos} escolhem por maioria a temperatura da próxima rodada: suave, brincalhão, quente ou ousado. Quem votou na minoria pode pedir uma versão mais leve, sem precisar explicar.",
+        "text": "Votação do grupo: {todos} escolhem por maioria a temperatura da próxima rodada: suave, brincalhão, quente ou ousado. Quem votou na minoria pode pedir uma versão mais leve, sem precisar explicar.",
         "requires": {
           "minPlayers": 2,
           "contact": []
@@ -3237,7 +3237,7 @@ window.challenges = [
       },
       {
         "id": "picantes-092",
-        "text": "[N jogadores] O anel do elogio: {todos} em círculo dizem uma coisa boa sobre a pessoa à direita e podem terminar com um toque de mão ou um abraço, só se a outra pessoa confirmar na hora.",
+        "text": "O anel do elogio: {todos} em círculo dizem uma coisa boa sobre a pessoa à direita e podem terminar com um toque de mão ou um abraço, só se a outra pessoa confirmar na hora.",
         "requires": {
           "minPlayers": 2,
           "contact": []
@@ -3245,7 +3245,7 @@ window.challenges = [
       },
       {
         "id": "picantes-093",
-        "text": "[N jogadores] {todos} escrevem num papel um limite que querem respeitado esta noite. Os papéis vão ao centro sem assinatura; o grupo lê em voz alta e confirma: 'respeitamos, sem perguntas'.",
+        "text": "{todos} escrevem num papel um limite que querem respeitado esta noite. Os papéis vão ao centro sem assinatura; o grupo lê em voz alta e confirma: 'respeitamos, sem perguntas'.",
         "requires": {
           "minPlayers": 2,
           "contact": []
@@ -3253,7 +3253,7 @@ window.challenges = [
       },
       {
         "id": "picantes-094",
-        "text": "[N jogadores] Votação do grupo: {todos} votam em qual gesto pequeno deve virar tradição da noite. O gesto vencedor entra em cena, mas ninguém é obrigado a participar e a tradição pode mudar quando quiser.",
+        "text": "Votação do grupo: {todos} votam em qual gesto pequeno deve virar tradição da noite. O gesto vencedor entra em cena, mas ninguém é obrigado a participar e a tradição pode mudar quando quiser.",
         "requires": {
           "minPlayers": 2,
           "contact": []
@@ -3261,7 +3261,7 @@ window.challenges = [
       },
       {
         "id": "picantes-095",
-        "text": "[N jogadores] Rodada coreografada: {todos} em círculo podem dar um beijo rápido na mão de quem estiver ao lado se as duas pessoas envolvidas concordarem.",
+        "text": "Rodada coreografada: {todos} em círculo podem dar um beijo rápido na mão de quem estiver ao lado se as duas pessoas envolvidas concordarem.",
         "requires": {
           "minPlayers": 2,
           "contact": "ring"
@@ -3504,7 +3504,7 @@ window.challenges = [
       },
       {
         "id": "picantes-116",
-        "text": "[1 jogador] {p1}, diga em voz alta uma palavra que deixa a noite mais picante para você e explique em uma frase só se quiser.",
+        "text": "{p1}, diga em voz alta uma palavra que deixa a noite mais picante para você e explique em uma frase só se quiser.",
         "requires": {
           "minPlayers": 2,
           "contact": []
@@ -3512,7 +3512,7 @@ window.challenges = [
       },
       {
         "id": "picantes-117",
-        "text": "[1 jogador] {p1}, escolha uma música que desperta seu lado mais ousado e dance 15 segundos como se ninguém estivesse olhando — ou como se todos estivessem.",
+        "text": "{p1}, escolha uma música que desperta seu lado mais ousado e dance 15 segundos como se ninguém estivesse olhando — ou como se todos estivessem.",
         "requires": {
           "minPlayers": 2,
           "contact": []
@@ -3520,7 +3520,7 @@ window.challenges = [
       },
       {
         "id": "picantes-118",
-        "text": "[1 jogador] {p1}, faça uma pose de estrela de cinema e diga uma frase sedutora para o grupo; quem quiser pode dar nota de 0 a 10.",
+        "text": "{p1}, faça uma pose de estrela de cinema e diga uma frase sedutora para o grupo; quem quiser pode dar nota de 0 a 10.",
         "requires": {
           "minPlayers": 2,
           "contact": []
@@ -3528,7 +3528,7 @@ window.challenges = [
       },
       {
         "id": "picantes-119",
-        "text": "[1 jogador] {p1}, confesse uma 'quase' que aconteceu na sua vida amorosa, sem nomes, e pare por aí se achar melhor.",
+        "text": "{p1}, confesse uma 'quase' que aconteceu na sua vida amorosa, sem nomes, e pare por aí se achar melhor.",
         "requires": {
           "minPlayers": 2,
           "contact": [],
@@ -3537,7 +3537,7 @@ window.challenges = [
       },
       {
         "id": "picantes-120",
-        "text": "[1 jogador] {p1}, escreva num papel uma fantasia leve que gostaria de realizar e dobre; só mostre a quem você quiser, quando quiser.",
+        "text": "{p1}, escreva num papel uma fantasia leve que gostaria de realizar e dobre; só mostre a quem você quiser, quando quiser.",
         "requires": {
           "minPlayers": 2,
           "contact": []
@@ -3545,7 +3545,7 @@ window.challenges = [
       },
       {
         "id": "picantes-121",
-        "text": "[3 jogadores] {p1}, {p2} e {p3} escolhem cada um uma pessoa do trio para elogiar com uma frase ousada; quem receber o elogio responde 'gostei', 'quase' ou 'passo'.",
+        "text": "{p1}, {p2} e {p3} escolhem cada um uma pessoa do trio para elogiar com uma frase ousada; quem receber o elogio responde 'gostei', 'quase' ou 'passo'.",
         "requires": {
           "minPlayers": 3,
           "contact": []
@@ -3553,7 +3553,7 @@ window.challenges = [
       },
       {
         "id": "picantes-122",
-        "text": "[3 jogadores] {p1} e {p2} trocam um olhar de 10 segundos enquanto {p3} narra como locutor de filme picante; vale rir e recomeçar.",
+        "text": "{p1} e {p2} trocam um olhar de 10 segundos enquanto {p3} narra como locutor de filme picante; vale rir e recomeçar.",
         "requires": {
           "minPlayers": 3,
           "contact": []
@@ -3561,7 +3561,7 @@ window.challenges = [
       },
       {
         "id": "picantes-123",
-        "text": "[3 jogadores] {p1} faz uma dança de 15 segundos para {p2}, e {p3} escolhe a música; {p2} dá uma nota e um conselho cinematográfico.",
+        "text": "{p1} faz uma dança de 15 segundos para {p2}, e {p3} escolhe a música; {p2} dá uma nota e um conselho cinematográfico.",
         "requires": {
           "minPlayers": 3,
           "contact": [
@@ -3574,7 +3574,7 @@ window.challenges = [
       },
       {
         "id": "picantes-124",
-        "text": "[3 jogadores] {p1} sussurra uma palavra picante para {p2}; {p2} tenta fazer {p3} adivinhar com mímica, sem falar.",
+        "text": "{p1} sussurra uma palavra picante para {p2}; {p2} tenta fazer {p3} adivinhar com mímica, sem falar.",
         "requires": {
           "minPlayers": 3,
           "contact": [
@@ -3587,7 +3587,7 @@ window.challenges = [
       },
       {
         "id": "picantes-125",
-        "text": "[3 jogadores] {p1} escolhe entre {p2} e {p3} para um brinde de olhares de 10 segundos; quem for escolhido pode aceitar ou mandar um beijo no ar.",
+        "text": "{p1} escolhe entre {p2} e {p3} para um brinde de olhares de 10 segundos; quem for escolhido pode aceitar ou mandar um beijo no ar.",
         "requires": {
           "minPlayers": 3,
           "contact": []
@@ -3595,7 +3595,7 @@ window.challenges = [
       },
       {
         "id": "picantes-126",
-        "text": "[3 jogadores] {p1} dá um elogio picante a {p2}, {p2} a {p3} e {p3} a {p1}; vale usar metáfora, mas é proibido repetir a mesma palavra.",
+        "text": "{p1} dá um elogio picante a {p2}, {p2} a {p3} e {p3} a {p1}; vale usar metáfora, mas é proibido repetir a mesma palavra.",
         "requires": {
           "minPlayers": 3,
           "contact": []
@@ -3603,7 +3603,7 @@ window.challenges = [
       },
       {
         "id": "picantes-127",
-        "text": "[3 jogadores] {p1} passa 10 segundos sussurrando uma confissão leve para {p2}, enquanto {p3} tenta adivinhar o tema pelo sorriso dos dois.",
+        "text": "{p1} passa 10 segundos sussurrando uma confissão leve para {p2}, enquanto {p3} tenta adivinhar o tema pelo sorriso dos dois.",
         "requires": {
           "minPlayers": 3,
           "contact": [
@@ -3616,7 +3616,7 @@ window.challenges = [
       },
       {
         "id": "picantes-128",
-        "text": "[3 jogadores] {p1}, {p2} e {p3} votam em quem tem o olhar mais sedutor do trio; o eleito escolhe um elogio para levar da rodada.",
+        "text": "{p1}, {p2} e {p3} votam em quem tem o olhar mais sedutor do trio; o eleito escolhe um elogio para levar da rodada.",
         "requires": {
           "minPlayers": 3,
           "contact": []
@@ -3624,7 +3624,7 @@ window.challenges = [
       },
       {
         "id": "picantes-129",
-        "text": "[3 jogadores] {p1} faz uma massagem de 20 segundos nos ombros de {p2}; {p3} escolhe uma frase de spa e narra em tom de comercial.",
+        "text": "{p1} faz uma massagem de 20 segundos nos ombros de {p2}; {p3} escolhe uma frase de spa e narra em tom de comercial.",
         "requires": {
           "minPlayers": 3,
           "contact": [
@@ -3658,7 +3658,7 @@ window.challenges = [
       },
       {
         "id": "picantes-131",
-        "text": "[4 jogadores] {p1} e {p2} dançam 20 segundos com a testa encostada, se os dois toparem, enquanto {p3} e {p4} sussurram a trilha sonora.",
+        "text": "{p1} e {p2} dançam 20 segundos com a testa encostada, se os dois toparem, enquanto {p3} e {p4} sussurram a trilha sonora.",
         "requires": {
           "minPlayers": 4,
           "contact": [
@@ -3671,7 +3671,7 @@ window.challenges = [
       },
       {
         "id": "picantes-132",
-        "text": "[4 jogadores] Em duplas, {p1} com {p2} e {p3} com {p4} disputam quem faz a pose mais sedutora em 10 segundos; o grupo vota por aplauso.",
+        "text": "Em duplas, {p1} com {p2} e {p3} com {p4} disputam quem faz a pose mais sedutora em 10 segundos; o grupo vota por aplauso.",
         "requires": {
           "minPlayers": 4,
           "contact": [
@@ -3688,7 +3688,7 @@ window.challenges = [
       },
       {
         "id": "picantes-133",
-        "text": "[4 jogadores] {p1} escolhe um elogio picante para {p2}; {p3} faz outro para {p4}; depois cada um diz se prefere manter o elogio em segredo ou revelar.",
+        "text": "{p1} escolhe um elogio picante para {p2}; {p3} faz outro para {p4}; depois cada um diz se prefere manter o elogio em segredo ou revelar.",
         "requires": {
           "minPlayers": 4,
           "contact": []
@@ -3696,7 +3696,7 @@ window.challenges = [
       },
       {
         "id": "picantes-134",
-        "text": "[4 jogadores] {p1}, {p2}, {p3} e {p4} escrevem num papel uma palavra que define um flerte perfeito; {p4} sorteia as palavras e todos tentam formar uma frase juntos.",
+        "text": "{p1}, {p2}, {p3} e {p4} escrevem num papel uma palavra que define um flerte perfeito; {p4} sorteia as palavras e todos tentam formar uma frase juntos.",
         "requires": {
           "minPlayers": 4,
           "contact": []
@@ -3704,7 +3704,7 @@ window.challenges = [
       },
       {
         "id": "picantes-135",
-        "text": "[4 jogadores] {p1} e {p3} conversam de olhos fechados por 15 segundos enquanto {p2} e {p4} escolhem uma música e observam em silêncio.",
+        "text": "{p1} e {p3} conversam de olhos fechados por 15 segundos enquanto {p2} e {p4} escolhem uma música e observam em silêncio.",
         "requires": {
           "minPlayers": 4,
           "contact": []
@@ -3712,7 +3712,7 @@ window.challenges = [
       },
       {
         "id": "picantes-136",
-        "text": "[4 jogadores] {p1} faz uma pergunta ousada para {p2}; {p2} passa a pergunta para {p3}; {p3} passa para {p4}; quem quiser pode simplesmente dizer 'passo'.",
+        "text": "{p1} faz uma pergunta ousada para {p2}; {p2} passa a pergunta para {p3}; {p3} passa para {p4}; quem quiser pode simplesmente dizer 'passo'.",
         "requires": {
           "minPlayers": 4,
           "contact": []
@@ -3720,7 +3720,7 @@ window.challenges = [
       },
       {
         "id": "picantes-137",
-        "text": "[4 jogadores] {p1} e {p2} propõem um gesto carinhoso para {p3} e {p4}, e os dois escolhem entre aceitar ou criar outro gesto juntos.",
+        "text": "{p1} e {p2} propõem um gesto carinhoso para {p3} e {p4}, e os dois escolhem entre aceitar ou criar outro gesto juntos.",
         "requires": {
           "minPlayers": 4,
           "contact": [
@@ -3753,7 +3753,7 @@ window.challenges = [
       },
       {
         "id": "picantes-138",
-        "text": "[4 jogadores] {p1} comanda um desfile de 10 segundos com {p2}, {p3} e {p4}; cada um faz uma pose diferente e congela até o aplauso.",
+        "text": "{p1} comanda um desfile de 10 segundos com {p2}, {p3} e {p4}; cada um faz uma pose diferente e congela até o aplauso.",
         "requires": {
           "minPlayers": 4,
           "contact": []
@@ -3761,7 +3761,7 @@ window.challenges = [
       },
       {
         "id": "picantes-139",
-        "text": "[4 jogadores] {p1} sussurra para {p2} algo que faria alguém corar; {p2} repassa a frase para {p3}, que repassa para {p4}, e {p4} decide se conta em voz alta.",
+        "text": "{p1} sussurra para {p2} algo que faria alguém corar; {p2} repassa a frase para {p3}, que repassa para {p4}, e {p4} decide se conta em voz alta.",
         "requires": {
           "minPlayers": 4,
           "contact": [
@@ -3782,7 +3782,7 @@ window.challenges = [
       },
       {
         "id": "picantes-140",
-        "text": "[4 jogadores] {p1} e {p4} trocam um selinho na bochecha, ou um aperto de mãos bem dramático; {p2} e {p3} criam uma narração de novela para o momento.",
+        "text": "{p1} e {p4} trocam um selinho na bochecha, ou um aperto de mãos bem dramático; {p2} e {p3} criam uma narração de novela para o momento.",
         "requires": {
           "minPlayers": 4,
           "contact": [
@@ -3795,7 +3795,7 @@ window.challenges = [
       },
       {
         "id": "picantes-141",
-        "text": "[N jogadores] Filinha do elogio picante: cada pessoa de {todos} diz uma qualidade sedutora da pessoa à direita, e a roda termina com uma salva de palmas.",
+        "text": "Filinha do elogio picante: cada pessoa de {todos} diz uma qualidade sedutora da pessoa à direita, e a roda termina com uma salva de palmas.",
         "requires": {
           "minPlayers": 2,
           "contact": []
@@ -3803,7 +3803,7 @@ window.challenges = [
       },
       {
         "id": "picantes-142",
-        "text": "[N jogadores] {todos} votam em quem tem o sorriso mais perigoso da roda; o vencedor escolhe uma música para a próxima rodada.",
+        "text": "{todos} votam em quem tem o sorriso mais perigoso da roda; o vencedor escolhe uma música para a próxima rodada.",
         "requires": {
           "minPlayers": 2,
           "contact": []
@@ -3811,7 +3811,7 @@ window.challenges = [
       },
       {
         "id": "picantes-143",
-        "text": "[N jogadores] {todos} escrevem uma frase de flerte num papel; os papéis são embaralhados, cada um lê uma frase e o grupo tenta adivinhar quem escreveu.",
+        "text": "{todos} escrevem uma frase de flerte num papel; os papéis são embaralhados, cada um lê uma frase e o grupo tenta adivinhar quem escreveu.",
         "requires": {
           "minPlayers": 2,
           "contact": []
@@ -3819,7 +3819,7 @@ window.challenges = [
       },
       {
         "id": "picantes-144",
-        "text": "[N jogadores] {todos} formam uma fila e fazem a pose mais sedutora que conseguirem quando o grupo contar três; vale rir e repetir.",
+        "text": "{todos} formam uma fila e fazem a pose mais sedutora que conseguirem quando o grupo contar três; vale rir e repetir.",
         "requires": {
           "minPlayers": 2,
           "contact": []
@@ -3827,7 +3827,7 @@ window.challenges = [
       },
       {
         "id": "picantes-145",
-        "text": "[N jogadores] {todos} dizem uma coisa que os fazem se sentir desejados ou especiais; ninguém precisa elaborar e pode só dizer 'passo'.",
+        "text": "{todos} dizem uma coisa que os fazem se sentir desejados ou especiais; ninguém precisa elaborar e pode só dizer 'passo'.",
         "requires": {
           "minPlayers": 2,
           "contact": []
@@ -3835,7 +3835,7 @@ window.challenges = [
       },
       {
         "id": "picantes-146",
-        "text": "[N jogadores] {todos} escolhem juntos uma palavra picante para ser proibida na próxima rodada; quem falar a palavra faz uma reverência dramática.",
+        "text": "{todos} escolhem juntos uma palavra picante para ser proibida na próxima rodada; quem falar a palavra faz uma reverência dramática.",
         "requires": {
           "minPlayers": 2,
           "contact": []
@@ -3843,7 +3843,7 @@ window.challenges = [
       },
       {
         "id": "picantes-147",
-        "text": "[N jogadores] Roda de 'eu nunca': {todos} levantam uma mão se já deram um beijo de cinema; quem baixar a mão conta só o cenário, sem nomes.",
+        "text": "Roda de 'eu nunca': {todos} levantam uma mão se já deram um beijo de cinema; quem baixar a mão conta só o cenário, sem nomes.",
         "requires": {
           "minPlayers": 2,
           "contact": []
@@ -3851,7 +3851,7 @@ window.challenges = [
       },
       {
         "id": "picantes-148",
-        "text": "[N jogadores] {todos} criam uma coreografia de 15 segundos com um passo sedutor e um passo engraçado; quem não quiser dançar pode escolher a música.",
+        "text": "{todos} criam uma coreografia de 15 segundos com um passo sedutor e um passo engraçado; quem não quiser dançar pode escolher a música.",
         "requires": {
           "minPlayers": 2,
           "contact": []
@@ -3859,7 +3859,7 @@ window.challenges = [
       },
       {
         "id": "picantes-149",
-        "text": "[N jogadores] {todos} trocam de lugar com quem estiver à direita, param de frente para a nova pessoa e dizem um elogio curto e ousado em 5 segundos.",
+        "text": "{todos} trocam de lugar com quem estiver à direita, param de frente para a nova pessoa e dizem um elogio curto e ousado em 5 segundos.",
         "requires": {
           "minPlayers": 2,
           "contact": []
@@ -3867,7 +3867,7 @@ window.challenges = [
       },
       {
         "id": "picantes-150",
-        "text": "[N jogadores] Brinde final: cada pessoa de {todos} diz uma frase picante para brindar, com direito a repetir a de alguém.",
+        "text": "Brinde final: cada pessoa de {todos} diz uma frase picante para brindar, com direito a repetir a de alguém.",
         "requires": {
           "minPlayers": 2,
           "contact": []

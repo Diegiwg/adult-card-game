@@ -1,4 +1,4 @@
 id: picantes-132
-text: "[4 jogadores] Em duplas, {p1} com {p2} e {p3} com {p4} disputam quem faz a pose mais sedutora em 10 segundos; o grupo vota por aplauso."
+text: "Em duplas, {p1} com {p2} e {p3} com {p4} disputam quem faz a pose mais sedutora em 10 segundos; o grupo vota por aplauso."
 minPlayers: 4
 contact: [[1,2],[3,4]]

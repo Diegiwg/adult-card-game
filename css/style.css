@@ -3,6 +3,55 @@
    Cores claras + tinta escura (contraste AA) + sombras duras.
    ============================================================ */
 
+@font-face {
+  font-family: 'Atkinson Hyperlegible';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url('../assets/fonts/atkinson-hyperlegible-400-latin.woff2') format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+@font-face {
+  font-family: 'Atkinson Hyperlegible';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url('../assets/fonts/atkinson-hyperlegible-400-latin-ext.woff2') format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+@font-face {
+  font-family: 'Atkinson Hyperlegible';
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url('../assets/fonts/atkinson-hyperlegible-700-latin.woff2') format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+@font-face {
+  font-family: 'Atkinson Hyperlegible';
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url('../assets/fonts/atkinson-hyperlegible-700-latin-ext.woff2') format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+@font-face {
+  font-family: 'Press Start 2P';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url('../assets/fonts/press-start-2p-400-latin.woff2') format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+@font-face {
+  font-family: 'Press Start 2P';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url('../assets/fonts/press-start-2p-400-latin-ext.woff2') format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+
 :root {
   --px-bg: #FFF7F2;
   --px-surface: #FFFDFB;
@@ -55,25 +104,30 @@ body {
   display: flex;
   align-items: center;
   justify-content: space-between;
-  gap: 8px;
-  flex-wrap: wrap;
-  padding: 12px 16px;
+  gap: 6px;
+  flex-wrap: nowrap;
+  padding: 8px 12px;
   background: var(--px-surface);
   border-bottom: 3px solid var(--px-line);
 }
+body.in-game .top-bar { display: none; }
 
 .player-count {
+  min-width: 0;
   font-family: var(--px-font-pixel);
-  font-size: 9px;
+  font-size: 8px;
   line-height: 16px;
+  text-align: center;
   color: var(--px-ink-soft);
+  white-space: nowrap;
 }
 
 .nav-btn {
-  min-height: 44px;
-  padding: 8px 12px;
+  flex: 0 0 auto;
+  min-height: 40px;
+  padding: 6px 10px;
   font-family: var(--px-font-body);
-  font-size: 13px;
+  font-size: 12px;
   font-weight: 700;
   color: var(--px-ink);
   background: var(--px-secondary);
@@ -434,38 +488,109 @@ select:focus-visible {
   color: var(--px-ink);
 }
 
-/* ===== JOGO: PROGRESSO ===== */
-.game-content { gap: 14px; }
-
-.game-top {
+/* ===== JOGO: MESA EM TELA CHEIA ===== */
+body.in-game { overflow: hidden; }
+.screen-game {
+  padding: 0 !important;
+  height: 100vh;
+  height: 100dvh;
+  overflow: hidden;
+}
+.game-shell {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  width: 100%;
+  max-width: 480px;
+  height: 100%;
+  margin: 0 auto;
+  padding: 8px 12px calc(8px + env(safe-area-inset-bottom, 0px));
+}
+.game-chrome {
   display: flex;
   align-items: center;
   justify-content: space-between;
   gap: 8px;
+  min-height: 44px;
+  flex: 0 0 auto;
 }
+.game-icon-btn {
+  flex: 0 0 auto;
+  width: 44px;
+  height: 44px;
+  padding: 0;
+  font-family: var(--px-font-body);
+  font-size: 18px;
+  font-weight: 700;
+  line-height: 1;
+  color: var(--px-ink);
+  background: var(--px-surface);
+  border: 3px solid var(--px-line);
+  border-radius: 0;
+  box-shadow: 3px 3px 0 var(--px-line);
+  cursor: pointer;
+  -webkit-tap-highlight-color: transparent;
+}
+.game-icon-btn:active { transform: translate(3px, 3px); box-shadow: none; }
 .game-category-name {
+  flex: 1 1 auto;
+  min-width: 0;
+  overflow: hidden;
   font-family: var(--px-font-pixel);
-  font-size: 11px;
-  line-height: 1.6;
-  text-align: right;
+  font-size: 9px;
+  line-height: 1.5;
+  text-align: center;
+  text-overflow: ellipsis;
+  white-space: nowrap;
 }
-
-.score-hud {
+.game-menu {
+  position: absolute;
+  top: 58px;
+  right: 12px;
+  z-index: 60;
   display: flex;
-  gap: 10px;
+  flex-direction: column;
+  width: min(260px, calc(100% - 24px));
+  padding: 6px;
+  background: var(--px-surface);
+  border: 3px solid var(--px-line);
+  box-shadow: 5px 5px 0 var(--px-line);
+}
+.game-menu-item {
+  min-height: 46px;
+  padding: 10px 12px;
+  font-family: var(--px-font-body);
+  font-size: 14px;
+  font-weight: 700;
+  text-align: left;
+  color: var(--px-ink);
+  background: transparent;
+  border: none;
+  cursor: pointer;
+}
+.game-menu-item + .game-menu-item { border-top: 2px dashed var(--px-line); }
+.game-menu-item:active { background: var(--px-primary); }
+
+.game-hud {
+  display: flex;
+  align-items: stretch;
+  gap: 6px;
   width: 100%;
+  flex: 0 0 auto;
 }
 .score-pill {
-  flex: 1;
-  padding: 8px 6px;
+  flex: 0 0 auto;
+  min-width: 64px;
+  padding: 7px 10px;
   font-family: var(--px-font-pixel);
-  font-size: 8px;
+  font-size: 9px;
   line-height: 1.5;
   text-align: center;
   color: var(--px-ink);
   background: var(--px-surface);
   border: 2px solid var(--px-line);
-  box-shadow: 3px 3px 0 var(--px-line);
+  box-shadow: 2px 2px 0 var(--px-line);
 }
 .score-pill.is-positive { background: var(--px-success); }
 .score-pill.is-negative { background: #F6C6CF; }
@@ -477,41 +602,62 @@ select:focus-visible {
   100% { transform: translateY(0); }
 }
 
-/* ===== REGRA DA MESA ===== */
+/* ===== REGRA DA MESA (chip recolhível) ===== */
 .round-rule {
-  display: flex;
-  flex-direction: column;
-  gap: 4px;
-  width: 100%;
-  padding: 8px 10px;
+  flex: 1 1 auto;
+  min-width: 0;
+  display: grid;
+  grid-template-columns: 1fr auto;
+  align-items: center;
+  gap: 4px 8px;
+  padding: 6px 8px;
+  font-family: var(--px-font-body);
+  text-align: left;
+  color: var(--px-ink);
   background: var(--px-surface);
   border: 2px dashed var(--px-line);
-  box-shadow: 3px 3px 0 var(--px-line);
-}
-.round-rule-head {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 8px;
+  border-radius: 0;
+  cursor: pointer;
 }
 .round-rule-title {
+  overflow: hidden;
   font-family: var(--px-font-pixel);
-  font-size: 8px;
-  line-height: 1.5;
-  color: var(--px-ink);
+  font-size: 7px;
+  line-height: 1.4;
+  text-overflow: ellipsis;
+  white-space: nowrap;
 }
 .round-rule-left {
-  flex: 0 0 auto;
-  padding: 2px 6px;
-  font-size: 11px;
+  padding: 1px 5px;
+  font-size: 10px;
   font-weight: 700;
   color: var(--px-ink);
   background: var(--px-primary);
   border: 2px solid var(--px-line);
+  white-space: nowrap;
 }
-.round-rule-desc { font-size: 12px; line-height: 1.35; color: var(--px-ink); }
+.round-rule-desc {
+  grid-column: 1 / -1;
+  display: none;
+  font-size: 12px;
+  line-height: 1.35;
+  color: var(--px-ink);
+}
+.round-rule.is-open .round-rule-desc { display: block; }
+.round-rule:not(.hidden) + .game-stage { margin-top: 0; }
 
-/* ===== CARTAS DE PODER ===== */
+.game-stage {
+  flex: 1 1 auto;
+  min-height: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 2px 0;
+}
+
+.game-menu[hidden], .game-menu.hidden { display: none !important; }
+
+/* ===== CARTAS NA MANGA ===== */
 .power-bar {
   display: flex;
   flex-direction: column;
@@ -541,14 +687,35 @@ select:focus-visible {
   gap: 8px;
 }
 .power-btn {
-  min-height: 48px;
-  padding: 6px 4px;
-  font-size: 11px;
-  line-height: 1.25;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 2px;
+  min-height: 60px;
+  padding: 8px 6px;
+  font-size: 12px;
+  line-height: 1.3;
   text-transform: none;
+  white-space: normal;
 }
-.power-btn small { display: block; font-size: 10px; font-weight: 400; }
-.power-btn:disabled { opacity: .45; transform: none; }
+.power-name {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 4px;
+}
+.power-btn .power-cost { display: block; margin-top: 2px; font-size: 11px; font-weight: 700; }
+.power-btn .power-why {
+  display: block;
+  margin-top: 2px;
+  font-size: 10px;
+  font-weight: 400;
+  line-height: 1.25;
+  color: var(--px-ink-soft);
+}
+.power-btn .power-why:empty { display: none; }
+.power-btn:disabled { opacity: .6; transform: none; box-shadow: 2px 2px 0 var(--px-line); }
 .wager-badge {
   align-self: flex-start;
   padding: 4px 8px;
@@ -558,6 +725,79 @@ select:focus-visible {
   background: var(--px-primary);
   border: 2px solid var(--px-line);
 }
+
+/* Bottom sheet de poderes */
+.power-sheet {
+  position: fixed;
+  inset: 0;
+  z-index: 1700;
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+}
+.power-sheet-backdrop {
+  position: absolute;
+  inset: 0;
+  background: rgba(58, 46, 58, .55);
+}
+.power-panel {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  width: 100%;
+  max-width: 480px;
+  max-height: calc(100dvh - 24px);
+  overflow-y: auto;
+  padding: 14px 14px calc(16px + env(safe-area-inset-bottom, 0px));
+  background: var(--px-surface);
+  border: 3px solid var(--px-line);
+  border-bottom: none;
+  box-shadow: 0 -5px 0 var(--px-line);
+}
+.power-sheet-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+}
+.power-sheet-title {
+  font-family: var(--px-font-pixel);
+  font-size: 11px;
+  line-height: 1.5;
+  color: var(--px-ink);
+}
+.power-sheet-sub { font-size: 12px; color: var(--px-ink-soft); }
+.power-sheet-hint { min-height: 16px; font-size: 12px; line-height: 1.35; color: var(--px-ink-soft); }
+.power-sheet-hint:empty { display: none; }
+
+/* ===== BARRA DE AÇÕES ===== */
+.game-dock {
+  display: grid;
+  grid-template-columns: auto 1fr 1.5fr;
+  align-items: stretch;
+  gap: 8px;
+  width: 100%;
+  min-height: 54px;
+  flex: 0 0 auto;
+  padding-bottom: env(safe-area-inset-bottom, 0px);
+}
+.game-dock .dock-power {
+  grid-column: 1;
+  width: 48px;
+  min-height: 48px;
+  padding: 4px;
+  font-size: 20px;
+  line-height: 1;
+}
+.game-dock .btn {
+  min-height: 48px;
+  padding: 8px 10px;
+  font-size: 13px;
+}
+.game-dock #btn-skip-card { grid-column: 2; }
+.game-dock #btn-next-card { grid-column: 3; }
+
 .result-prenda {
   margin-bottom: 8px;
   padding: 10px 12px;
@@ -623,44 +863,49 @@ body.secret-open { overflow: hidden; }
 }
 .secret-panel .btn-wide { margin-top: 10px; }
 .secret-panel .power-bar { margin-top: 10px; text-align: left; }
+.secret-panel .power-buttons { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+.secret-panel .power-btn { min-height: 54px; padding: 6px 4px; font-size: 11px; }
 .card-secret .card-front-hint { font-weight: 700; color: var(--px-ink); }
+#btn-secret-hide { background: var(--px-surface); }
 @media (max-width: 480px) {
-  .power-btn { font-size: 10px; padding: 5px 3px; }
+  .power-btn { font-size: 11px; padding: 7px 4px; }
+  .power-panel .power-buttons { grid-template-columns: 1fr; }
   .secret-actions { grid-template-columns: 1fr; }
   .secret-text { font-size: 17px; }
 }
 
-.progress-wrap { width: 100%; }
+.progress-wrap { width: 100%; flex: 0 0 auto; }
 .progress-meta {
   display: flex;
   justify-content: space-between;
-  margin-bottom: 6px;
-  font-size: 13px;
+  margin-bottom: 4px;
+  font-size: 12px;
   font-weight: 700;
   color: var(--px-ink-soft);
 }
 .progress-round { color: var(--px-ink); }
 .progress-track {
   width: 100%;
-  height: 22px;
+  height: 12px;
   padding: 2px;
   background: var(--px-surface);
-  border: 3px solid var(--px-line);
+  border: 2px solid var(--px-line);
 }
 .progress-fill {
   width: 0;
   height: 100%;
-  background: repeating-linear-gradient(90deg, var(--px-success) 0 14px, transparent 14px 18px);
+  background: repeating-linear-gradient(90deg, var(--px-success) 0 10px, transparent 10px 13px);
   transition: width .25s steps(8, end);
 }
 
 /* ===== JOGO: CARTAS ===== */
 .card-stack {
   position: relative;
-  width: min(100%, 340px);
+  width: min(100%, 340px, calc((100dvh - 330px) * 0.75));
   aspect-ratio: 3 / 4;
   margin: 0 auto;
   perspective: 1200px;
+  flex: 0 0 auto;
 }
 
 .card {
@@ -854,13 +1099,18 @@ body.secret-open { overflow: hidden; }
   background-image: var(--theme-back-pattern, none);
   transform: rotateY(180deg);
   justify-content: space-between;
-  padding: 26px 20px;
+  gap: 8px;
+  padding: 20px 16px;
 }
 .card-kicker {
+  align-self: flex-start;
+  max-width: 100%;
   font-family: var(--px-font-pixel);
-  font-size: 9px;
-  line-height: 1.6;
+  font-size: 8px;
+  line-height: 1.5;
+  text-align: left;
   color: var(--px-ink-soft);
+  overflow-wrap: anywhere;
 }
 .challenge-text {
   flex: 1;
@@ -891,17 +1141,56 @@ body.secret-open { overflow: hidden; }
 
 .game-toast {
   width: 100%;
-  min-height: 22px;
+  min-height: 20px;
+  flex: 0 0 auto;
+  overflow: hidden;
   text-align: center;
-  font-size: 13px;
+  font-size: 12px;
+  line-height: 20px;
   color: var(--px-ink-soft);
+  text-overflow: ellipsis;
+  white-space: nowrap;
 }
-.game-controls {
+
+/* ===== DURAÇÃO DA RODADA ===== */
+.resume-btn { margin-bottom: 14px; }
+.round-length {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  margin: 16px 0 4px;
+  padding: 10px 12px;
+  background: var(--px-surface);
+  border: 2px dashed var(--px-line);
+}
+.round-length-label {
+  font-family: var(--px-font-pixel);
+  font-size: 8px;
+  line-height: 1.5;
+  color: var(--px-ink);
+}
+.round-length-options {
   display: grid;
-  grid-template-columns: 1fr 1fr;
-  gap: 12px;
-  width: 100%;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 8px;
 }
+.length-chip {
+  min-height: 40px;
+  padding: 4px 6px;
+  font-family: var(--px-font-body);
+  font-size: 13px;
+  font-weight: 700;
+  color: var(--px-ink);
+  background: var(--px-bg);
+  border: 2px solid var(--px-line);
+  border-radius: 0;
+  cursor: pointer;
+}
+.length-chip.is-active {
+  background: var(--px-primary);
+  box-shadow: 2px 2px 0 var(--px-line);
+}
+.length-chip:active { transform: translate(2px, 2px); box-shadow: none; }
 
 /* ===== RESULTADO ===== */
 .result-content {
@@ -1140,10 +1429,10 @@ body.modal-open { overflow: hidden; }
   .category-emoji { font-size: 32px; }
   .category-count { font-size: 12px; padding: 4px 6px; }
   .category-lock-reason { font-size: 11px; }
-  .card-stack { width: min(100%, 300px); }
+  .card-stack { width: min(100%, 300px, calc((100dvh - 330px) * 0.75)); }
   .challenge-text { font-size: 18px; }
   .card.card-long-text .challenge-text { font-size: 14px; }
-  .game-controls { grid-template-columns: 1fr; }
+  .game-dock .btn { font-size: 12px; padding: 8px 6px; }
 }
 
 @media (max-width: 360px) {
@@ -1161,7 +1450,7 @@ body.modal-open { overflow: hidden; }
   .screen-content { max-width: 760px; }
   .categories-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 18px; }
   .category-card { min-height: 270px; }
-  .card-stack { width: min(100%, 360px); }
+  .card-stack { width: min(100%, 360px, calc((100dvh - 300px) * 0.75)); }
   .challenge-text { font-size: 22px; }
   h1 { font-size: 22px; }
 }

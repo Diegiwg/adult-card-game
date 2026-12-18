@@ -39,4 +39,13 @@ Resumo das referências usadas para definir o tema pixel art claro, a UX de reve
 | https://pickmeupgame.com/blogs/pick-me-up-blog/how-to-play-were-not-really-strangers-a-guide-to-building-meaningful-connections | Regra do skip antes da primeira carta, níveis progressivos, carta final, sem pressão. |
 | https://truthordarego.com/blog/extreme-truth-or-dare-questions-for-adults · https://dronkapp.com/pt/verdade-ou-desafio | Estrutura de desafios por número de participantes. |
 
-**Aplicado:** gate 18+ antes do deck adulto; aviso de que qualquer pessoa pode passar/baixar/parar; todas as cartas adultas trazem saída explícita; requisitos por carta (`minPlayers` e `relations`) impedem que apareçam desafios que não fazem sentido para a configuração atual de jogadores/vínculos.
+- **Aplicado:** gate 18+ antes do deck adulto; aviso de que qualquer pessoa pode passar/baixar/parar; todas as cartas adultas trazem saída explícita; requisitos por carta (`minPlayers` e `relations`) impedem que apareçam desafios que não fazem sentido para a configuração atual de jogadores/vínculos.
+
+## Revisão de mesa mobile e imersão (2026)
+
+- **Mesa em tela cheia:** a tela de jogo virou um shell `100dvh` sem scroll de página (chrome curto + HUD em chips + regra recolhível + carta dimensionada pela altura + dock fixa com safe-area), seguindo o padrão “dealt not scrolled” de pass-and-play.
+- **Ações no polegar:** Fiz/Passo na dock inferior; coringas em bottom sheet aberta pelo botão 🃏, com custo, saldo e motivo visível (nada de tooltip `title` em botão desabilitado no toque).
+- **Ritmo:** duração selecionável (10/20/30/todas), encerrar e ver placar pelo menu `⋯`, retomada de partida e “jogar de novo” nas mesmas categorias.
+- **Imersão / copy diegética:** remover tags de sistema do texto das cartas (64 cartas antigas de Picantes tinham `[1 jogador]` etc.), mover metadados para campos estruturados e validar na build; na mesa, evitar “DESAFIO 1”, “1/430”, “pts”, “jogadores” — usar “Carta 1 de 20”, “⭐”, “mesa toda”, “mesa/Config”.
+- **Privacidade e acessibilidade:** deck salvo sem o texto das cartas (reidratado no sorteio), overlays com foco preso/restaurado e fundo inerte, “Esconder e voltar”/Esc na carta secreta.
+- **Offline de verdade:** fontes `.woff2` locais no repositório, precached no service worker e incluídas no hash do build.

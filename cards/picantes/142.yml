@@ -1,4 +1,4 @@
 id: picantes-142
-text: "[N jogadores] {todos} votam em quem tem o sorriso mais perigoso da roda; o vencedor escolhe uma música para a próxima rodada."
+text: "{todos} votam em quem tem o sorriso mais perigoso da roda; o vencedor escolhe uma música para a próxima rodada."
 minPlayers: 2
 contact: []

@@ -1,4 +1,4 @@
 id: picantes-125
-text: "[3 jogadores] {p1} escolhe entre {p2} e {p3} para um brinde de olhares de 10 segundos; quem for escolhido pode aceitar ou mandar um beijo no ar."
+text: "{p1} escolhe entre {p2} e {p3} para um brinde de olhares de 10 segundos; quem for escolhido pode aceitar ou mandar um beijo no ar."
 minPlayers: 3
 contact: []

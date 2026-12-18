@@ -1,4 +1,4 @@
 id: picantes-138
-text: "[4 jogadores] {p1} comanda um desfile de 10 segundos com {p2}, {p3} e {p4}; cada um faz uma pose diferente e congela até o aplauso."
+text: "{p1} comanda um desfile de 10 segundos com {p2}, {p3} e {p4}; cada um faz uma pose diferente e congela até o aplauso."
 minPlayers: 4
 contact: []

@@ -1,4 +1,4 @@
 id: picantes-081
-text: "[3 jogadores] Escolha quem beija quem: {p1}, {p2} e {p3} escrevem cada um o nome de uma pessoa do grupo. Só se revela o par que se escolheu mutuamente; os outros votos ficam em segredo."
+text: "Escolha quem beija quem: {p1}, {p2} e {p3} escrevem cada um o nome de uma pessoa do grupo. Só se revela o par que se escolheu mutuamente; os outros votos ficam em segredo."
 minPlayers: 3
 contact: [{"anyOf":[[1,2],[1,3],[2,3]]}]

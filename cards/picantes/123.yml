@@ -1,4 +1,4 @@
 id: picantes-123
-text: "[3 jogadores] {p1} faz uma dança de 15 segundos para {p2}, e {p3} escolhe a música; {p2} dá uma nota e um conselho cinematográfico."
+text: "{p1} faz uma dança de 15 segundos para {p2}, e {p3} escolhe a música; {p2} dá uma nota e um conselho cinematográfico."
 minPlayers: 3
 contact: [[1,2]]

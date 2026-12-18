@@ -98,4 +98,25 @@ describe('PWA instalável no celular', () => {
     expect(pwa).toContain('updateViaCache');
     expect(pwa).toContain('scope:');
   });
+
+  test('fontes hospedadas localmente e precached para funcionar offline', () => {
+    const html = readFileSync('index.html', 'utf8');
+    const css = readFileSync('css/style.css', 'utf8');
+    const sw = readFileSync('sw.js', 'utf8');
+    expect(html).not.toContain('fonts.googleapis.com');
+    expect(html).not.toContain('fonts.gstatic.com');
+    expect(css).not.toContain('fonts.googleapis.com');
+    expect(css).toContain("url('../assets/fonts/atkinson-hyperlegible-400-latin.woff2')");
+    expect(css).toContain("url('../assets/fonts/press-start-2p-400-latin.woff2')");
+    const precacheMatch = sw.match(/const PRECACHE = (\[[\s\S]*?\]);/);
+    expect(precacheMatch).not.toBeNull();
+    const precache = JSON.parse(precacheMatch![1]) as string[];
+    const fontEntries = precache.filter(url => url.includes('assets/fonts/'));
+    expect(fontEntries.length).toBeGreaterThanOrEqual(6);
+    for (const url of fontEntries) {
+      const file = url.replace(/^\.\//, '').split('?')[0];
+      expect(existsSync(file)).toBe(true);
+      expect(readFileSync(file).subarray(0, 4).toString()).toBe('wOF2');
+    }
+  });
 });

@@ -1,4 +1,4 @@
 id: picantes-133
-text: "[4 jogadores] {p1} escolhe um elogio picante para {p2}; {p3} faz outro para {p4}; depois cada um diz se prefere manter o elogio em segredo ou revelar."
+text: "{p1} escolhe um elogio picante para {p2}; {p3} faz outro para {p4}; depois cada um diz se prefere manter o elogio em segredo ou revelar."
 minPlayers: 4
 contact: []

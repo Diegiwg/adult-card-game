@@ -14,7 +14,7 @@ function loadStorage() {
   return ctx;
 }
 
-test('exaustivo: cada uma das 605 cartas tem atribuição válida e texto 100% substituído', () => {
+test('exaustivo: cada carta tem atribuição válida e texto 100% substituído', () => {
   const { allCards } = buildSignatures();
   const storage = loadStorage();
   expect(allCards.length).toBeGreaterThan(0);

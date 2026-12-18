@@ -1,4 +1,4 @@
 id: picantes-073
-text: "[2 jogadores] {p1} pede a {p2} um gesto pequeno: um toque no ombro, o cabelo ajeitado ou um abraço. {p2} pode aceitar, pular ou sugerir outro gesto — nada acontece sem o sim explícito."
+text: "{p1} pede a {p2} um gesto pequeno: um toque no ombro, o cabelo ajeitado ou um abraço. {p2} pode aceitar, pular ou sugerir outro gesto — nada acontece sem o sim explícito."
 minPlayers: 2
 contact: [[1,2]]

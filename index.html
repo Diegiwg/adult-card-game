@@ -2,30 +2,28 @@
 <html lang="pt-BR">
 <head>
   <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
   <meta name="theme-color" content="#FFF7F2" />
-  <meta name="app-version" content="cc3ae3f6e7b3" />
+  <meta name="app-version" content="2c4cf0678b85" />
   <meta name="mobile-web-app-capable" content="yes" />
   <meta name="apple-mobile-web-app-capable" content="yes" />
   <meta name="apple-mobile-web-app-status-bar-style" content="default" />
   <meta name="apple-mobile-web-app-title" content="Desafios" />
   <title>Desafios &amp; Perguntas</title>
-  <link rel="manifest" href="manifest.webmanifest?v=cc3ae3f6e7b3" />
-  <link rel="apple-touch-icon" href="icons/apple-touch-icon.png?v=cc3ae3f6e7b3" />
-  <link rel="icon" type="image/svg+xml" href="favicon.svg?v=cc3ae3f6e7b3" />
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:wght@400;700&family=Press+Start+2P&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="css/style.css?v=cc3ae3f6e7b3" />
+  <link rel="manifest" href="manifest.webmanifest?v=2c4cf0678b85" />
+  <link rel="apple-touch-icon" href="icons/apple-touch-icon.png?v=2c4cf0678b85" />
+  <link rel="icon" type="image/svg+xml" href="favicon.svg?v=2c4cf0678b85" />
+  <link rel="preload" href="assets/fonts/atkinson-hyperlegible-400-latin.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="preload" href="assets/fonts/press-start-2p-400-latin.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="stylesheet" href="css/style.css?v=2c4cf0678b85" />
 </head>
 <body>
   <div class="scanlines" aria-hidden="true"></div>
 
   <header class="top-bar">
-    <button id="btn-nav-jogadores" class="nav-btn" type="button">👥 Jogadores</button>
-    <span id="player-count-display" class="player-count">0 jogadores</span>
+    <button id="btn-nav-jogadores" class="nav-btn" type="button">👥 Mesa</button>
+    <span id="player-count-display" class="player-count">0 na mesa</span>
     <button id="btn-nav-settings" class="nav-btn" type="button">⚙️ Config</button>
-    <button id="btn-reset-game" class="nav-btn nav-btn-exit hidden" type="button" title="Sair sem drama">↺ Sair</button>
   </header>
 
   <main>
@@ -34,7 +32,7 @@
       <div class="screen-content">
         <p class="eyebrow">✨ nova rodada</p>
         <h1>Quem vai jogar?</h1>
-        <p class="subtitle">A noite é nossa. Cadastre de 2 a 10 pessoas e bora pro desafio! 🎉</p>
+        <p class="subtitle">A noite é nossa. Chame de 2 a 10 pessoas para a mesa e bora pro desafio! 🎉</p>
 
         <div class="pixel-panel">
           <div class="form-group">
@@ -63,17 +61,18 @@
             </div>
           </div>
 
-          <button id="btn-add-player" class="btn btn-primary" type="button">+ Adicionar jogador</button>
+          <button id="btn-add-player" class="btn btn-primary" type="button">+ Adicionar à mesa</button>
         </div>
 
         <div class="list-header">
-          <h2>Jogadores cadastrados</h2>
+          <h2>Na mesa</h2>
           <span class="list-tip">os nomes aparecem nas cartas · máx. 10 💌</span>
         </div>
         <ul id="players-list" class="players-list"></ul>
 
-        <button id="btn-go-categories" class="btn btn-primary btn-wide" type="button" disabled aria-describedby="register-hint" title="Cadastre pelo menos 2 jogadores para liberar as categorias">👉 Escolher categorias</button>
-        <p id="register-hint" class="register-hint is-warning" role="status" aria-live="polite">Cadastre pelo menos 2 jogadores para liberar as categorias.</p>
+        <button id="btn-go-categories" class="btn btn-primary btn-wide" type="button" disabled aria-describedby="register-hint" title="Chame pelo menos 2 pessoas para a mesa">👉 Escolher categorias</button>
+        <p id="register-hint" class="register-hint is-warning" role="status" aria-live="polite">Chame pelo menos 2 pessoas para a mesa.</p>
+        <button id="btn-resume-game-register" class="btn btn-ghost btn-wide resume-btn hidden" type="button">▶ Continuar partida</button>
 
         <footer id="pwa-install-footer" class="register-footer hidden">
           <button id="btn-install-pwa" class="btn btn-install btn-wide" type="button">📲 Instalar na tela inicial</button>
@@ -88,6 +87,8 @@
         <p class="eyebrow">passo 2 de 2</p>
         <h1>Qual a vibe hoje?</h1>
         <p class="subtitle">Escolha uma ou várias categorias para montar um mix — ou selecione todas. 👇</p>
+
+        <button id="btn-resume-game" class="btn btn-ghost btn-wide resume-btn hidden" type="button">▶ Continuar partida</button>
 
         <div id="categories-classic-group" class="category-group">
           <div class="category-group-head">
@@ -105,8 +106,18 @@
           <div id="categories-adult-grid" class="categories-grid"></div>
         </div>
 
+        <div class="round-length" role="group" aria-label="Quantas cartas nesta rodada?">
+          <span class="round-length-label">🃏 Cartas nesta rodada</span>
+          <div class="round-length-options">
+            <button class="length-chip" type="button" data-round-length="10" aria-pressed="false">10</button>
+            <button class="length-chip is-active" type="button" data-round-length="20" aria-pressed="true">20</button>
+            <button class="length-chip" type="button" data-round-length="30" aria-pressed="false">30</button>
+            <button class="length-chip" type="button" data-round-length="0" aria-pressed="false">Tudo</button>
+          </div>
+        </div>
+
         <div class="category-actions">
-          <button id="btn-play-selected" class="btn btn-primary btn-wide" type="button" disabled aria-describedby="categories-hint" title="Selecione pelo menos uma categoria para liberar o jogo">🎲 Escolha categorias acima</button>
+          <button id="btn-play-selected" class="btn btn-primary btn-wide" type="button" disabled aria-describedby="categories-hint" title="Escolha pelo menos uma categoria para liberar o jogo">🎲 Escolha categorias acima</button>
           <p id="categories-hint" class="register-hint is-warning" role="status" aria-live="polite">Selecione pelo menos uma categoria acima para liberar o botão de jogar.</p>
           <div class="category-actions-row">
             <button id="btn-select-all" class="btn btn-ghost btn-small" type="button">✅ Selecionar todas</button>
@@ -117,56 +128,48 @@
     </section>
 
     <!-- TELA DE JOGO -->
-    <section id="screen-game" class="screen">
-      <div class="screen-content game-content">
-        <div class="game-top">
-          <button id="btn-back-categories" class="btn btn-ghost btn-small" type="button">← Categorias</button>
+    <section id="screen-game" class="screen screen-game">
+      <div class="game-shell">
+        <header class="game-chrome">
+          <button id="btn-game-exit" class="game-icon-btn" type="button" aria-label="Sair da partida" title="Sair da partida">✕</button>
           <span id="game-category-name" class="game-category-name">Desafio</span>
+          <button id="btn-game-menu" class="game-icon-btn" type="button" aria-label="Menu da partida" aria-haspopup="true" aria-expanded="false" title="Menu da partida">⋯</button>
+        </header>
+
+        <div id="game-menu" class="game-menu hidden" role="menu">
+          <button id="btn-end-round" class="game-menu-item" type="button" role="menuitem">🏁 Encerrar e ver placar</button>
+          <button id="btn-game-settings" class="game-menu-item" type="button" role="menuitem">⚙️ Ajustes</button>
         </div>
 
-        <div class="score-hud" aria-live="polite">
-          <span id="score-display" class="score-pill">⭐ 0 pts</span>
-          <span id="streak-display" class="score-pill">🔥 0 seq</span>
-        </div>
-
-        <div id="round-rule" class="round-rule hidden" aria-live="polite">
-          <div class="round-rule-head">
+        <div class="game-hud" aria-live="polite">
+          <span id="score-display" class="score-pill">⭐ 0</span>
+          <span id="streak-display" class="score-pill">🔥 0</span>
+          <button id="round-rule" class="round-rule hidden" type="button" aria-expanded="false" title="Toque para ver a regra da mesa">
             <span id="round-rule-title" class="round-rule-title"></span>
             <span id="round-rule-left" class="round-rule-left"></span>
-          </div>
-          <span id="round-rule-desc" class="round-rule-desc"></span>
+            <span id="round-rule-desc" class="round-rule-desc"></span>
+          </button>
         </div>
 
-        <div id="power-bar" class="power-bar hidden" aria-label="Cartas de poder">
-          <div class="power-bar-head">
-            <span class="power-label">⚡ PODERES</span>
-            <span class="power-hint">1 por carta</span>
-          </div>
-          <div class="power-buttons">
-            <button class="btn btn-small power-btn" type="button" data-power="replace">🎲 Trocar <small>(2 pts)</small></button>
-            <button class="btn btn-small power-btn" type="button" data-power="double">🔥 Dobrar <small>(1 pt)</small></button>
-            <button class="btn btn-small power-btn" type="button" data-power="shield">🛡️ Passar protegido <small>(2 pts)</small></button>
-          </div>
-          <span id="wager-badge" class="wager-badge hidden">🔥 Aposta ativa: Fiz +3 / Passo -1 extra</span>
+        <div class="game-stage">
+          <div id="card-stack-container" class="card-stack"></div>
         </div>
+        <p id="game-toast" class="game-toast" aria-live="polite">A carta tá escolhendo… 🎴</p>
 
         <div class="progress-wrap">
           <div class="progress-meta">
-            <span id="round-counter" class="progress-round">Rodada 1</span>
-            <span id="progress-label" class="progress-label">0/50</span>
+            <span id="round-counter" class="progress-round">Carta 1</span>
           </div>
           <div class="progress-track" role="progressbar" aria-label="Progresso da rodada" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0">
             <div id="progress-fill" class="progress-fill"></div>
           </div>
         </div>
 
-        <div id="card-stack-container" class="card-stack"></div>
-        <p id="game-toast" class="game-toast" aria-live="polite">A carta tá escolhendo… 🎴</p>
-
-        <div id="bottom-controls" class="game-controls">
-          <button id="btn-next-card" class="btn btn-primary hidden" type="button">✅ Fiz, próxima</button>
-          <button id="btn-skip-card" class="btn btn-ghost hidden" type="button">🙈 Passo essa</button>
-        </div>
+        <footer class="game-dock">
+          <button id="btn-power-sheet" class="btn btn-ghost dock-power" type="button" aria-haspopup="dialog" aria-expanded="false" title="Cartas na manga">🃏</button>
+          <button id="btn-skip-card" class="btn btn-ghost hidden" type="button">🙈 Passo</button>
+          <button id="btn-next-card" class="btn btn-primary hidden" type="button">✅ Fiz</button>
+        </footer>
       </div>
     </section>
 
@@ -175,13 +178,14 @@
       <div class="screen-content result-content">
         <span class="result-emoji">🏆</span>
         <h1>Fim de jogo!</h1>
-        <p class="subtitle">Vocês terminaram a categoria e se divertiram demais. Outra rodada?</p>
-        <p id="result-score" class="result-score">Placar final: 0 pontos</p>
+        <p class="subtitle">A mesa encerrou a rodada e a noite rendeu. Outra rodada?</p>
+        <p id="result-score" class="result-score">Placar final: 0 estrelas</p>
         <p id="result-breakdown" class="result-breakdown"></p>
         <p id="result-rank" class="result-rank"></p>
         <p id="result-prenda" class="result-prenda hidden"></p>
-        <button class="btn btn-primary btn-wide" type="button" onclick="goToCategories()">🎲 Jogar de novo</button>
-        <button class="btn btn-ghost btn-wide" type="button" onclick="showScreen('register')">👥 Trocar a galera</button>
+        <button id="btn-play-again" class="btn btn-primary btn-wide" type="button">🎲 Jogar de novo</button>
+        <button id="btn-change-categories" class="btn btn-ghost btn-wide" type="button">🎲 Trocar categorias</button>
+        <button id="btn-change-crew" class="btn btn-ghost btn-wide" type="button">👥 Trocar a galera</button>
       </div>
     </section>
 
@@ -209,8 +213,8 @@
           </div>
           <div class="setting-row">
             <div class="setting-copy">
-              <span class="setting-title">⚡ Cartas de poder</span>
-              <span class="setting-desc">Gastar pontos para trocar carta, dobrar a aposta ou passar protegido.</span>
+              <span class="setting-title">🃏 Cartas na manga</span>
+              <span class="setting-desc">Gastar ⭐ para trocar carta, dobrar a aposta ou passar protegido.</span>
             </div>
             <button id="btn-toggle-powers" class="btn btn-small setting-toggle" type="button" role="switch" aria-checked="true">Ligado</button>
           </div>
@@ -251,6 +255,37 @@
     </div>
   </div>
 
+  <!-- CARTAS NA MANGA (BOTTOM SHEET) -->
+  <div id="power-sheet" class="power-sheet hidden" role="dialog" aria-modal="true" aria-labelledby="power-sheet-title">
+    <div id="power-sheet-backdrop" class="power-sheet-backdrop"></div>
+    <div id="power-bar" class="power-panel">
+      <div class="power-sheet-head">
+        <h2 id="power-sheet-title" class="power-sheet-title">🃏 Cartas na manga</h2>
+        <button id="btn-power-close" class="game-icon-btn" type="button" aria-label="Fechar cartas na manga">✕</button>
+      </div>
+      <p class="power-sheet-sub">Um truque por carta. Custa estrelas do placar.</p>
+      <div class="power-buttons">
+        <button class="btn btn-small power-btn" type="button" data-power="replace">
+          <span class="power-name"><span aria-hidden="true">🎲</span> Trocar carta</span>
+          <small class="power-cost">−2 ⭐</small>
+          <span class="power-why" data-power-why="replace"></span>
+        </button>
+        <button class="btn btn-small power-btn" type="button" data-power="double">
+          <span class="power-name"><span aria-hidden="true">🔥</span> Dobrar aposta</span>
+          <small class="power-cost">−1 ⭐</small>
+          <span class="power-why" data-power-why="double"></span>
+        </button>
+        <button class="btn btn-small power-btn" type="button" data-power="shield">
+          <span class="power-name"><span aria-hidden="true">🛡️</span> Passar protegido</span>
+          <small class="power-cost">−2 ⭐</small>
+          <span class="power-why" data-power-why="shield"></span>
+        </button>
+      </div>
+      <p id="power-sheet-hint" class="power-sheet-hint" role="status"></p>
+      <span id="wager-badge" class="wager-badge hidden">🔥 Aposta ativa: Fiz +2 / Passo −1 extra</span>
+    </div>
+  </div>
+
   <!-- CARTA SECRETA: ENTREGA DO CELULAR -->
   <div id="secret-handoff" class="secret-overlay hidden" role="dialog" aria-modal="true" aria-labelledby="secret-handoff-title">
     <div class="secret-panel">
@@ -272,20 +307,31 @@
       <p id="secret-rule" class="secret-rule hidden"></p>
       <div id="secret-power-bar" class="power-bar">
         <div class="power-bar-head">
-          <span class="power-label">⚡ PODERES</span>
+          <span class="power-label">🃏 NA MANGA</span>
           <span class="power-hint">1 por carta</span>
         </div>
         <div class="power-buttons">
-          <button class="btn btn-small power-btn" type="button" data-power="replace">🎲 Trocar <small>(2 pts)</small></button>
-          <button class="btn btn-small power-btn" type="button" data-power="double">🔥 Dobrar <small>(1 pt)</small></button>
-          <button class="btn btn-small power-btn" type="button" data-power="shield">🛡️ Passar protegido <small>(2 pts)</small></button>
+          <button class="btn btn-small power-btn" type="button" data-power="replace">
+            <span class="power-name"><span aria-hidden="true">🎲</span> Trocar</span>
+            <small class="power-cost">−2 ⭐</small>
+          </button>
+          <button class="btn btn-small power-btn" type="button" data-power="double">
+            <span class="power-name"><span aria-hidden="true">🔥</span> Dobrar</span>
+            <small class="power-cost">−1 ⭐</small>
+          </button>
+          <button class="btn btn-small power-btn" type="button" data-power="shield">
+            <span class="power-name"><span aria-hidden="true">🛡️</span> Protegido</span>
+            <small class="power-cost">−2 ⭐</small>
+          </button>
         </div>
-        <span id="secret-wager-badge" class="wager-badge hidden">🔥 Aposta ativa: Fiz +3 / Passo -1 extra</span>
+        <p id="secret-power-hint" class="power-sheet-hint" role="status"></p>
+        <span id="secret-wager-badge" class="wager-badge hidden">🔥 Aposta ativa: Fiz +2 / Passo −1 extra</span>
       </div>
       <div class="secret-actions">
         <button id="btn-secret-complete" class="btn btn-primary" type="button">✅ Fiz, próxima</button>
         <button id="btn-secret-skip" class="btn btn-ghost" type="button">🙈 Passo essa</button>
       </div>
+      <button id="btn-secret-hide" class="btn btn-ghost btn-wide btn-small" type="button">🙈 Esconder e voltar</button>
     </div>
   </div>
 
@@ -302,12 +348,12 @@
     </div>
   </div>
 
-  <script src="js/storage.js?v=cc3ae3f6e7b3"></script>
-  <script src="js/compatibility.js?v=cc3ae3f6e7b3"></script>
-  <script src="data/challenges.generated.js?v=cc3ae3f6e7b3"></script>
-  <script src="js/modal.js?v=cc3ae3f6e7b3"></script>
-  <script src="js/sounds.js?v=cc3ae3f6e7b3"></script>
-  <script src="js/app.js?v=cc3ae3f6e7b3"></script>
-  <script src="js/pwa.js?v=cc3ae3f6e7b3"></script>
+  <script src="js/storage.js?v=2c4cf0678b85"></script>
+  <script src="js/compatibility.js?v=2c4cf0678b85"></script>
+  <script src="data/challenges.generated.js?v=2c4cf0678b85"></script>
+  <script src="js/modal.js?v=2c4cf0678b85"></script>
+  <script src="js/sounds.js?v=2c4cf0678b85"></script>
+  <script src="js/app.js?v=2c4cf0678b85"></script>
+  <script src="js/pwa.js?v=2c4cf0678b85"></script>
 </body>
 </html>
