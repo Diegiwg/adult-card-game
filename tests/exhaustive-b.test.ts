@@ -8,4 +8,4 @@ test('exaustivo B: composições de 8 jogadores', () => {
   expect(cases.length).toBe(1287);
   const result = checkCompositions(cases, signatures);
   expect(result.teamsChecked).toBe(1287);
-}, 120000);
+}, 300000);

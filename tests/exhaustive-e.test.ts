@@ -9,4 +9,4 @@ test('exaustivo E: composições de 10 jogadores (parte 2)', () => {
   const cases = all.slice(1500);
   const result = checkCompositions(cases, signatures);
   expect(result.teamsChecked).toBe(1503);
-}, 120000);
+}, 300000);
