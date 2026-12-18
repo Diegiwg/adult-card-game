@@ -296,6 +296,7 @@ describe('integração: app estático com happy-dom', () => {
 
     // Configura 5 pontos para testar os poderes
     let gs = window.loadGameState();
+    const baseDone = Number(gs.done) || 0;
     gs.score = 5;
     gs.streak = 2;
     gs.powerUsed = false;
@@ -327,7 +328,7 @@ describe('integração: app estático com happy-dom', () => {
     await tick(0);
     gs = window.loadGameState();
     expect(gs.score).toBe(7);
-    expect(gs.done).toBe(1);
+    expect(gs.done).toBe(baseDone + 1);
     expect(gs.streak).toBe(3);
     expect(gs.wagerActive).toBe(false);
     expect(gs.powerUsed).toBe(false);
@@ -355,8 +356,8 @@ describe('integração: app estático com happy-dom', () => {
     gs = window.loadGameState();
     gs.score = 5;
     gs.streak = 3;
-    gs.done = 1;
-    gs.skipped = 1;
+    gs.done = 10;
+    gs.skipped = 5;
     gs.powerUsed = false;
     window.saveGameState(gs);
     window.updatePowerUI();
@@ -365,8 +366,8 @@ describe('integração: app estático com happy-dom', () => {
     await tick(0);
     gs = window.loadGameState();
     expect(gs.score).toBe(3);
-    expect(gs.done).toBe(1);
-    expect(gs.skipped).toBe(1);
+    expect(gs.done).toBe(10);
+    expect(gs.skipped).toBe(5);
     expect(gs.streak).toBe(3);
     expect(gs.round).toBe(roundBefore + 1);
 
