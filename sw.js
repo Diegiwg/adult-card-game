@@ -1,21 +1,21 @@
 // Service worker gerado/versionado pelo build (scripts/build.ts).
-const VERSION = 'af61cf7c7198';
+const VERSION = 'dea68b25e9d7';
 const PRECACHE = [
   "./",
   "./index.html",
-  "./manifest.webmanifest?v=af61cf7c7198",
-  "./css/style.css?v=af61cf7c7198",
-  "./favicon.svg?v=af61cf7c7198",
-  "./icons/icon-192.png?v=af61cf7c7198",
-  "./icons/icon-512.png?v=af61cf7c7198",
-  "./icons/icon-maskable-512.png?v=af61cf7c7198",
-  "./icons/apple-touch-icon.png?v=af61cf7c7198",
-  "./js/storage.js?v=af61cf7c7198",
-  "./js/compatibility.js?v=af61cf7c7198",
-  "./js/modal.js?v=af61cf7c7198",
-  "./js/app.js?v=af61cf7c7198",
-  "./js/pwa.js?v=af61cf7c7198",
-  "./data/challenges.generated.js?v=af61cf7c7198"
+  "./manifest.webmanifest?v=dea68b25e9d7",
+  "./css/style.css?v=dea68b25e9d7",
+  "./favicon.svg?v=dea68b25e9d7",
+  "./icons/icon-192.png?v=dea68b25e9d7",
+  "./icons/icon-512.png?v=dea68b25e9d7",
+  "./icons/icon-maskable-512.png?v=dea68b25e9d7",
+  "./icons/apple-touch-icon.png?v=dea68b25e9d7",
+  "./js/storage.js?v=dea68b25e9d7",
+  "./js/compatibility.js?v=dea68b25e9d7",
+  "./js/modal.js?v=dea68b25e9d7",
+  "./js/app.js?v=dea68b25e9d7",
+  "./js/pwa.js?v=dea68b25e9d7",
+  "./data/challenges.generated.js?v=dea68b25e9d7"
 ];
 const CACHE_NAME = `desafios-perguntas-${VERSION}`;
 

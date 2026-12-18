@@ -48,6 +48,8 @@ describe('PWA instalável no celular', () => {
     expect(html.indexOf('id="btn-install-pwa"')).toBeGreaterThan(html.indexOf('id="screen-register"'));
     expect(html.indexOf('id="btn-install-pwa"')).toBeLessThan(html.indexOf('id="screen-categories"'));
     expect(html.indexOf('id="btn-install-pwa"')).toBeGreaterThan(html.indexOf('id="register-hint"'));
+    expect(html).toContain('não baixa APK nem vem de loja de apps');
+    expect(html).toContain('acesso sem internet');
     expect(html).toContain('js/pwa.js?v=');
     expect(html).toContain('name="app-version"');
     expect(html).not.toContain('__BUILD__');

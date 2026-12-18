@@ -96,7 +96,12 @@ const header = [
 writeFileSync('data/challenges.generated.js', `${header}window.challenges = ${JSON.stringify(output, null, 2)};\n`);
 
 // Cache busting estável: os assets mudam de URL quando qualquer fonte muda.
+const indexFile = readFileSync('index.html', 'utf8');
+const normalizedIndex = indexFile
+  .replace(/\?v=(?:__BUILD__|[a-f0-9]+)/g, '?v=__BUILD__')
+  .replace(/(<meta name="app-version" content=")(?:__BUILD__|[a-f0-9]+)(")/, '$1__BUILD__$2');
 const hash = createHash('sha256');
+hash.update('index.html').update(normalizedIndex);
 for (const file of [
   'css/style.css',
   'js/app.js',
@@ -116,7 +121,6 @@ const manifestSource = readFileSync('manifest.webmanifest', 'utf8');
 hash.update('manifest.webmanifest').update(manifestSource.replace(/\?v=(?:__BUILD__|[a-f0-9]+)/g, '?v=__BUILD__'));
 const version = hash.digest('hex').slice(0, 12);
 
-const indexFile = readFileSync('index.html', 'utf8');
 const nextIndex = indexFile
   .replace(/\?v=(?:__BUILD__|[a-f0-9]+)/g, `?v=${version}`)
   .replace(/(<meta name="app-version" content=")(?:__BUILD__|[a-f0-9]+)(")/, `$1${version}$2`);

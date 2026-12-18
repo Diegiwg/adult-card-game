@@ -36,7 +36,7 @@ As categorias e a quantidade de cartas são definidas em `cards/` e o build most
 
 - `manifest.webmanifest` com `display: standalone`, `start_url: ./`, ícones PNG 192×192, 512×512 e maskable 512×512.
 - `sw.js` com precache versionado do app shell e funcionamento offline; a versão de cache muda a cada build.
-- `js/pwa.js` registra o service worker e mostra o botão **📲 Instalar app** quando o navegador dispara `beforeinstallprompt` (Android/Chrome/Edge); no iOS use Compartilhar → Adicionar à Tela de Início.
+- `js/pwa.js` registra o service worker e mostra o botão **📲 Instalar na tela inicial** no rodapé da tela inicial quando o navegador dispara `beforeinstallprompt` (Android/Chrome/Edge); é apenas um atalho do site (não baixa APK nem vem de loja de apps) e dá acesso sem internet após a primeira visita. No iOS use Compartilhar → Adicionar à Tela de Início.
 - O `index.html` inclui `manifest`, `apple-touch-icon`, metas `apple-mobile-web-app-*` e `mobile-web-app-capable`.
 - O registro do service worker e instalação exigem **HTTPS** (GitHub Pages) ou `localhost`; em `http://192.168...` na LAN o celular não habilita instalação/offline.
 
