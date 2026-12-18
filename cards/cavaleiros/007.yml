@@ -1,0 +1,4 @@
+id: cavaleiros-007
+text: "{p1} dança uma valsa imaginária com {p2} por 30 segundos."
+minPlayers: 2
+contact: [[1,2]]

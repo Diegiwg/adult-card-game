@@ -1,0 +1,4 @@
+id: damas-011
+text: "{p1} sussurra uma frase carinhosa no ouvido de {p2}."
+minPlayers: 2
+contact: []

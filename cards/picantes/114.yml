@@ -1,0 +1,4 @@
+id: picantes-114
+text: "{p1} sussurra uma pergunta picante para {p2}, que responde com 'sim', 'não' ou 'depois'; a resposta vale sem cobrança."
+minPlayers: 2
+contact: [[1,2]]

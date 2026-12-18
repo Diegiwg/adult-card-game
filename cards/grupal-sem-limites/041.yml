@@ -1,0 +1,4 @@
+id: grupal-sem-limites-041
+text: "Nove pessoas em círculo, {p1} no centro: quem {p1} apontar usa mãos e boca em {p1} por 20 segundos, e o resto bate palmas e espera a vez."
+minPlayers: 9
+contact: {"center":1,"minPartners":1,"teamScope":true}

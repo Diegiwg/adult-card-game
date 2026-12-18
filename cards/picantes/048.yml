@@ -1,0 +1,4 @@
+id: picantes-048
+text: "Rodízio de massagem nas mãos: {p1} para {p2}, {p2} para {p3}, {p3} para {p4} e {p4} para {p1}, 10 segundos cada."
+minPlayers: 4
+contact: "ring"

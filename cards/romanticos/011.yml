@@ -1,0 +1,4 @@
+id: romanticos-011
+text: "{p1} tenta um beijo perfeito com as bochechas encostadas nas de {p2}."
+minPlayers: 2
+contact: [[1,2]]

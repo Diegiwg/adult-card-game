@@ -1,0 +1,4 @@
+id: cavaleiros-008
+text: "{p1} beija a mão de {p2} como um cavalheiro da corte."
+minPlayers: 2
+contact: [[1,2]]

@@ -1,0 +1,4 @@
+id: picantes-012
+text: "{p1}, faça uma massagem nos ombros de {p2} por 45 segundos enquanto repete: você merece um dia de spa."
+minPlayers: 2
+contact: [[1,2]]

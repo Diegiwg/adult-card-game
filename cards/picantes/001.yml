@@ -1,0 +1,4 @@
+id: picantes-001
+text: "{p1}, faça uma massagem de um minuto no couro cabeludo de {p2}, em silêncio total, e finja que é um spa caríssimo."
+minPlayers: 2
+contact: [[1,2]]

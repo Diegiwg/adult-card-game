@@ -1,0 +1,4 @@
+id: damas-027
+text: "{p1} segura a mão de {p2} e a leva ao coração."
+minPlayers: 2
+contact: [[1,2]]

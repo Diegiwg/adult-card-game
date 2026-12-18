@@ -1,0 +1,4 @@
+id: cavaleiros-048
+text: "{p1} pede a mão de {p2} em casamento, de brincadeira."
+minPlayers: 2
+contact: [[1,2]]

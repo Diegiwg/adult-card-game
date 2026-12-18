@@ -1,0 +1,4 @@
+id: explicitos-035
+text: "{p1} e {p2} transam em uma posição que nunca tentaram por 1 minuto."
+minPlayers: 2
+contact: [[1,2]]

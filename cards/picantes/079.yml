@@ -1,0 +1,4 @@
+id: picantes-079
+text: "[2 jogadores] {p1} pede a {p2} um 'sim de teste': {p2} pode responder sim, não, talvez ou 'preciso de mais info'. {p1} agradece qualquer resposta e segue em frente."
+minPlayers: 2
+contact: []

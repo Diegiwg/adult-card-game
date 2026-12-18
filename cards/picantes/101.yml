@@ -1,0 +1,4 @@
+id: picantes-101
+text: "{p1} sussurra no ouvido de {p2} a fantasia mais leve que topa contar; {p2} responde com uma palavra e não precisa justificar."
+minPlayers: 2
+contact: [[1,2]]

@@ -1,0 +1,41 @@
+categories:
+  - name: "Cavaleiros"
+    slug: cavaleiros
+    description: "Desafios cavalheirescos e engraçados"
+    consent: false
+  - name: "Damas"
+    slug: damas
+    description: "Desafios românticos e delicados"
+    consent: false
+  - name: "Aventureiros"
+    slug: aventureiros
+    description: "Desafios divertidos e imprevisíveis"
+    consent: false
+  - name: "Românticos"
+    slug: romanticos
+    description: "Desafios com pegada de filme romântico"
+    consent: false
+  - name: "Desafiadores"
+    slug: desafiadores
+    description: "Os mais difíceis — ou engraçados demais!"
+    consent: false
+  - name: "Picantes 18+"
+    slug: picantes
+    description: "Cartas ousadas para qualquer combinação de jogadores"
+    consent: true
+    minPlayers: 2
+  - name: "Fetiches 18+"
+    slug: fetiches
+    description: "Cuckold, cuckqueen, exibição, massagens e fetiches"
+    consent: true
+    minPlayers: 2
+  - name: "Explícitos 18+"
+    slug: explicitos
+    description: "Oral, masturbação, penetração e gozadas sem rodeio"
+    consent: true
+    minPlayers: 2
+  - name: "Grupal & Sem Limites 18+"
+    slug: grupal-sem-limites
+    description: "Orgia, rodízio, DP e fetiches para 3 a 10 pessoas"
+    consent: true
+    minPlayers: 2

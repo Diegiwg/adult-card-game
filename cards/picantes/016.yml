@@ -1,0 +1,4 @@
+id: picantes-016
+text: "{p1} e {p2} ficam frente a frente por 30 segundos só olhando; depois {p1} beija {p2} no lugar que {p2} indicar com um gesto."
+minPlayers: 2
+contact: [[1,2]]

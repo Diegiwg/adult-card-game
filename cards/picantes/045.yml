@@ -1,0 +1,4 @@
+id: picantes-045
+text: "{p1} beija a mão de {p2}, {p2} beija a mão de {p3}, {p3} beija a mão de {p4} e {p4} devolve um beijo na bochecha para {p1}."
+minPlayers: 4
+contact: "ring"

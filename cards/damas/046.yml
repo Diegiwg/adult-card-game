@@ -1,0 +1,4 @@
+id: damas-046
+text: "{p1} pisca para {p2} e mantém o olhar por 5 segundos."
+minPlayers: 2
+contact: []

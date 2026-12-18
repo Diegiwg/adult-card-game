@@ -1,0 +1,4 @@
+id: romanticos-051
+text: "{p1} termina com um abraço apertado e prolongado em {p2}."
+minPlayers: 2
+contact: [[1,2]]

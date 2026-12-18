@@ -1,0 +1,4 @@
+id: damas-031
+text: "{p1} encosta a testa na de {p2} por 10 segundos."
+minPlayers: 2
+contact: [[1,2]]

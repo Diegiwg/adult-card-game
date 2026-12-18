@@ -1,0 +1,4 @@
+id: romanticos-020
+text: "{p1} fecha os olhos e pede para {p2} guiar seus passos por 15s."
+minPlayers: 2
+contact: [[1,2]]

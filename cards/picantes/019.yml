@@ -1,0 +1,4 @@
+id: picantes-019
+text: "{p1} faz uma massagem nas costas de {p2} por um minuto; {p2} tem direito a pedir mais uma vez."
+minPlayers: 2
+contact: [[1,2]]

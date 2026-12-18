@@ -1,0 +1,4 @@
+id: picantes-052
+text: "{p1} sussurra uma frase de flerte para {p4}, que responde com outra frase; {p2} e {p3} aplaudem a performance."
+minPlayers: 4
+contact: [[1,4]]

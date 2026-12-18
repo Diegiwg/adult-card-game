@@ -1,0 +1,4 @@
+id: damas-049
+text: "{p1} abraça {p2} por trás por 10 segundos, com cuidado."
+minPlayers: 2
+contact: [[1,2]]

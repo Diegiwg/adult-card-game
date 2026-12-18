@@ -1,0 +1,4 @@
+id: damas-010
+text: "{p1} dá um abraço apertado em {p2} por 60 segundos."
+minPlayers: 2
+contact: [[1,2]]

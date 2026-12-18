@@ -1,0 +1,4 @@
+id: explicitos-024
+text: "{p1} deda {p2} por 30 segundos enquanto olha para {p3}, que manda elogios ou ordens; {p2} pode escolher quem olha para quem."
+minPlayers: 3
+contact: [[1,2]]

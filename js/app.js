@@ -1,6 +1,7 @@
 // ===== ESTADO GLOBAL =====
 let players = loadPlayers();
 const CHALLENGES_DATA = loadChallenges();
+const Compat = window.GameCompatibility;
 const MAX_CARDS_ON_STACK = 5;
 const MAX_PLAYERS = 10;
 
@@ -236,9 +237,9 @@ function renderCategories() {
       lockedReason = `Bloqueada: precisa de pelo menos ${min} jogadores (você tem ${players.length}).`;
       lockNote = `Falta${missingPlayers === 1 ? '' : 'm'} ${missingPlayers} jogador${missingPlayers === 1 ? '' : 'es'}`;
     } else if (availableCount === 0) {
-      countLabel = 'sem cartas liberadas';
-      lockedReason = 'Bloqueada: nenhuma carta liberada para a quantidade atual de jogadores.';
-      lockNote = 'Nenhuma carta liberada para este grupo';
+      countLabel = 'sem combinações';
+      lockedReason = 'Bloqueada: nenhuma carta compatível com as preferências do grupo.';
+      lockNote = 'Sem combinações compatíveis com este grupo';
     }
 
     return `
@@ -268,32 +269,11 @@ function renderCategories() {
   updateCategoryControls();
 }
 
-/** Sorteia participantes distintos para {p1}..{pN}, sem depender de vínculo ou gênero. */
-function participantsForTemplate(template, random) {
-  const found = [...String(template).matchAll(/\{p(10|[1-9])(?::[a-z_]+)?\}/g)].map(m => Number(m[1]));
-  const count = found.length ? Math.max(...found) : 0;
-  if (!count || !players.length) return [];
-
-  if (count === 1) {
-    return [players[Math.floor(random() * players.length)]];
-  }
-
-  const pool = players.slice();
-  for (let i = pool.length - 1; i > 0; i--) {
-    const j = Math.floor(random() * (i + 1));
-    [pool[i], pool[j]] = [pool[j], pool[i]];
-  }
-
-  const chosen = [];
-  for (let i = 0; i < count; i++) chosen.push(pool[i % pool.length]);
-  return chosen;
-}
-
-/** Uma carta só aparece se houver pessoas suficientes para o desafio. */
+/** Uma carta só aparece se houver pessoas suficientes e uma combinação compatível. */
 function isCardAllowed(card) {
-  const req = card && card.requires ? card.requires : {};
-  if (players.length < (req.minPlayers || 2)) return false;
-  return true;
+  const info = Compat.cardInfo(card);
+  if (players.length < info.minPlayers) return false;
+  return Compat.hasValidAssignment(card, players);
 }
 
 /** Cartas liberadas da categoria, com índice original e template. */
@@ -311,25 +291,28 @@ function getEligibleCards(categoryIndex) {
     .filter(entry => isCardAllowed(entry.raw));
 }
 
-/** PRNG determinístico (mulberry32) para embaralhar com seed. */
+/** PRNG determinístico (mulberry32) com estado interno real. */
 function mulberry32(seed) {
+  let state = seed >>> 0;
   return function () {
-    let t = seed + 0x6D2B79F5;
+    state = (state + 0x6D2B79F5) >>> 0;
+    let t = state;
     t = Math.imul(t ^ (t >>> 15), t | 1);
     t ^= t + Math.imul(t ^ (t >>> 7), t | 61);
     return ((t ^ (t >>> 14)) >>> 0) / 4294967296;
   };
 }
 
-/** Embaralha as cartas das categorias escolhidas e sorteia combinações de participantes. */
+/** Embaralha as cartas e sorteia combinações compatíveis com gênero/orientação. */
 function buildDeck(categoryIndices, seed) {
   const random = mulberry32(seed >>> 0);
+  const castRandom = mulberry32((seed ^ 0x9E3779B9) >>> 0);
   const pool = [];
 
   categoryIndices.forEach(categoryIndex => {
     if (!CHALLENGES_DATA[categoryIndex]) return;
     getEligibleCards(categoryIndex).forEach(entry => {
-      pool.push({ category: categoryIndex, index: entry.index, template: entry.template });
+      pool.push({ category: categoryIndex, index: entry.index, raw: entry.raw, template: entry.template });
     });
   });
 
@@ -349,15 +332,16 @@ function buildDeck(categoryIndices, seed) {
   ];
 
   const allNames = players.map(p => p.name);
-  return ordered.map(item => {
-    const participants = participantsForTemplate(item.template, random);
-    return {
+  return ordered.flatMap(item => {
+    const participants = Compat.findAssignment(item.raw, players, castRandom);
+    if (!participants) return [];
+    return [{
       category: item.category,
       index: item.index,
       text: substituteChallenge(item.template, participants, allNames),
       participants: participants.map(p => p.name),
       usesAll: item.template.includes('{todos}')
-    };
+    }];
   });
 }
 
@@ -609,7 +593,7 @@ async function startGameCategories(categoryIndices) {
     if (!getEligibleCards(idx).length) {
       await uiAlert(
         'Categoria bloqueada',
-        'Nenhuma carta liberada nessa categoria. Cadastre mais jogadores ou escolha outra.',
+        'Nenhuma carta compatível com os jogadores e preferências atuais. Ajuste o grupo ou escolha outra categoria.',
         'Entendi'
       );
       return;

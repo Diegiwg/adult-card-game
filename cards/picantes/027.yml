@@ -1,0 +1,4 @@
+id: picantes-027
+text: "{p1} retira uma peça de roupa de {p2} somente se {p2} concordar e a devolve com um beijo na mão, estilo cavalheiro de novela."
+minPlayers: 2
+contact: [[1,2]]

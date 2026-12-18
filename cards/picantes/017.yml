@@ -1,0 +1,4 @@
+id: picantes-017
+text: "{p1} sussurra algo que faça {p2} corar, e {p2} responde em 5 segundos sem rir; se rir, troca-se a vez."
+minPlayers: 2
+contact: [[1,2]]

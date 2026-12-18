@@ -1,0 +1,4 @@
+id: picantes-139
+text: "[4 jogadores] {p1} sussurra para {p2} algo que faria alguém corar; {p2} repassa a frase para {p3}, que repassa para {p4}, e {p4} decide se conta em voz alta."
+minPlayers: 4
+contact: [[1,2],[2,3],[3,4]]

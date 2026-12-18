@@ -1,0 +1,4 @@
+id: grupal-sem-limites-030
+text: "{p1} e {p2} são amarrados ou vendados, e {p3}, {p4}, {p5} e {p6} se revezam em beijos e carinhos por 20 segundos cada."
+minPlayers: 6
+contact: [[1,3],[1,4],[1,5],[1,6],[2,3],[2,4],[2,5],[2,6]]

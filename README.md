@@ -1,6 +1,6 @@
 # Desafios & Perguntas 🎴
 
-Jogo de cartas web para casal e amigos, em português do Brasil. É uma SPA estática: **abra `index.html` no navegador** e jogue. Sem framework, sem build, sem servidor obrigatório.
+Jogo de cartas web para casal e amigos, em português do Brasil. É uma SPA estática: **abra `index.html` no navegador** e jogue. As cartas ficam em arquivos YAML individuais e um build em Bun gera o array JS estático usado pela página.
 
 > Jogo online: https://diegiwg.github.io/adult-card-game/ · Repositório: https://github.com/Diegiwg/adult-card-game
 >
@@ -23,15 +23,22 @@ Tudo fica salvo no `localStorage` (`cardgame_players`, `cardgame_gamestate`, `ca
 - **72 desafios** no deck **Explícitos 18+**: oral, masturbação, dedos, penetração, anal, edging e gozadas.
 - **60 desafios** no deck **Grupal & Sem Limites 18+**: correntes de oral, orgias, DP, gangue, troca de casais, chuva dourada opcional e rodízios.
 - **Total: 605 cartas únicas**, para **2 a 10 pessoas**, com nomes reais substituídos nos templates `{p1}` a `{p10}` e `{todos}`.
-- Cada carta tem apenas requisito de quantidade (`requires.minPlayers`). Não existe filtro de relação, gênero ou orientação: qualquer combinação de jogadores pode cair, desde que haja pessoas suficientes.
-- Os participantes de cada carta são sorteados de forma independente pela seed da partida.
-- Os textos explícitos usam o gênero cadastrado de cada jogador para concordar os termos (`pau`/`buceta`, `seios`/`peito`, `clitóris`/`glande` e adjetivos como `exibido`/`exibida`).
+- Cada carta é um arquivo YAML com `id`, `text`, `minPlayers` e `contact` (pares/regras de contato entre placeholders ou grupo).
+- Gênero e orientação **filtram combinações em todas as categorias**: hétero só combina com gênero oposto, gay/lésbica com mesmo gênero, bissexual com qualquer um; campos em branco não restringem. O filtro é por contato: quem só assiste ou faz ação neutra pode ser qualquer pessoa.
+- Os participantes são sorteados de forma independente pela seed da partida, respeitando os contatos compatíveis e sem repetir a mesma pessoa no mesmo card.
+- Os textos explícitos usam o gênero cadastrado para concordar os termos (`pau`/`buceta`, `seios`/`peito`, `clitóris`/`glande` e adjetivos como `exibido`/`exibida`).
 - Cada categoria tem tema visual próprio nas cartas: cor, padrão de fundo, emoji e animação de entrada diferentes (especialmente perceptível no mix).
 - Os decks adultos têm aviso de consentimento antes de iniciar; qualquer pessoa pode passar, baixar o tom, pausar ou parar quando quiser.
 
+## YAML e build
+
+- Fonte de conteúdo: `cards/categories.yml` + `cards/<slug>/NNN.yml` (605 cartas).
+- `bun run build` valida todos os YAMLs e gera `data/challenges.generated.js`.
+- O jogo publicado continua estático: `index.html` + CSS + JS + arquivo gerado.
+
 ## Baralho sem repetição
 
-Cada partida/mix cria uma seed com o **timestamp atual (`Date.now()`)**, embaralha as cartas com `mulberry32` e salva a ordem e os participantes sorteados no estado do jogo (sobrevive a reload). As cartas usadas recentemente são empurradas para o fim do baralho via `cardgame_history`, evitando repetição entre rodadas.
+Cada partida/mix cria uma seed com o **timestamp atual (`Date.now()`)**, embaralha as cartas com `mulberry32` (com estado interno real) e salva a ordem e os participantes sorteados no estado do jogo (sobrevive a reload). As cartas usadas recentemente são empurradas para o fim do baralho via `cardgame_history`, evitando repetição entre rodadas.
 
 ## Design
 
@@ -43,16 +50,28 @@ Tema pixel art claro "Doce Ameixa" — fundo `#FFF7F2`, superfície `#FFFDFB`, c
 |---|---|
 | `index.html` | Shell SPA com as telas e os scripts |
 | `css/style.css` | Tema pixel art responsivo, seleção de categorias e animação de flip |
-| `js/storage.js` | localStorage, substituição de placeholders e histórico |
+| `js/storage.js` | localStorage, substituição de placeholders/tokens de gênero e histórico |
+| `js/compatibility.js` | Regras puras de atração, contatos, atribuição e validação (também usado nos testes) |
 | `js/modal.js` | Modal pixel art de avisos e confirmações (sem `alert`/`confirm` nativos) |
-| `js/app.js` | Navegação, cadastro, categorias, mix, baralho e cartas |
-| `data/challenges.js` | 251 desafios clássicos |
-| `data/challenges-adulto.js` | 150 desafios adultos (`Picantes 18+`) |
-| `data/challenges-fetiches.js` | 204 desafios adultos (`Fetiches`, `Explícitos` e `Grupal & Sem Limites`) |
+| `js/app.js` | Navegação, cadastro, categorias, mix, baralho, placar e cartas |
+| `cards/categories.yml` | Metadados/ordem das 9 categorias |
+| `cards/**/*.yml` | 605 cartas no formato `id`, `text`, `minPlayers`, `contact` |
+| `scripts/build.ts` | Build/validação YAML -> `data/challenges.generated.js` |
+| `data/challenges.generated.js` | Array estático gerado pelo build (não editar manualmente) |
+| `tests/*.test.ts` | Testes unitários, exaustivos e de integração em Bun + happy-dom |
 
-## Testes
+## Build e testes (Bun)
 
-O fluxo completo foi verificado localmente no Chromium (cadastro de 2 e 10 jogadores, limite de 10, 9 categorias separadas em Clássicos e +18, seleção múltipla/mix/todas, filtro por `minPlayers`, combinações independentes de participantes, suporte a `{p10}`, textos adaptados ao gênero cadastrado, seed com timestamp, placar com +1/-1 e sequência, temas/animações por categoria, persistência do deck, revelação, próxima, skip, fim de jogo com resumo e jogar de novo), sem erros de console. O modal pixel art substitui `alert`/`confirm` nativos em avisos, consentimento 18+, remoção de jogador e reinício. O layout responsivo foi conferido visualmente em desktop e mobile (390×844).
+```bash
+bun install          # dependências de teste (happy-dom)
+bun run build        # valida cards/**/*.yml e gera data/challenges.generated.js
+bun test             # unitários + integração + exaustivo
+bun run check        # build + todos os testes
+```
+
+- `tests/unit.test.ts`: matriz de atração, cada tipo de regra de contato, validação dos 605 YAMLs e do arquivo gerado.
+- `tests/integration.test.ts`: app real em `happy-dom` (cadastro, filtro por orientação, modal de consentimento, deck sem par viciado, placar +1/-1, temas e substituição de gênero).
+- `tests/exhaustive-*.test.ts`: gera **todas as 8001 composições de 2 a 10 jogadores** para os 6 perfis de gênero/orientação e valida cada assinatura de carta em todas elas (dividido em arquivos paralelos por tamanho de equipe); também testa cada uma das 605 cartas com atribuição válida e texto 100% substituído.
 
 ## Deploy
 

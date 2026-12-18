@@ -1,0 +1,4 @@
+id: explicitos-055
+text: "{p1} e {p2} fodem enquanto {p3} e {p4} fazem o mesmo ao lado, olhando um para o outro; cada dupla escolhe se quer trocar no final."
+minPlayers: 4
+contact: [[1,2],[3,4]]

@@ -1,0 +1,4 @@
+id: damas-002
+text: "{p1} faz uma massagem nas mãos de {p2} por 2 minutos."
+minPlayers: 2
+contact: [[1,2]]

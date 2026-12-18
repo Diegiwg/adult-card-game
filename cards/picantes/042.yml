@@ -1,0 +1,4 @@
+id: picantes-042
+text: "{p1} faz uma massagem de ombros de 15 segundos em {p2} enquanto {p3} escolhe a música e aplaude."
+minPlayers: 3
+contact: [[1,2]]

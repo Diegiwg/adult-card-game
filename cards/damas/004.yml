@@ -1,0 +1,4 @@
+id: damas-004
+text: "{p1} dá um beijo leve na mão de {p2}."
+minPlayers: 2
+contact: [[1,2]]

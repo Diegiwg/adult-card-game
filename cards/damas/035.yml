@@ -1,0 +1,4 @@
+id: damas-035
+text: "{p1} faz carinho nas costas da mão de {p2} por 20 segundos."
+minPlayers: 2
+contact: [[1,2]]

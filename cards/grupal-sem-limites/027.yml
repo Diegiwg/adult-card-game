@@ -1,0 +1,4 @@
+id: grupal-sem-limites-027
+text: "{p1} com {p4}, {p2} com {p5} e {p3} com {p6} fodem ao mesmo tempo; todos assistem e, a cada 30 segundos, quem quiser troca de trio."
+minPlayers: 6
+contact: [[1,4],[2,5],[3,6]]

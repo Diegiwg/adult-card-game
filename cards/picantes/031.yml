@@ -1,0 +1,4 @@
+id: picantes-031
+text: "{p1} escolhe entre {p2} e {p3} para receber um beijo na bochecha."
+minPlayers: 3
+contact: [{"anyOf":[[1,2],[1,3]]}]

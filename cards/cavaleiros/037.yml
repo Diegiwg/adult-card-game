@@ -1,0 +1,4 @@
+id: cavaleiros-037
+text: "{p1} dança com {p2} sem música por 30 segundos."
+minPlayers: 2
+contact: [[1,2]]

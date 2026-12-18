@@ -1,0 +1,4 @@
+id: picantes-104
+text: "{p1} escolhe um acessório seu e coloca em {p2}; {p2} desfila 10 segundos como se fosse passarela e devolve com um elogio."
+minPlayers: 2
+contact: [[1,2]]

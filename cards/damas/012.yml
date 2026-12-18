@@ -1,0 +1,4 @@
+id: damas-012
+text: "{p1} faz carinho na mão de {p2} por 30 segundos em silêncio."
+minPlayers: 2
+contact: [[1,2]]

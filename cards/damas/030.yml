@@ -1,0 +1,4 @@
+id: damas-030
+text: "{p1} dá um selinho em {p2} e finge que é um grande feito."
+minPlayers: 2
+contact: [[1,2]]

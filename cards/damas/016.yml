@@ -1,0 +1,4 @@
+id: damas-016
+text: "{p1} dá um beijo na bochecha de {p2} e diz obrigado(a)."
+minPlayers: 2
+contact: [[1,2]]

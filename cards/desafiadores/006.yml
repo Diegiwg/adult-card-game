@@ -1,0 +1,4 @@
+id: desafiadores-006
+text: "{p1} dá um abraço bem apertado em {p2} por 45 segundos."
+minPlayers: 2
+contact: [[1,2]]

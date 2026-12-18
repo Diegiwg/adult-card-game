@@ -1,0 +1,4 @@
+id: desafiadores-048
+text: "{p1} dança com {p2} imitando um robô com defeito."
+minPlayers: 2
+contact: [[1,2]]

@@ -1,0 +1,17 @@
+{
+  "name": "adult-card-game",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Jogo de cartas adulto estático — cartas em YAML, build em JS estático, testes com Bun.",
+  "scripts": {
+    "build": "bun run scripts/build.ts",
+    "test": "bun test --parallel",
+    "test:unit": "bun test tests/unit.test.ts",
+    "test:integration": "bun test tests/integration.test.ts",
+    "test:exhaustive": "bun test --parallel tests/exhaustive-*.test.ts",
+    "check": "bun run build && bun test --parallel"
+  },
+  "devDependencies": {
+    "happy-dom": "^21.0.4"
+  }
+}

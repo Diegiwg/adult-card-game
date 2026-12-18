@@ -1,0 +1,4 @@
+id: explicitos-042
+text: "{p1} fode {p2} de frente por 1 minuto sem tirar os olhos de {p3}; {p2} decide se {p3} pode chegar mais perto."
+minPlayers: 3
+contact: [[1,2]]

@@ -1,0 +1,4 @@
+id: picantes-112
+text: "{p1} escolhe um lugar do próprio corpo e pede a {p2} para encostar a mão por 5 segundos, sem pressão — {p2} pode escolher só o ar ao redor."
+minPlayers: 2
+contact: [[1,2]]

@@ -1,0 +1,4 @@
+id: desafiadores-005
+text: "{p1} tenta um beijo perfeito com o nariz encostado no de {p2}."
+minPlayers: 2
+contact: [[1,2]]

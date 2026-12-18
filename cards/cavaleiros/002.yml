@@ -1,0 +1,4 @@
+id: cavaleiros-002
+text: "{p1} segura a mão de {p2} por 30 segundos sem dizer nada."
+minPlayers: 2
+contact: [[1,2]]

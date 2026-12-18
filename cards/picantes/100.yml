@@ -1,0 +1,4 @@
+id: picantes-100
+text: "{p1} escolhe uma música e dança coladinho com {p2} por 30 segundos; {p2} define a distância."
+minPlayers: 2
+contact: [[1,2]]

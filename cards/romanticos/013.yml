@@ -1,0 +1,4 @@
+id: romanticos-013
+text: "{p1} dá uma massagem nas costas de {p2} por 2 minutos."
+minPlayers: 2
+contact: [[1,2]]

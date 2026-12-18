@@ -1,0 +1,4 @@
+id: grupal-sem-limites-008
+text: "{p1} e {p2} fazem 69 com {p3} beijando e acariciando quem estiver por cima; depois todos trocam de lugar."
+minPlayers: 3
+contact: [[1,2],{"anyOf":[[1,3],[2,3]]}]

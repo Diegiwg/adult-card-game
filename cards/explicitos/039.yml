@@ -1,0 +1,4 @@
+id: explicitos-039
+text: "{p1} deve dar {p1:receber} para {p2} por 30 segundos (o que {p1} escolher e ambos toparem), com lubrificante e muito cuidado."
+minPlayers: 2
+contact: [[1,2]]

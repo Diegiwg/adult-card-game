@@ -1,0 +1,4 @@
+id: explicitos-014
+text: "{p1} escolhe entre {p2} e {p3} quem recebe sexo oral por 30 segundos, enquanto o outro tem que assistir sem tocar até o fim."
+minPlayers: 3
+contact: [{"anyOf":[[1,2],[1,3]]}]

@@ -1,0 +1,4 @@
+id: picantes-038
+text: "{p2} escolhe entre {p1} e {p3} quem recebe um beijo na mão, e o outro faz uma reverência dramática; quem não quiser beijar pode trocar por um cumprimento."
+minPlayers: 3
+contact: [{"anyOf":[[2,1],[2,3]]}]

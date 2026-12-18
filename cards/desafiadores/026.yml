@@ -1,0 +1,4 @@
+id: desafiadores-026
+text: "{p1} faz uma pose de estátua até {p2} dizer \"pode sair\"."
+minPlayers: 2
+contact: []

@@ -1,0 +1,4 @@
+id: romanticos-017
+text: "{p1} coloca um lenço no cabelo de {p2}."
+minPlayers: 2
+contact: [[1,2]]

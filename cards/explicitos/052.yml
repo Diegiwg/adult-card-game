@@ -1,0 +1,4 @@
+id: explicitos-052
+text: "{p1} deve gozar na frente de {p2} e {p3}, olhando para os dois, enquanto um segura a mão de {p1} e o outro elogia."
+minPlayers: 3
+contact: [{"anyOf":[[1,2],[1,3]]}]

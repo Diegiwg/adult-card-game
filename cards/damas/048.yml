@@ -1,0 +1,4 @@
+id: damas-048
+text: "{p1} faz uma careta de timidez quando {p2} olhar."
+minPlayers: 2
+contact: []

@@ -1,0 +1,4 @@
+id: grupal-sem-limites-023
+text: "{p1} e {p2} transam enquanto {p3} chupa {p1}, {p4} chupa {p2} e {p5} cronometra 30 segundos e escolhe um dos dois para um beijo depois."
+minPlayers: 5
+contact: [[1,2],[1,3],[2,4],{"anyOf":[[1,5],[2,5]]}]

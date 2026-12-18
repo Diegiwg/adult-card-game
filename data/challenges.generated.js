@@ -1,0 +1,6761 @@
+// ARQUIVO GERADO por scripts/build.ts a partir de cards/**/*.yml.
+// Não edite manualmente: rode `bun run build`.
+window.challenges = [
+  {
+    "name": "Cavaleiros",
+    "description": "Desafios cavalheirescos e engraçados",
+    "cards": [
+      {
+        "id": "cavaleiros-001",
+        "text": "{p1} faz uma reverência teatral para {p2} e diz \"minha dama\".",
+        "requires": {
+          "minPlayers": 2,
+          "contact": []
+        }
+      },
+      {
+        "id": "cavaleiros-002",
+        "text": "{p1} segura a mão de {p2} por 30 segundos sem dizer nada.",
+        "requires": {
+          "minPlayers": 2,
+          "contact": [
+            [
+              1,
+              2
+            ]
+          ]
+        }
+      },
+      {
+        "id": "cavaleiros-003",
+        "text": "{p1} abre uma porta imaginária para {p2} com um gesto exagerado.",
+        "requires": {
+          "minPlayers": 2,
+          "contact": []
+        }
+      },
+      {
+        "id": "cavaleiros-004",
+        "text": "{p1} faz um juramento de cavalheiro a {p2} em 20 segundos.",
+        "requires": {
+          "minPlayers": 2,
+          "contact": []
+        }
+      },
+      {
+        "id": "cavaleiros-005",
+        "text": "{p1} elogia {p2} com 5 adjetivos sem repetir nenhum.",
+        "requires": {
+          "minPlayers": 2,
+          "contact": []
+        }
+      },
+      {
+        "id": "cavaleiros-006",
+        "text": "{p1} coloca a mão no peito e declara lealdade a {p2}.",
+        "requires": {
+          "minPlayers": 2,
+          "contact": []
+        }
+      },
+      {
+        "id": "cavaleiros-007",
+        "text": "{p1} dança uma valsa imaginária com {p2} por 30 segundos.",
+        "requires": {
+          "minPlayers": 2,
+          "contact": [
+            [
+              1,
+              2
+            ]
+          ]
+        }
+      },
+      {
+        "id": "cavaleiros-008",
+        "text": "{p1} beija a mão de {p2} como um cavalheiro da corte.",
+        "requires": {
+          "minPlayers": 2,
+          "contact": [
+            [
+              1,
+              2
+            ]
+          ]
+        }
+      },
+      {
+        "id": "cavaleiros-009",
+        "text": "{p1} faz uma pose de espadachim e protege {p2} de um ataque invisível.",
+        "requires": {
+          "minPlayers": 2,
+          "contact": []
+        }
+      },
+      {
+        "id": "cavaleiros-010",
+        "text": "{p1} ajoelha e pede a bênção de {p2} para uma missão.",
+        "requires": {
+          "minPlayers": 2,
+          "contact": []
+        }
+      },
+      {
+        "id": "cavaleiros-011",
+        "text": "{p1} diz 3 qualidades de {p2} em voz alta, olhando nos olhos.",
+        "requires": {
+          "minPlayers": 2,
+          "contact": []
+        }
+      },
+      {
+        "id": "cavaleiros-012",
+        "text": "{p1} faz uma massagem de 1 minuto nas mãos de {p2}.",
+        "requires": {
+          "minPlayers": 2,
+          "contact": [
+            [
+              1,
+              2
+            ]
+          ]
+        }
+      },
+      {
+        "id": "cavaleiros-013",
+        "text": "{p1} canta uma serenata de 20 segundos para {p2}.",
+        "requires": {
+          "minPlayers": 2,
+          "contact": []
+        }
+      },
+      {
+        "id": "cavaleiros-014",
+        "text": "{p1} tenta fazer {p2} rir com uma piada ruim de propósito.",
+        "requires": {
+          "minPlayers": 2,
+          "contact": []
+        }
+      },
+      {
+        "id": "cavaleiros-015",
+        "text": "{p1} segura o lenço imaginário de {p2} durante toda a rodada.",
+        "requires": {
+          "minPlayers": 2,
+          "contact": []
+        }
+      },
+      {
+        "id": "cavaleiros-016",
+        "text": "{p1} faz uma reverência e pede licença para falar com {p2}.",
+        "requires": {
+          "minPlayers": 2,
+          "contact": []
+        }
+      },
+      {
+        "id": "cavaleiros-017",
+        "text": "{p1} descreve {p2} como se fosse uma obra de arte.",
+        "requires": {
+          "minPlayers": 2,
+          "contact": []
+        }
+      },
+      {
+        "id": "cavaleiros-018",
+        "text": "{p1} faz um discurso de 30 segundos exaltando {p2}.",
+        "requires": {
+          "minPlayers": 2,
+          "contact": []
+        }
+      },
+      {
+        "id": "cavaleiros-019",
+        "text": "{p1} caminha 10 passos com postura real ao lado de {p2}.",
+        "requires": {
+          "minPlayers": 2,
+          "contact": []
+        }
+      },
+      {
+        "id": "cavaleiros-020",
+        "text": "{p1} faz uma careta de surpresa ao ouvir o nome de {p2}.",
+        "requires": {
+          "minPlayers": 2,
+          "contact": []
+        }
+      },
+      {
+        "id": "cavaleiros-021",
+        "text": "{p1} promete a {p2} um desejo qualquer — e deve cumprir agora.",
+        "requires": {
+          "minPlayers": 2,
+          "contact": []
+        }
+      },
+      {
+        "id": "cavaleiros-022",
+        "text": "{p1} pede conselho a {p2} como se fosse um rei sábio.",
+        "requires": {
+          "minPlayers": 2,
+          "contact": []
+        }
+      },
+      {
+        "id": "cavaleiros-023",
+        "text": "{p1} faz uma dança de salão improvisada com {p2}.",
+        "requires": {
+          "minPlayers": 2,
+          "contact": [
+            [
+              1,
+              2
+            ]
+          ]
+        }
+      },
+      {
+        "id": "cavaleiros-024",
+        "text": "{p1} declama um poema de amor de 4 linhas para {p2}.",
+        "requires": {
+          "minPlayers": 2,
+          "contact": []
+        }
+      },
+      {
+        "id": "cavaleiros-025",
+        "text": "{p1} segura a cadeira para {p2} sentar, com cerimônia.",
+        "requires": {
+          "minPlayers": 2,
+          "contact": []
+        }
+      },
+      {
+        "id": "cavaleiros-026",
+        "text": "{p1} faz um elogio sussurrado no ouvido de {p2}.",
+        "requires": {
+          "minPlayers": 2,
+          "contact": []
+        }
+      },
+      {
+        "id": "cavaleiros-027",
+        "text": "{p1} coloca a mão sobre o coração e jura guardar um segredo de {p2}.",
+        "requires": {
+          "minPlayers": 2,
+          "contact": []
+        }
+      },
+      {
+        "id": "cavaleiros-028",
+        "text": "{p1} cria um brasão imaginário para {p2} e o descreve.",
+        "requires": {
+          "minPlayers": 2,
+          "contact": []
+        }
+      },
+      {
+        "id": "cavaleiros-029",
+        "text": "{p1} faz uma careta de admiração exagerada para {p2}.",
+        "requires": {
+          "minPlayers": 2,
+          "contact": []
+        }
+      },
+      {
+        "id": "cavaleiros-030",
+        "text": "{p1} pede a {p2} para bater palmas e dança no ritmo.",
+        "requires": {
+          "minPlayers": 2,
+          "contact": []
+        }
+      },
+      {
+        "id": "cavaleiros-031",
+        "text": "{p1} dá um abraço de 45 segundos em {p2}, sem soltar.",
+        "requires": {
+          "minPlayers": 2,
+          "contact": [
+            [
+              1,
+              2
+            ]
+          ]
+        }
+      },
+      {
+        "id": "cavaleiros-032",
+        "text": "{p1} fala como um rei por 30 segundos, com {p2} como plateia.",
+        "requires": {
+          "minPlayers": 2,
+          "contact": []
+        }
+      },
+      {
+        "id": "cavaleiros-033",
+        "text": "{p1} oferece um chá imaginário a {p2} com elegância.",
+        "requires": {
+          "minPlayers": 2,
+          "contact": []
+        }
+      },
+      {
+        "id": "cavaleiros-034",
+        "text": "{p1} tenta adivinhar o pensamento de {p2} em 3 tentativas.",
+        "requires": {
+          "minPlayers": 2,
+          "contact": []
+        }
+      },
+      {
+        "id": "cavaleiros-035",
+        "text": "{p1} faz uma mesura completa diante de {p2}.",
+        "requires": {
+          "minPlayers": 2,
+          "contact": []
+        }
+      },
+      {
+        "id": "cavaleiros-036",
+        "text": "{p1} elogia o sorriso de {p2} por 20 segundos sem parar.",
+        "requires": {
+          "minPlayers": 2,
+          "contact": []
+        }
+      },
+      {
+        "id": "cavaleiros-037",
+        "text": "{p1} dança com {p2} sem música por 30 segundos.",
+        "requires": {
+          "minPlayers": 2,
+          "contact": [
+            [
+              1,
+              2
+            ]
+          ]
+        }
+      },
+      {
+        "id": "cavaleiros-038",
+        "text": "{p1} faz uma promessa solene de nunca abandonar {p2} na rodada.",
+        "requires": {
+          "minPlayers": 2,
+          "contact": []
+        }
+      },
+      {
+        "id": "cavaleiros-039",
+        "text": "{p1} escreve no ar o nome de {p2} com o dedo.",
+        "requires": {
+          "minPlayers": 2,
+          "contact": []
+        }
+      },
+      {
+        "id": "cavaleiros-040",
+        "text": "{p1} faz uma pose de príncipe e pede um beijo na mão de {p2}.",
+        "requires": {
+          "minPlayers": 2,
+          "contact": [
+            [
+              1,
+              2
+            ]
+          ]
+        }
+      },
+      {
+        "id": "cavaleiros-041",
+        "text": "{p1} conta uma fábula de 30 segundos com {p2} como personagem.",
+        "requires": {
+          "minPlayers": 2,
+          "contact": []
+        }
+      },
+      {
+        "id": "cavaleiros-042",
+        "text": "{p1} faz carinho no cabelo de {p2} por 10 segundos.",
+        "requires": {
+          "minPlayers": 2,
+          "contact": [
+            [
+              1,
+              2
+            ]
+          ]
+        }
+      },
+      {
+        "id": "cavaleiros-043",
+        "text": "{p1} diz \"por favor\" e \"obrigado\" a {p2} em todas as frases por 30s.",
+        "requires": {
+          "minPlayers": 2,
+          "contact": []
+        }
+      },
+      {
+        "id": "cavaleiros-044",
+        "text": "{p1} segura o ombro de {p2} e olha nos olhos por 15 segundos.",
+        "requires": {
+          "minPlayers": 2,
+          "contact": [
+            [
+              1,
+              2
+            ]
+          ]
+        }
+      },
+      {
+        "id": "cavaleiros-045",
+        "text": "{p1} faz uma careta de \"estou apaixonado\" para {p2}.",
+        "requires": {
+          "minPlayers": 2,
+          "contact": []
+        }
+      },
+      {
+        "id": "cavaleiros-046",
+        "text": "{p1} improvisa um juramento engraçado a {p2}.",
+        "requires": {
+          "minPlayers": 2,
+          "contact": []
+        }
+      },
+      {
+        "id": "cavaleiros-047",
+        "text": "{p1} executa uma dança de espada imaginária para {p2}.",
+        "requires": {
+          "minPlayers": 2,
+          "contact": []
+        }
+      },
+      {
+        "id": "cavaleiros-048",
+        "text": "{p1} pede a mão de {p2} em casamento, de brincadeira.",
+        "requires": {
+          "minPlayers": 2,
+          "contact": [
+            [
+              1,
+              2
+            ]
+          ]
+        }
+      },
+      {
+        "id": "cavaleiros-049",
+        "text": "{p1} faz um elogio a {p2} usando apenas uma palavra por vez.",
+        "requires": {
+          "minPlayers": 2,
+          "contact": []
+        }
+      },
+      {
+        "id": "cavaleiros-050",
+        "text": "{p1} agradece a {p2} por existir, com voz empolgada.",
+        "requires": {
+          "minPlayers": 2,
+          "contact": []
+        }
+      }
+    ]
+  },
+  {
+    "name": "Damas",
+    "description": "Desafios românticos e delicados",
+    "cards": [
+      {
+        "id": "damas-001",
+        "text": "{p1} coloca um lenço imaginário no pescoço de {p2}.",
+        "requires": {
+          "minPlayers": 2,
+          "contact": []
+        }
+      },
+      {
+        "id": "damas-002",
+        "text": "{p1} faz uma massagem nas mãos de {p2} por 2 minutos.",
+        "requires": {
+          "minPlayers": 2,
+          "contact": [
+            [
+              1,
+              2
+            ]
+          ]
+        }
+      },
+      {
+        "id": "damas-003",
+        "text": "{p1} faz um sorriso sedutor por 5 segundos para {p2}.",
+        "requires": {
+          "minPlayers": 2,
+          "contact": []
+        }
+      },
+      {
+        "id": "damas-004",
+        "text": "{p1} dá um beijo leve na mão de {p2}.",
+        "requires": {
+          "minPlayers": 2,
+          "contact": [
+            [
+              1,
+              2
+            ]
+          ]
+        }
+      },
+      {
+        "id": "damas-005",
+        "text": "{p1} faz uma careta de amor exagerada em direção a {p2}.",
+        "requires": {
+          "minPlayers": 2,
+          "contact": []
+        }
+      },
+      {
+        "id": "damas-006",
+        "text": "{p1} entrega um bilhete imaginário com 3 motivos para amar {p2}.",
+        "requires": {
+          "minPlayers": 2,
+          "contact": []
+        }
+      },
+      {
+        "id": "damas-007",
+        "text": "{p1} tenta fazer o coração de {p2} palpitar só olhando nos olhos.",
+        "requires": {
+          "minPlayers": 2,
+          "contact": []
+        }
+      },
+      {
+        "id": "damas-008",
+        "text": "{p1} faz um discurso romântico de 45 segundos só para {p2}.",
+        "requires": {
+          "minPlayers": 2,
+          "contact": []
+        }
+      },
+      {
+        "id": "damas-009",
+        "text": "{p1} coloca flores imaginárias no cabelo de {p2}, uma a uma.",
+        "requires": {
+          "minPlayers": 2,
+          "contact": []
+        }
+      },
+      {
+        "id": "damas-010",
+        "text": "{p1} dá um abraço apertado em {p2} por 60 segundos.",
+        "requires": {
+          "minPlayers": 2,
+          "contact": [
+            [
+              1,
+              2
+            ]
+          ]
+        }
+      },
+      {
+        "id": "damas-011",
+        "text": "{p1} sussurra uma frase carinhosa no ouvido de {p2}.",
+        "requires": {
+          "minPlayers": 2,
+          "contact": []
+        }
+      },
+      {
+        "id": "damas-012",
+        "text": "{p1} faz carinho na mão de {p2} por 30 segundos em silêncio.",
+        "requires": {
+          "minPlayers": 2,
+          "contact": [
+            [
+              1,
+              2
+            ]
+          ]
+        }
+      },
+      {
+        "id": "damas-013",
+        "text": "{p1} elogia o olhar de {p2} por 20 segundos sem respirar fundo.",
+        "requires": {
+          "minPlayers": 2,
+          "contact": []
+        }
+      },
+      {
+        "id": "damas-014",
+        "text": "{p1} desenha um coração no ar com o dedo olhando para {p2}.",
+        "requires": {
+          "minPlayers": 2,
+          "contact": []
+        }
+      },
+      {
+        "id": "damas-015",
+        "text": "{p1} dança lentamente com {p2} como se fosse a última música.",
+        "requires": {
+          "minPlayers": 2,
+          "contact": [
+            [
+              1,
+              2
+            ]
+          ]
+        }
+      },
+      {
+        "id": "damas-016",
+        "text": "{p1} dá um beijo na bochecha de {p2} e diz obrigado(a).",
+        "requires": {
+          "minPlayers": 2,
+          "contact": [
+            [
+              1,
+              2
+            ]
+          ]
+        }
+      },
+      {
+        "id": "damas-017",
+        "text": "{p1} faz uma massagem suave nos ombros de {p2} por 1 minuto.",
+        "requires": {
+          "minPlayers": 2,
+          "contact": [
+            [
+              1,
+              2
+            ]
+          ]
+        }
+      },
+      {
+        "id": "damas-018",
+        "text": "{p1} conta a {p2} o que acha que faz {p2} especial.",
+        "requires": {
+          "minPlayers": 2,
+          "contact": []
+        }
+      },
+      {
+        "id": "damas-019",
+        "text": "{p1} faz uma pose de estátua romântica por 20 segundos.",
+        "requires": {
+          "minPlayers": 2,
+          "contact": []
+        }
+      },
+      {
+        "id": "damas-020",
+        "text": "{p1} segura o rosto de {p2} com as duas mãos e sorri.",
+        "requires": {
+          "minPlayers": 2,
+          "contact": [
+            [
+              1,
+              2
+            ]
+          ]
+        }
+      },
+      {
+        "id": "damas-021",
+        "text": "{p1} canta baixinho um trecho de música para {p2}.",
+        "requires": {
+          "minPlayers": 2,
+          "contact": []
+        }
+      },
+      {
+        "id": "damas-022",
+        "text": "{p1} escreve com o dedo o nome de {p2} na própria mão.",
+        "requires": {
+          "minPlayers": 2,
+          "contact": []
+        }
+      },
+      {
+        "id": "damas-023",
+        "text": "{p1} faz uma reverência de cavalheiro, mas trocando os papéis com {p2}.",
+        "requires": {
+          "minPlayers": 2,
+          "contact": []
+        }
+      },
+      {
+        "id": "damas-024",
+        "text": "{p1} pede a {p2} para fechar os olhos e descreve a cena.",
+        "requires": {
+          "minPlayers": 2,
+          "contact": []
+        }
+      },
+      {
+        "id": "damas-025",
+        "text": "{p1} inventa um apelido carinhoso para {p2} agora mesmo.",
+        "requires": {
+          "minPlayers": 2,
+          "contact": []
+        }
+      },
+      {
+        "id": "damas-026",
+        "text": "{p1} faz uma careta fofa e segura por 5 segundos.",
+        "requires": {
+          "minPlayers": 2,
+          "contact": []
+        }
+      },
+      {
+        "id": "damas-027",
+        "text": "{p1} segura a mão de {p2} e a leva ao coração.",
+        "requires": {
+          "minPlayers": 2,
+          "contact": [
+            [
+              1,
+              2
+            ]
+          ]
+        }
+      },
+      {
+        "id": "damas-028",
+        "text": "{p1} diz 5 coisas que admira em {p2} em voz alta.",
+        "requires": {
+          "minPlayers": 2,
+          "contact": []
+        }
+      },
+      {
+        "id": "damas-029",
+        "text": "{p1} faz um \"chá romântico\" imaginário para {p2}.",
+        "requires": {
+          "minPlayers": 2,
+          "contact": []
+        }
+      },
+      {
+        "id": "damas-030",
+        "text": "{p1} dá um selinho em {p2} e finge que é um grande feito.",
+        "requires": {
+          "minPlayers": 2,
+          "contact": [
+            [
+              1,
+              2
+            ]
+          ]
+        }
+      },
+      {
+        "id": "damas-031",
+        "text": "{p1} encosta a testa na de {p2} por 10 segundos.",
+        "requires": {
+          "minPlayers": 2,
+          "contact": [
+            [
+              1,
+              2
+            ]
+          ]
+        }
+      },
+      {
+        "id": "damas-032",
+        "text": "{p1} faz uma serenata com palmas para {p2}.",
+        "requires": {
+          "minPlayers": 2,
+          "contact": []
+        }
+      },
+      {
+        "id": "damas-033",
+        "text": "{p1} coloca uma flor imaginária atrás da orelha de {p2}.",
+        "requires": {
+          "minPlayers": 2,
+          "contact": []
+        }
+      },
+      {
+        "id": "damas-034",
+        "text": "{p1} diz uma frase de filme romântico olhando para {p2}.",
+        "requires": {
+          "minPlayers": 2,
+          "contact": []
+        }
+      },
+      {
+        "id": "damas-035",
+        "text": "{p1} faz carinho nas costas da mão de {p2} por 20 segundos.",
+        "requires": {
+          "minPlayers": 2,
+          "contact": [
+            [
+              1,
+              2
+            ]
+          ]
+        }
+      },
+      {
+        "id": "damas-036",
+        "text": "{p1} elogia o estilo de {p2} com um exemplo concreto.",
+        "requires": {
+          "minPlayers": 2,
+          "contact": []
+        }
+      },
+      {
+        "id": "damas-037",
+        "text": "{p1} pede para {p2} sorrir e então sorri de volta por 10s.",
+        "requires": {
+          "minPlayers": 2,
+          "contact": []
+        }
+      },
+      {
+        "id": "damas-038",
+        "text": "{p1} faz uma promessa carinhosa a {p2} para a próxima rodada.",
+        "requires": {
+          "minPlayers": 2,
+          "contact": []
+        }
+      },
+      {
+        "id": "damas-039",
+        "text": "{p1} dança um passo de balé improvisado para {p2}.",
+        "requires": {
+          "minPlayers": 2,
+          "contact": []
+        }
+      },
+      {
+        "id": "damas-040",
+        "text": "{p1} esconde o rosto nas mãos e revela devagar para {p2}.",
+        "requires": {
+          "minPlayers": 2,
+          "contact": []
+        }
+      },
+      {
+        "id": "damas-041",
+        "text": "{p1} agradece em voz alta algo que {p2} fez hoje.",
+        "requires": {
+          "minPlayers": 2,
+          "contact": []
+        }
+      },
+      {
+        "id": "damas-042",
+        "text": "{p1} faz uma massagem de 30 segundos nos dedos de {p2}.",
+        "requires": {
+          "minPlayers": 2,
+          "contact": [
+            [
+              1,
+              2
+            ]
+          ]
+        }
+      },
+      {
+        "id": "damas-043",
+        "text": "{p1} diz \"eu te admiro\" a {p2} com a voz mais séria possível.",
+        "requires": {
+          "minPlayers": 2,
+          "contact": []
+        }
+      },
+      {
+        "id": "damas-044",
+        "text": "{p1} segura a cadeira de {p2} e ajuda a sentar com elegância.",
+        "requires": {
+          "minPlayers": 2,
+          "contact": []
+        }
+      },
+      {
+        "id": "damas-045",
+        "text": "{p1} faz um poema de 3 linhas sobre o sorriso de {p2}.",
+        "requires": {
+          "minPlayers": 2,
+          "contact": []
+        }
+      },
+      {
+        "id": "damas-046",
+        "text": "{p1} pisca para {p2} e mantém o olhar por 5 segundos.",
+        "requires": {
+          "minPlayers": 2,
+          "contact": []
+        }
+      },
+      {
+        "id": "damas-047",
+        "text": "{p1} entrega uma rosa imaginária a {p2} com uma frase.",
+        "requires": {
+          "minPlayers": 2,
+          "contact": []
+        }
+      },
+      {
+        "id": "damas-048",
+        "text": "{p1} faz uma careta de timidez quando {p2} olhar.",
+        "requires": {
+          "minPlayers": 2,
+          "contact": []
+        }
+      },
+      {
+        "id": "damas-049",
+        "text": "{p1} abraça {p2} por trás por 10 segundos, com cuidado.",
+        "requires": {
+          "minPlayers": 2,
+          "contact": [
+            [
+              1,
+              2
+            ]
+          ]
+        }
+      },
+      {
+        "id": "damas-050",
+        "text": "{p1} sussurra o nome de {p2} como se fosse um segredo.",
+        "requires": {
+          "minPlayers": 2,
+          "contact": []
+        }
+      }
+    ]
+  },
+  {
+    "name": "Aventureiros",
+    "description": "Desafios divertidos e imprevisíveis",
+    "cards": [
+      {
+        "id": "aventureiros-001",
+        "text": "{p1} conta até 20 em voz alta e fala a primeira coisa que lembrou de {p2}.",
+        "requires": {
+          "minPlayers": 2,
+          "contact": []
+        }
+      },
+      {
+        "id": "aventureiros-002",
+        "text": "{p1} fica em pé sobre uma perna enquanto {p2} conta até 30.",
+        "requires": {
+          "minPlayers": 2,
+          "contact": []
+        }
+      },
+      {
+        "id": "aventureiros-003",
+        "text": "{p1} faz um discurso solene de 45 segundos como se fosse rei.",
+        "requires": {
+          "minPlayers": 2,
+          "contact": []
+        }
+      },
+      {
+        "id": "aventureiros-004",
+        "text": "{p1} tenta adivinhar o que {p2} está pensando em 3 tentativas.",
+        "requires": {
+          "minPlayers": 2,
+          "contact": []
+        }
+      },
+      {
+        "id": "aventureiros-005",
+        "text": "{p1} canta qualquer música e {p2} decide se é boa ou ruim.",
+        "requires": {
+          "minPlayers": 2,
+          "contact": []
+        }
+      },
+      {
+        "id": "aventureiros-006",
+        "text": "{p1} faz uma careta de susto quando {p2} bater palmas.",
+        "requires": {
+          "minPlayers": 2,
+          "contact": []
+        }
+      },
+      {
+        "id": "aventureiros-007",
+        "text": "{p1} obedece 3 pedidos de {p2} com os olhos fechados.",
+        "requires": {
+          "minPlayers": 2,
+          "contact": []
+        }
+      },
+      {
+        "id": "aventureiros-008",
+        "text": "{p1} fala somente em onomatopeias por 30 segundos.",
+        "requires": {
+          "minPlayers": 2,
+          "contact": []
+        }
+      },
+      {
+        "id": "aventureiros-009",
+        "text": "{p1} faz uma pose de super-herói por 20 segundos sem rir.",
+        "requires": {
+          "minPlayers": 2,
+          "contact": []
+        }
+      },
+      {
+        "id": "aventureiros-010",
+        "text": "{p1} tenta fazer 10 flexões sem parar enquanto {p2} conta.",
+        "requires": {
+          "minPlayers": 2,
+          "contact": []
+        }
+      },
+      {
+        "id": "aventureiros-011",
+        "text": "{p1} dança ao som da música que {p2} cantarolar.",
+        "requires": {
+          "minPlayers": 2,
+          "contact": []
+        }
+      },
+      {
+        "id": "aventureiros-012",
+        "text": "{p1} imita um animal escolhido por {p2} por 20 segundos.",
+        "requires": {
+          "minPlayers": 2,
+          "contact": []
+        }
+      },
+      {
+        "id": "aventureiros-013",
+        "text": "{p1} caminha em linha reta com os olhos fechados até {p2} dizer pare.",
+        "requires": {
+          "minPlayers": 2,
+          "contact": []
+        }
+      },
+      {
+        "id": "aventureiros-014",
+        "text": "{p1} faz uma careta de medo ao ver {p2}.",
+        "requires": {
+          "minPlayers": 2,
+          "contact": []
+        }
+      },
+      {
+        "id": "aventureiros-015",
+        "text": "{p1} balança o corpo em um ritmo diferente do que {p2} escolher.",
+        "requires": {
+          "minPlayers": 2,
+          "contact": []
+        }
+      },
+      {
+        "id": "aventureiros-016",
+        "text": "{p1} repete tudo o que {p2} disser por 20 segundos.",
+        "requires": {
+          "minPlayers": 2,
+          "contact": []
+        }
+      },
+      {
+        "id": "aventureiros-017",
+        "text": "{p1} tenta fazer {p2} rir sem usar palavras por 30 segundos.",
+        "requires": {
+          "minPlayers": 2,
+          "contact": []
+        }
+      },
+      {
+        "id": "aventureiros-018",
+        "text": "{p1} descreve uma aventura imaginária com {p2} como herói.",
+        "requires": {
+          "minPlayers": 2,
+          "contact": []
+        }
+      },
+      {
+        "id": "aventureiros-019",
+        "text": "{p1} finge que é um robô e obedece {p2} em voz mecanizada.",
+        "requires": {
+          "minPlayers": 2,
+          "contact": []
+        }
+      },
+      {
+        "id": "aventureiros-020",
+        "text": "{p1} faz uma pose de estátua e só pode sair quando {p2} rir.",
+        "requires": {
+          "minPlayers": 2,
+          "contact": []
+        }
+      },
+      {
+        "id": "aventureiros-021",
+        "text": "{p1} inventa 5 usos engraçados para um objeto que {p2} apontar.",
+        "requires": {
+          "minPlayers": 2,
+          "contact": []
+        }
+      },
+      {
+        "id": "aventureiros-022",
+        "text": "{p1} canta o nome de {p2} no estilo de uma ópera.",
+        "requires": {
+          "minPlayers": 2,
+          "contact": []
+        }
+      },
+      {
+        "id": "aventureiros-023",
+        "text": "{p1} tenta pular 10 vezes seguidas sem errar.",
+        "requires": {
+          "minPlayers": 2,
+          "contact": []
+        }
+      },
+      {
+        "id": "aventureiros-024",
+        "text": "{p1} faz uma careta de surpresa e pede para {p2} adivinhar o motivo.",
+        "requires": {
+          "minPlayers": 2,
+          "contact": []
+        }
+      },
+      {
+        "id": "aventureiros-025",
+        "text": "{p1} anda de costas 5 passos seguindo as instruções de {p2}.",
+        "requires": {
+          "minPlayers": 2,
+          "contact": []
+        }
+      },
+      {
+        "id": "aventureiros-026",
+        "text": "{p1} cria um grito de guerra junto com {p2}.",
+        "requires": {
+          "minPlayers": 2,
+          "contact": []
+        }
+      },
+      {
+        "id": "aventureiros-027",
+        "text": "{p1} imita a voz de {p2} por 20 segundos, com permissão.",
+        "requires": {
+          "minPlayers": 2,
+          "contact": []
+        }
+      },
+      {
+        "id": "aventureiros-028",
+        "text": "{p1} conta uma história de \"era uma vez\" envolvendo {p2}.",
+        "requires": {
+          "minPlayers": 2,
+          "contact": []
+        }
+      },
+      {
+        "id": "aventureiros-029",
+        "text": "{p1} tenta equilibrar um objeto imaginário na cabeça por 15s.",
+        "requires": {
+          "minPlayers": 2,
+          "contact": []
+        }
+      },
+      {
+        "id": "aventureiros-030",
+        "text": "{p1} faz uma dança de 20 segundos sem tirar os pés do lugar.",
+        "requires": {
+          "minPlayers": 2,
+          "contact": []
+        }
+      },
+      {
+        "id": "aventureiros-031",
+        "text": "{p1} descreve o que faria se fosse o dia mais engraçado do ano.",
+        "requires": {
+          "minPlayers": 2,
+          "contact": []
+        }
+      },
+      {
+        "id": "aventureiros-032",
+        "text": "{p1} pede 3 conselhos engraçados a {p2} e deve seguir um.",
+        "requires": {
+          "minPlayers": 2,
+          "contact": []
+        }
+      },
+      {
+        "id": "aventureiros-033",
+        "text": "{p1} tenta soletrar o nome de {p2} de trás para frente.",
+        "requires": {
+          "minPlayers": 2,
+          "contact": []
+        }
+      },
+      {
+        "id": "aventureiros-034",
+        "text": "{p1} faz uma careta de \"eu sei tudo\" e explica nada.",
+        "requires": {
+          "minPlayers": 2,
+          "contact": []
+        }
+      },
+      {
+        "id": "aventureiros-035",
+        "text": "{p1} inventa um superpoder para {p2} e demonstra.",
+        "requires": {
+          "minPlayers": 2,
+          "contact": []
+        }
+      },
+      {
+        "id": "aventureiros-036",
+        "text": "{p1} fica em silêncio por 20 segundos, mesmo se {p2} gritar.",
+        "requires": {
+          "minPlayers": 2,
+          "contact": []
+        }
+      },
+      {
+        "id": "aventureiros-037",
+        "text": "{p1} bate palmas em um ritmo e {p2} deve repetir.",
+        "requires": {
+          "minPlayers": 2,
+          "contact": []
+        }
+      },
+      {
+        "id": "aventureiros-038",
+        "text": "{p1} simula uma entrevista com {p2} por 30 segundos.",
+        "requires": {
+          "minPlayers": 2,
+          "contact": []
+        }
+      },
+      {
+        "id": "aventureiros-039",
+        "text": "{p1} corre no lugar por 15 segundos e depois fala normal.",
+        "requires": {
+          "minPlayers": 2,
+          "contact": []
+        }
+      },
+      {
+        "id": "aventureiros-040",
+        "text": "{p1} faz uma pose de detetive e investiga {p2}.",
+        "requires": {
+          "minPlayers": 2,
+          "contact": []
+        }
+      },
+      {
+        "id": "aventureiros-041",
+        "text": "{p1} tenta descrever {p2} usando só 3 palavras.",
+        "requires": {
+          "minPlayers": 2,
+          "contact": []
+        }
+      },
+      {
+        "id": "aventureiros-042",
+        "text": "{p1} cria um mapa imaginário para uma ilha chamada {p2}.",
+        "requires": {
+          "minPlayers": 2,
+          "contact": []
+        }
+      },
+      {
+        "id": "aventureiros-043",
+        "text": "{p1} imita um apresentador de TV anunciando {p2}.",
+        "requires": {
+          "minPlayers": 2,
+          "contact": []
+        }
+      },
+      {
+        "id": "aventureiros-044",
+        "text": "{p1} faz um gesto misterioso e pede para {p2} copiar.",
+        "requires": {
+          "minPlayers": 2,
+          "contact": []
+        }
+      },
+      {
+        "id": "aventureiros-045",
+        "text": "{p1} conta uma piada e, se ninguém rir, deve contar outra.",
+        "requires": {
+          "minPlayers": 2,
+          "contact": []
+        }
+      },
+      {
+        "id": "aventureiros-046",
+        "text": "{p1} finge que está em um filme de ação com {p2}.",
+        "requires": {
+          "minPlayers": 2,
+          "contact": []
+        }
+      },
+      {
+        "id": "aventureiros-047",
+        "text": "{p1} faz 10 agachamentos enquanto {p2} faz a contagem.",
+        "requires": {
+          "minPlayers": 2,
+          "contact": []
+        }
+      },
+      {
+        "id": "aventureiros-048",
+        "text": "{p1} pede a {p2} para escolher entre 3 desafios e faz um deles.",
+        "requires": {
+          "minPlayers": 2,
+          "contact": []
+        }
+      },
+      {
+        "id": "aventureiros-049",
+        "text": "{p1} inventa um nome de banda junto com {p2}.",
+        "requires": {
+          "minPlayers": 2,
+          "contact": []
+        }
+      },
+      {
+        "id": "aventureiros-050",
+        "text": "{p1} faz uma careta de vitória e comemora como se tivesse ganho.",
+        "requires": {
+          "minPlayers": 2,
+          "contact": []
+        }
+      }
+    ]
+  },
+  {
+    "name": "Românticos",
+    "description": "Desafios com pegada de filme romântico",
+    "cards": [
+      {
+        "id": "romanticos-001",
+        "text": "{p1} sussurra uma frase romântica no ouvido de {p2}.",
+        "requires": {
+          "minPlayers": 2,
+          "contact": []
+        }
+      },
+      {
+        "id": "romanticos-002",
+        "text": "{p1} abraça {p2} com carinho por 60 segundos.",
+        "requires": {
+          "minPlayers": 2,
+          "contact": [
+            [
+              1,
+              2
+            ]
+          ]
+        }
+      },
+      {
+        "id": "romanticos-003",
+        "text": "{p1} dá um beijo na bochecha de {p2} com carinho.",
+        "requires": {
+          "minPlayers": 2,
+          "contact": [
+            [
+              1,
+              2
+            ]
+          ]
+        }
+      },
+      {
+        "id": "romanticos-004",
+        "text": "{p1} diz \"eu te amo\" e fica em silêncio se {p2} não sorrir.",
+        "requires": {
+          "minPlayers": 2,
+          "contact": []
+        }
+      },
+      {
+        "id": "romanticos-005",
+        "text": "{p1} conta uma história engraçada da primeira vez que viu {p2}.",
+        "requires": {
+          "minPlayers": 2,
+          "contact": []
+        }
+      },
+      {
+        "id": "romanticos-006",
+        "text": "{p1} faz um beijo de 30 segundos na mão de {p2}.",
+        "requires": {
+          "minPlayers": 2,
+          "contact": [
+            [
+              1,
+              2
+            ]
+          ]
+        }
+      },
+      {
+        "id": "romanticos-007",
+        "text": "{p1} entrega um bilhete com 3 motivos para amar {p2}.",
+        "requires": {
+          "minPlayers": 2,
+          "contact": []
+        }
+      },
+      {
+        "id": "romanticos-008",
+        "text": "{p1} tenta emocionar {p2} apenas com o olhar por 15 segundos.",
+        "requires": {
+          "minPlayers": 2,
+          "contact": []
+        }
+      },
+      {
+        "id": "romanticos-009",
+        "text": "{p1} faz um discurso romântico de 45 segundos para {p2}.",
+        "requires": {
+          "minPlayers": 2,
+          "contact": []
+        }
+      },
+      {
+        "id": "romanticos-010",
+        "text": "{p1} trança uma coroa imaginária para {p2} em 20 segundos.",
+        "requires": {
+          "minPlayers": 2,
+          "contact": []
+        }
+      },
+      {
+        "id": "romanticos-011",
+        "text": "{p1} tenta um beijo perfeito com as bochechas encostadas nas de {p2}.",
+        "requires": {
+          "minPlayers": 2,
+          "contact": [
+            [
+              1,
+              2
+            ]
+          ]
+        }
+      },
+      {
+        "id": "romanticos-012",
+        "text": "{p1} faz uma reverência de cavalheiro trocando os papéis com {p2}.",
+        "requires": {
+          "minPlayers": 2,
+          "contact": []
+        }
+      },
+      {
+        "id": "romanticos-013",
+        "text": "{p1} dá uma massagem nas costas de {p2} por 2 minutos.",
+        "requires": {
+          "minPlayers": 2,
+          "contact": [
+            [
+              1,
+              2
+            ]
+          ]
+        }
+      },
+      {
+        "id": "romanticos-014",
+        "text": "{p1} conta o nome de todos os planetas antes que {p2} pisque.",
+        "requires": {
+          "minPlayers": 2,
+          "contact": []
+        }
+      },
+      {
+        "id": "romanticos-015",
+        "text": "{p1} faz uma pose dramática de estátua por 30 segundos.",
+        "requires": {
+          "minPlayers": 2,
+          "contact": []
+        }
+      },
+      {
+        "id": "romanticos-016",
+        "text": "{p1} canta \"ah, ah, ah\" em tom baixo por 20 segundos para {p2}.",
+        "requires": {
+          "minPlayers": 2,
+          "contact": []
+        }
+      },
+      {
+        "id": "romanticos-017",
+        "text": "{p1} coloca um lenço no cabelo de {p2}.",
+        "requires": {
+          "minPlayers": 2,
+          "contact": [
+            [
+              1,
+              2
+            ]
+          ]
+        }
+      },
+      {
+        "id": "romanticos-018",
+        "text": "{p1} diz 5 coisas que ama em {p2} em voz alta.",
+        "requires": {
+          "minPlayers": 2,
+          "contact": []
+        }
+      },
+      {
+        "id": "romanticos-019",
+        "text": "{p1} faz um discurso de 30 segundos sobre o amor verdadeiro.",
+        "requires": {
+          "minPlayers": 2,
+          "contact": []
+        }
+      },
+      {
+        "id": "romanticos-020",
+        "text": "{p1} fecha os olhos e pede para {p2} guiar seus passos por 15s.",
+        "requires": {
+          "minPlayers": 2,
+          "contact": [
+            [
+              1,
+              2
+            ]
+          ]
+        }
+      },
+      {
+        "id": "romanticos-021",
+        "text": "{p1} declama a primeira linha de um poema para {p2}.",
+        "requires": {
+          "minPlayers": 2,
+          "contact": []
+        }
+      },
+      {
+        "id": "romanticos-022",
+        "text": "{p1} segura a mão de {p2} e caminha devagar pela sala.",
+        "requires": {
+          "minPlayers": 2,
+          "contact": [
+            [
+              1,
+              2
+            ]
+          ]
+        }
+      },
+      {
+        "id": "romanticos-023",
+        "text": "{p1} faz um carinho no rosto de {p2} e sorri.",
+        "requires": {
+          "minPlayers": 2,
+          "contact": [
+            [
+              1,
+              2
+            ]
+          ]
+        }
+      },
+      {
+        "id": "romanticos-024",
+        "text": "{p1} inventa um final feliz para uma história com {p2}.",
+        "requires": {
+          "minPlayers": 2,
+          "contact": []
+        }
+      },
+      {
+        "id": "romanticos-025",
+        "text": "{p1} canta uma música de amor com {p2} em dueto.",
+        "requires": {
+          "minPlayers": 2,
+          "contact": []
+        }
+      },
+      {
+        "id": "romanticos-026",
+        "text": "{p1} faz uma promessa de guardar um segredo de {p2}.",
+        "requires": {
+          "minPlayers": 2,
+          "contact": []
+        }
+      },
+      {
+        "id": "romanticos-027",
+        "text": "{p1} escreve no ar o nome de {p2} com letras grandes.",
+        "requires": {
+          "minPlayers": 2,
+          "contact": []
+        }
+      },
+      {
+        "id": "romanticos-028",
+        "text": "{p1} pede para {p2} escolher entre um abraço ou um elogio.",
+        "requires": {
+          "minPlayers": 2,
+          "contact": []
+        }
+      },
+      {
+        "id": "romanticos-029",
+        "text": "{p1} fala em voz baixa uma frase que deixaria {p2} corar.",
+        "requires": {
+          "minPlayers": 2,
+          "contact": []
+        }
+      },
+      {
+        "id": "romanticos-030",
+        "text": "{p1} encosta a mão na mão de {p2} e não solta por 30 segundos.",
+        "requires": {
+          "minPlayers": 2,
+          "contact": [
+            [
+              1,
+              2
+            ]
+          ]
+        }
+      },
+      {
+        "id": "romanticos-031",
+        "text": "{p1} descreve o beijo mais carinhoso que pode imaginar.",
+        "requires": {
+          "minPlayers": 2,
+          "contact": []
+        }
+      },
+      {
+        "id": "romanticos-032",
+        "text": "{p1} agradece a {p2} por algo que só vocês dois sabem.",
+        "requires": {
+          "minPlayers": 2,
+          "contact": []
+        }
+      },
+      {
+        "id": "romanticos-033",
+        "text": "{p1} faz uma serenata de 15 segundos com palmas suaves.",
+        "requires": {
+          "minPlayers": 2,
+          "contact": []
+        }
+      },
+      {
+        "id": "romanticos-034",
+        "text": "{p1} coloca a mão no coração e diz algo sincero a {p2}.",
+        "requires": {
+          "minPlayers": 2,
+          "contact": []
+        }
+      },
+      {
+        "id": "romanticos-035",
+        "text": "{p1} sussurra o apelido carinhoso de {p2}.",
+        "requires": {
+          "minPlayers": 2,
+          "contact": []
+        }
+      },
+      {
+        "id": "romanticos-036",
+        "text": "{p1} abraça {p2} pela frente e balança devagar por 20s.",
+        "requires": {
+          "minPlayers": 2,
+          "contact": [
+            [
+              1,
+              2
+            ]
+          ]
+        }
+      },
+      {
+        "id": "romanticos-037",
+        "text": "{p1} pede para {p2} fechar os olhos e descreve o céu.",
+        "requires": {
+          "minPlayers": 2,
+          "contact": []
+        }
+      },
+      {
+        "id": "romanticos-038",
+        "text": "{p1} faz um elogio do jeito que {p2} gosta de ouvir.",
+        "requires": {
+          "minPlayers": 2,
+          "contact": []
+        }
+      },
+      {
+        "id": "romanticos-039",
+        "text": "{p1} entrega uma estrela imaginária a {p2}.",
+        "requires": {
+          "minPlayers": 2,
+          "contact": []
+        }
+      },
+      {
+        "id": "romanticos-040",
+        "text": "{p1} diz algo que faria {p2} sorrir mesmo de mau humor.",
+        "requires": {
+          "minPlayers": 2,
+          "contact": []
+        }
+      },
+      {
+        "id": "romanticos-041",
+        "text": "{p1} faz uma careta de apaixonado e segura por 5 segundos.",
+        "requires": {
+          "minPlayers": 2,
+          "contact": []
+        }
+      },
+      {
+        "id": "romanticos-042",
+        "text": "{p1} faz um juramento de amizade eterna a {p2}.",
+        "requires": {
+          "minPlayers": 2,
+          "contact": []
+        }
+      },
+      {
+        "id": "romanticos-043",
+        "text": "{p1} dança com {p2} bem devagar, sem música.",
+        "requires": {
+          "minPlayers": 2,
+          "contact": [
+            [
+              1,
+              2
+            ]
+          ]
+        }
+      },
+      {
+        "id": "romanticos-044",
+        "text": "{p1} pergunta a {p2} qual foi o melhor momento da noite.",
+        "requires": {
+          "minPlayers": 2,
+          "contact": []
+        }
+      },
+      {
+        "id": "romanticos-045",
+        "text": "{p1} faz carinho nos cabelos de {p2} por 15 segundos.",
+        "requires": {
+          "minPlayers": 2,
+          "contact": [
+            [
+              1,
+              2
+            ]
+          ]
+        }
+      },
+      {
+        "id": "romanticos-046",
+        "text": "{p1} segura o rosto de {p2} e diz uma frase sincera.",
+        "requires": {
+          "minPlayers": 2,
+          "contact": [
+            [
+              1,
+              2
+            ]
+          ]
+        }
+      },
+      {
+        "id": "romanticos-047",
+        "text": "{p1} canta o refrão de uma música escolhida por {p2}.",
+        "requires": {
+          "minPlayers": 2,
+          "contact": []
+        }
+      },
+      {
+        "id": "romanticos-048",
+        "text": "{p1} faz um \"contrato\" de 3 cláusulas com {p2} em voz alta.",
+        "requires": {
+          "minPlayers": 2,
+          "contact": []
+        }
+      },
+      {
+        "id": "romanticos-049",
+        "text": "{p1} inventa um apelido para {p2} e o usa até o fim da rodada.",
+        "requires": {
+          "minPlayers": 2,
+          "contact": []
+        }
+      },
+      {
+        "id": "romanticos-050",
+        "text": "{p1} olha nos olhos de {p2} e diz \"obrigado por isso\".",
+        "requires": {
+          "minPlayers": 2,
+          "contact": []
+        }
+      },
+      {
+        "id": "romanticos-051",
+        "text": "{p1} termina com um abraço apertado e prolongado em {p2}.",
+        "requires": {
+          "minPlayers": 2,
+          "contact": [
+            [
+              1,
+              2
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "Desafiadores",
+    "description": "Os mais difíceis — ou engraçados demais!",
+    "cards": [
+      {
+        "id": "desafiadores-001",
+        "text": "{p1} fica na ponta dos pés enquanto {p2} conta até 30.",
+        "requires": {
+          "minPlayers": 2,
+          "contact": []
+        }
+      },
+      {
+        "id": "desafiadores-002",
+        "text": "{p1} segue 3 instruções engraçadas dadas por {p2}.",
+        "requires": {
+          "minPlayers": 2,
+          "contact": []
+        }
+      },
+      {
+        "id": "desafiadores-003",
+        "text": "{p1} fala só em onomatopeias por 30 segundos.",
+        "requires": {
+          "minPlayers": 2,
+          "contact": []
+        }
+      },
+      {
+        "id": "desafiadores-004",
+        "text": "{p1} faz uma pose de vilão dramático por 20 segundos sem rir.",
+        "requires": {
+          "minPlayers": 2,
+          "contact": []
+        }
+      },
+      {
+        "id": "desafiadores-005",
+        "text": "{p1} tenta um beijo perfeito com o nariz encostado no de {p2}.",
+        "requires": {
+          "minPlayers": 2,
+          "contact": [
+            [
+              1,
+              2
+            ]
+          ]
+        }
+      },
+      {
+        "id": "desafiadores-006",
+        "text": "{p1} dá um abraço bem apertado em {p2} por 45 segundos.",
+        "requires": {
+          "minPlayers": 2,
+          "contact": [
+            [
+              1,
+              2
+            ]
+          ]
+        }
+      },
+      {
+        "id": "desafiadores-007",
+        "text": "{p1} faz uma careta de pânico ao ouvir {p2} gritar.",
+        "requires": {
+          "minPlayers": 2,
+          "contact": []
+        }
+      },
+      {
+        "id": "desafiadores-008",
+        "text": "{p1} lista 5 motivos para admirar {p2} em voz alta.",
+        "requires": {
+          "minPlayers": 2,
+          "contact": []
+        }
+      },
+      {
+        "id": "desafiadores-009",
+        "text": "{p1} dança em ritmo oposto ao que {p2} bater palmas.",
+        "requires": {
+          "minPlayers": 2,
+          "contact": []
+        }
+      },
+      {
+        "id": "desafiadores-010",
+        "text": "{p1} tenta um beijo perfeito com a bochecha encostada na de {p2}.",
+        "requires": {
+          "minPlayers": 2,
+          "contact": [
+            [
+              1,
+              2
+            ]
+          ]
+        }
+      },
+      {
+        "id": "desafiadores-011",
+        "text": "{p1} faz um discurso de 30 segundos sobre amizade verdadeira.",
+        "requires": {
+          "minPlayers": 2,
+          "contact": []
+        }
+      },
+      {
+        "id": "desafiadores-012",
+        "text": "{p1} fecha os olhos e segue a voz de {p2} por 15 segundos.",
+        "requires": {
+          "minPlayers": 2,
+          "contact": []
+        }
+      },
+      {
+        "id": "desafiadores-013",
+        "text": "{p1} faz 20 agachamentos sem parar enquanto {p2} conta.",
+        "requires": {
+          "minPlayers": 2,
+          "contact": []
+        }
+      },
+      {
+        "id": "desafiadores-014",
+        "text": "{p1} faz uma careta de \"eu te amo\" com a boca cheia de ar.",
+        "requires": {
+          "minPlayers": 2,
+          "contact": []
+        }
+      },
+      {
+        "id": "desafiadores-015",
+        "text": "{p1} dança ao som da música mental que {p2} escolher.",
+        "requires": {
+          "minPlayers": 2,
+          "contact": []
+        }
+      },
+      {
+        "id": "desafiadores-016",
+        "text": "{p1} canta um jingle inventado e {p2} dá a nota.",
+        "requires": {
+          "minPlayers": 2,
+          "contact": []
+        }
+      },
+      {
+        "id": "desafiadores-017",
+        "text": "{p1} faz um discurso solene de 45 segundos como se fosse juiz.",
+        "requires": {
+          "minPlayers": 2,
+          "contact": []
+        }
+      },
+      {
+        "id": "desafiadores-018",
+        "text": "{p1} equilibra uma perna no ar enquanto {p2} conta até 25.",
+        "requires": {
+          "minPlayers": 2,
+          "contact": []
+        }
+      },
+      {
+        "id": "desafiadores-019",
+        "text": "{p1} conta até 20, fecha os olhos e fala a primeira coisa que lembrou de {p2}.",
+        "requires": {
+          "minPlayers": 2,
+          "contact": []
+        }
+      },
+      {
+        "id": "desafiadores-020",
+        "text": "{p1} repete sem errar uma frase difícil que {p2} disser.",
+        "requires": {
+          "minPlayers": 2,
+          "contact": []
+        }
+      },
+      {
+        "id": "desafiadores-021",
+        "text": "{p1} tenta fazer 15 flexões seguidas sem parar.",
+        "requires": {
+          "minPlayers": 2,
+          "contact": []
+        }
+      },
+      {
+        "id": "desafiadores-022",
+        "text": "{p1} imita {p2} por 30 segundos, sem imitar a voz.",
+        "requires": {
+          "minPlayers": 2,
+          "contact": []
+        }
+      },
+      {
+        "id": "desafiadores-023",
+        "text": "{p1} fica em silêncio por 30 segundos, mesmo com {p2} provocando.",
+        "requires": {
+          "minPlayers": 2,
+          "contact": []
+        }
+      },
+      {
+        "id": "desafiadores-024",
+        "text": "{p1} caminha de costas 10 passos com {p2} dando as direções.",
+        "requires": {
+          "minPlayers": 2,
+          "contact": []
+        }
+      },
+      {
+        "id": "desafiadores-025",
+        "text": "{p1} resolve 5 contas de multiplicação que {p2} disser.",
+        "requires": {
+          "minPlayers": 2,
+          "contact": []
+        }
+      },
+      {
+        "id": "desafiadores-026",
+        "text": "{p1} faz uma pose de estátua até {p2} dizer \"pode sair\".",
+        "requires": {
+          "minPlayers": 2,
+          "contact": []
+        }
+      },
+      {
+        "id": "desafiadores-027",
+        "text": "{p1} tenta acertar 3 arremessos imaginários de cesta.",
+        "requires": {
+          "minPlayers": 2,
+          "contact": []
+        }
+      },
+      {
+        "id": "desafiadores-028",
+        "text": "{p1} soletra o nome completo de {p2} de trás para frente.",
+        "requires": {
+          "minPlayers": 2,
+          "contact": []
+        }
+      },
+      {
+        "id": "desafiadores-029",
+        "text": "{p1} inventa 10 rimas com o nome de {p2} em 30 segundos.",
+        "requires": {
+          "minPlayers": 2,
+          "contact": []
+        }
+      },
+      {
+        "id": "desafiadores-030",
+        "text": "{p1} aguenta olhar nos olhos de {p2} por 45 segundos sem piscar.",
+        "requires": {
+          "minPlayers": 2,
+          "contact": []
+        }
+      },
+      {
+        "id": "desafiadores-031",
+        "text": "{p1} faz uma careta diferente a cada 3 segundos por 30s.",
+        "requires": {
+          "minPlayers": 2,
+          "contact": []
+        }
+      },
+      {
+        "id": "desafiadores-032",
+        "text": "{p1} canta em voz alta sem usar as palavras da música.",
+        "requires": {
+          "minPlayers": 2,
+          "contact": []
+        }
+      },
+      {
+        "id": "desafiadores-033",
+        "text": "{p1} tenta equilibrar 3 objetos imaginários nas mãos.",
+        "requires": {
+          "minPlayers": 2,
+          "contact": []
+        }
+      },
+      {
+        "id": "desafiadores-034",
+        "text": "{p1} descreve {p2} com apenas 5 adjetivos em 15 segundos.",
+        "requires": {
+          "minPlayers": 2,
+          "contact": []
+        }
+      },
+      {
+        "id": "desafiadores-035",
+        "text": "{p1} dança 30 segundos sem tirar os pés do chão.",
+        "requires": {
+          "minPlayers": 2,
+          "contact": []
+        }
+      },
+      {
+        "id": "desafiadores-036",
+        "text": "{p1} faz uma entrevista rápida com {p2} e deve manter a seriedade.",
+        "requires": {
+          "minPlayers": 2,
+          "contact": []
+        }
+      },
+      {
+        "id": "desafiadores-037",
+        "text": "{p1} obedece a uma ordem engraçada de {p2} sem reclamar.",
+        "requires": {
+          "minPlayers": 2,
+          "contact": []
+        }
+      },
+      {
+        "id": "desafiadores-038",
+        "text": "{p1} tenta lembrar de 10 coisas que {p2} falou hoje.",
+        "requires": {
+          "minPlayers": 2,
+          "contact": []
+        }
+      },
+      {
+        "id": "desafiadores-039",
+        "text": "{p1} faz um discurso de 1 minuto sobre por que {p2} é especial.",
+        "requires": {
+          "minPlayers": 2,
+          "contact": []
+        }
+      },
+      {
+        "id": "desafiadores-040",
+        "text": "{p1} aguenta rir sem fazer barulho por 20 segundos.",
+        "requires": {
+          "minPlayers": 2,
+          "contact": []
+        }
+      },
+      {
+        "id": "desafiadores-041",
+        "text": "{p1} conta uma história de suspense com {p2} no papel principal.",
+        "requires": {
+          "minPlayers": 2,
+          "contact": []
+        }
+      },
+      {
+        "id": "desafiadores-042",
+        "text": "{p1} inventa um novo nome para {p2} e justifica em 20 segundos.",
+        "requires": {
+          "minPlayers": 2,
+          "contact": []
+        }
+      },
+      {
+        "id": "desafiadores-043",
+        "text": "{p1} faz 3 poses dramáticas seguidas para {p2}.",
+        "requires": {
+          "minPlayers": 2,
+          "contact": []
+        }
+      },
+      {
+        "id": "desafiadores-044",
+        "text": "{p1} tenta adivinhar a idade que {p2} tem em 3 tentativas.",
+        "requires": {
+          "minPlayers": 2,
+          "contact": []
+        }
+      },
+      {
+        "id": "desafiadores-045",
+        "text": "{p1} fala uma frase completa com 10 palavras que comecem com a mesma letra.",
+        "requires": {
+          "minPlayers": 2,
+          "contact": []
+        }
+      },
+      {
+        "id": "desafiadores-046",
+        "text": "{p1} segura a respiração por 20 segundos e depois elogia {p2}.",
+        "requires": {
+          "minPlayers": 2,
+          "contact": []
+        }
+      },
+      {
+        "id": "desafiadores-047",
+        "text": "{p1} faz uma careta de felicidade extrema por 15 segundos.",
+        "requires": {
+          "minPlayers": 2,
+          "contact": []
+        }
+      },
+      {
+        "id": "desafiadores-048",
+        "text": "{p1} dança com {p2} imitando um robô com defeito.",
+        "requires": {
+          "minPlayers": 2,
+          "contact": [
+            [
+              1,
+              2
+            ]
+          ]
+        }
+      },
+      {
+        "id": "desafiadores-049",
+        "text": "{p1} cria um desafio extra para {p2} e aceita o resultado.",
+        "requires": {
+          "minPlayers": 2,
+          "contact": []
+        }
+      },
+      {
+        "id": "desafiadores-050",
+        "text": "{p1} encerra a rodada com a frase mais engraçada que conseguir.",
+        "requires": {
+          "minPlayers": 2,
+          "contact": []
+        }
+      }
+    ]
+  },
+  {
+    "name": "Picantes 18+",
+    "description": "Cartas ousadas para qualquer combinação de jogadores",
+    "cards": [
+      {
+        "id": "picantes-001",
+        "text": "{p1}, faça uma massagem de um minuto no couro cabeludo de {p2}, em silêncio total, e finja que é um spa caríssimo.",
+        "requires": {
+          "minPlayers": 2,
+          "contact": [
+            [
+              1,
+              2
+            ]
+          ]
+        }
+      },
+      {
+        "id": "picantes-002",
+        "text": "{p1}, sussurre no ouvido de {p2} a frase mais ousada que você consegue dizer sem rir; se rir, repita uma vez.",
+        "requires": {
+          "minPlayers": 2,
+          "contact": [
+            [
+              1,
+              2
+            ]
+          ]
+        }
+      },
+      {
+        "id": "picantes-003",
+        "text": "{p1}, retire uma peça de roupa sua e a transforme em acessório da rodada, com direito a uma pose de novela.",
+        "requires": {
+          "minPlayers": 2,
+          "contact": []
+        }
+      },
+      {
+        "id": "picantes-004",
+        "text": "{p1}, olhe nos olhos de {p2} por 60 segundos sem falar e sem rir; se aguentar, peça um beijo de prêmio.",
+        "requires": {
+          "minPlayers": 2,
+          "contact": [
+            [
+              1,
+              2
+            ]
+          ]
+        }
+      },
+      {
+        "id": "picantes-005",
+        "text": "{p1}, descreva em uma frase o melhor beijo da noite sem usar a palavra beijo, e depois mostre a {p2} com um selinho de 5 segundos.",
+        "requires": {
+          "minPlayers": 2,
+          "contact": [
+            [
+              1,
+              2
+            ]
+          ]
+        }
+      },
+      {
+        "id": "picantes-006",
+        "text": "{p1}, coloque sua música mais romântica e dance sozinho por 20 segundos, convidando {p2} só com o olhar.",
+        "requires": {
+          "minPlayers": 2,
+          "contact": []
+        }
+      },
+      {
+        "id": "picantes-007",
+        "text": "{p1}, escreva numa folha algo ousado que sempre quis dizer, dobre e entregue a {p2} para ler depois.",
+        "requires": {
+          "minPlayers": 2,
+          "contact": []
+        }
+      },
+      {
+        "id": "picantes-008",
+        "text": "{p1}, elogie {p2} três vezes; o terceiro elogio precisa ser sobre algo que {p2} faz achando que ninguém viu.",
+        "requires": {
+          "minPlayers": 2,
+          "contact": []
+        }
+      },
+      {
+        "id": "picantes-009",
+        "text": "{p1}, sente no colo de {p2} por 15 segundos como se fosse um trono e agradeça com um selinho.",
+        "requires": {
+          "minPlayers": 2,
+          "contact": [
+            [
+              1,
+              2
+            ]
+          ]
+        }
+      },
+      {
+        "id": "picantes-010",
+        "text": "{p1}, escolha uma peça de roupa de {p2}, vista por cima da sua e desfile 10 segundos como se fosse passarela.",
+        "requires": {
+          "minPlayers": 2,
+          "contact": [
+            [
+              1,
+              2
+            ]
+          ]
+        }
+      },
+      {
+        "id": "picantes-011",
+        "text": "{p1}, confesse a mentira mais inocente que já contou só para conseguir um abraço, e conte a verdade agora.",
+        "requires": {
+          "minPlayers": 2,
+          "contact": []
+        }
+      },
+      {
+        "id": "picantes-012",
+        "text": "{p1}, faça uma massagem nos ombros de {p2} por 45 segundos enquanto repete: você merece um dia de spa.",
+        "requires": {
+          "minPlayers": 2,
+          "contact": [
+            [
+              1,
+              2
+            ]
+          ]
+        }
+      },
+      {
+        "id": "picantes-013",
+        "text": "{p1}, mande um beijo no ar, segure por três segundos e diga para quem é sem falar o nome.",
+        "requires": {
+          "minPlayers": 2,
+          "contact": []
+        }
+      },
+      {
+        "id": "picantes-014",
+        "text": "{p1}, confesse se já fingiu não perceber um flerte de {p2} só para deixar a brincadeira durar mais.",
+        "requires": {
+          "minPlayers": 2,
+          "contact": []
+        }
+      },
+      {
+        "id": "picantes-015",
+        "text": "{p1}, faça sua melhor cara de apaixonado, tire uma foto e peça a {p2} para dar uma nota de 0 a 10.",
+        "requires": {
+          "minPlayers": 2,
+          "contact": []
+        }
+      },
+      {
+        "id": "picantes-016",
+        "text": "{p1} e {p2} ficam frente a frente por 30 segundos só olhando; depois {p1} beija {p2} no lugar que {p2} indicar com um gesto.",
+        "requires": {
+          "minPlayers": 2,
+          "contact": [
+            [
+              1,
+              2
+            ]
+          ]
+        }
+      },
+      {
+        "id": "picantes-017",
+        "text": "{p1} sussurra algo que faça {p2} corar, e {p2} responde em 5 segundos sem rir; se rir, troca-se a vez.",
+        "requires": {
+          "minPlayers": 2,
+          "contact": [
+            [
+              1,
+              2
+            ]
+          ]
+        }
+      },
+      {
+        "id": "picantes-018",
+        "text": "{p1} coloca uma gota de chocolate no lábio de {p2} e a beija para tirar; {p2} pode pedir uma segunda gota.",
+        "requires": {
+          "minPlayers": 2,
+          "contact": [
+            [
+              1,
+              2
+            ]
+          ]
+        }
+      },
+      {
+        "id": "picantes-019",
+        "text": "{p1} faz uma massagem nas costas de {p2} por um minuto; {p2} tem direito a pedir mais uma vez.",
+        "requires": {
+          "minPlayers": 2,
+          "contact": [
+            [
+              1,
+              2
+            ]
+          ]
+        }
+      },
+      {
+        "id": "picantes-020",
+        "text": "{p1} e {p2} dançam 20 segundos sem música com a testa encostada, e {p2} decide quando parar.",
+        "requires": {
+          "minPlayers": 2,
+          "contact": [
+            [
+              1,
+              2
+            ]
+          ]
+        }
+      },
+      {
+        "id": "picantes-021",
+        "text": "{p1} escreve a palavra meu nas costas de {p2} com o dedo; {p2} adivinha e ganha um beijo de 10 segundos.",
+        "requires": {
+          "minPlayers": 2,
+          "contact": [
+            [
+              1,
+              2
+            ]
+          ]
+        }
+      },
+      {
+        "id": "picantes-022",
+        "text": "{p1} escolhe uma peça de roupa de {p2} para vestir até a próxima rodada, e {p2} escolhe uma de {p1} em troca.",
+        "requires": {
+          "minPlayers": 2,
+          "contact": [
+            [
+              1,
+              2
+            ]
+          ]
+        }
+      },
+      {
+        "id": "picantes-023",
+        "text": "{p1} mostra a {p2} a última foto que tirou de {p2} e explica por que a guardou; {p2} pode pedir uma nova agora.",
+        "requires": {
+          "minPlayers": 2,
+          "contact": []
+        }
+      },
+      {
+        "id": "picantes-024",
+        "text": "{p1} faz {p2} rir com o pior elogio possível e em seguida dá um elogio verdadeiro olhando nos olhos.",
+        "requires": {
+          "minPlayers": 2,
+          "contact": []
+        }
+      },
+      {
+        "id": "picantes-025",
+        "text": "{p1} e {p2} fecham os olhos por 10 segundos e dizem ao mesmo tempo o que mais gostam um no outro; se bater, tem beijo de comemoração.",
+        "requires": {
+          "minPlayers": 2,
+          "contact": [
+            [
+              1,
+              2
+            ]
+          ]
+        }
+      },
+      {
+        "id": "picantes-026",
+        "text": "{p1} guia as mãos de {p2} sem falar para mostrar como gosta de ser abraçado, e {p2} devolve o movimento.",
+        "requires": {
+          "minPlayers": 2,
+          "contact": [
+            [
+              1,
+              2
+            ]
+          ]
+        }
+      },
+      {
+        "id": "picantes-027",
+        "text": "{p1} retira uma peça de roupa de {p2} somente se {p2} concordar e a devolve com um beijo na mão, estilo cavalheiro de novela.",
+        "requires": {
+          "minPlayers": 2,
+          "contact": [
+            [
+              1,
+              2
+            ]
+          ]
+        }
+      },
+      {
+        "id": "picantes-028",
+        "text": "{p1} e {p2} recriam o primeiro beijo com narração dramática de {p2}, como se fosse o trailer do maior filme romântico.",
+        "requires": {
+          "minPlayers": 2,
+          "contact": [
+            [
+              1,
+              2
+            ]
+          ]
+        }
+      },
+      {
+        "id": "picantes-029",
+        "text": "{p1} faz uma pergunta ousada a {p2}; {p2} responde em até 10 segundos com a primeira coisa que vier à mente.",
+        "requires": {
+          "minPlayers": 2,
+          "contact": []
+        }
+      },
+      {
+        "id": "picantes-030",
+        "text": "{p1} e {p2} montam juntos uma playlist chamada depois que a luz baixa com três músicas, e {p1} escolhe a última.",
+        "requires": {
+          "minPlayers": 2,
+          "contact": []
+        }
+      },
+      {
+        "id": "picantes-031",
+        "text": "{p1} escolhe entre {p2} e {p3} para receber um beijo na bochecha.",
+        "requires": {
+          "minPlayers": 3,
+          "contact": [
+            {
+              "anyOf": [
+                [
+                  1,
+                  2
+                ],
+                [
+                  1,
+                  3
+                ]
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "id": "picantes-032",
+        "text": "{p1} e {p2} dançam uma música lenta por 30 segundos enquanto {p3} escolhe a música e aplaude.",
+        "requires": {
+          "minPlayers": 3,
+          "contact": [
+            [
+              1,
+              2
+            ]
+          ]
+        }
+      },
+      {
+        "id": "picantes-033",
+        "text": "{p1} sussurra uma confissão picante no ouvido de {p2}, e {p2} decide se revela o assunto em voz alta para {p3} — revelar só se quiser.",
+        "requires": {
+          "minPlayers": 3,
+          "contact": [
+            [
+              1,
+              2
+            ]
+          ]
+        }
+      },
+      {
+        "id": "picantes-034",
+        "text": "{p3} faz uma massagem de 20 segundos nas mãos de {p1}, enquanto {p2} cronometra e interrompe se {p1} pedir.",
+        "requires": {
+          "minPlayers": 3,
+          "contact": [
+            [
+              1,
+              3
+            ]
+          ]
+        }
+      },
+      {
+        "id": "picantes-035",
+        "text": "Votação secreta: {p1}, {p2} e {p3} elegem quem do trio tem o sorriso mais contagiante; o eleito recebe um beijo na mão de cada um que topou.",
+        "requires": {
+          "minPlayers": 3,
+          "contact": []
+        }
+      },
+      {
+        "id": "picantes-036",
+        "text": "{p2} tira uma peça de sua escolha, como jaqueta ou chapéu, e {p1} e {p3} têm 10 segundos para elogiar o look.",
+        "requires": {
+          "minPlayers": 3,
+          "contact": []
+        }
+      },
+      {
+        "id": "picantes-037",
+        "text": "{p1} e {p3} trocam um olhar de 10 segundos em silêncio enquanto {p2} narra a cena como se fosse o trailer de um filme romântico.",
+        "requires": {
+          "minPlayers": 3,
+          "contact": []
+        }
+      },
+      {
+        "id": "picantes-038",
+        "text": "{p2} escolhe entre {p1} e {p3} quem recebe um beijo na mão, e o outro faz uma reverência dramática; quem não quiser beijar pode trocar por um cumprimento.",
+        "requires": {
+          "minPlayers": 3,
+          "contact": [
+            {
+              "anyOf": [
+                [
+                  2,
+                  1
+                ],
+                [
+                  2,
+                  3
+                ]
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "id": "picantes-039",
+        "text": "{p1} conta uma fantasia de viagem ou encontro dos sonhos em 20 segundos, e {p2} e {p3} votam qual foi a mais criativa.",
+        "requires": {
+          "minPlayers": 3,
+          "contact": []
+        }
+      },
+      {
+        "id": "picantes-040",
+        "text": "{p3} pode dar um selinho em {p1} ou {p2}, desde que a outra pessoa concorde com um gesto de OK antes.",
+        "requires": {
+          "minPlayers": 3,
+          "contact": [
+            {
+              "anyOf": [
+                [
+                  3,
+                  1
+                ],
+                [
+                  3,
+                  2
+                ]
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "id": "picantes-041",
+        "text": "{p1}, {p2} e {p3} formam uma roda e, ao som de palmas, cada um diz uma qualidade do colega da direita — sem toque físico obrigatório.",
+        "requires": {
+          "minPlayers": 3,
+          "contact": []
+        }
+      },
+      {
+        "id": "picantes-042",
+        "text": "{p1} faz uma massagem de ombros de 15 segundos em {p2} enquanto {p3} escolhe a música e aplaude.",
+        "requires": {
+          "minPlayers": 3,
+          "contact": [
+            [
+              1,
+              2
+            ]
+          ]
+        }
+      },
+      {
+        "id": "picantes-043",
+        "text": "{p1} e {p2} dançam bem de perto, com folga e consentimento, por 20 segundos enquanto {p3} e {p4} escolhem a música e cantam junto.",
+        "requires": {
+          "minPlayers": 4,
+          "contact": [
+            [
+              1,
+              2
+            ]
+          ]
+        }
+      },
+      {
+        "id": "picantes-044",
+        "text": "Cada um dos quatro escreve num papel o nome de quem tem o 'olhar mais perigoso' da roda; {p1} lê os votos em voz alta e ninguém precisa justificar nada.",
+        "requires": {
+          "minPlayers": 4,
+          "contact": []
+        }
+      },
+      {
+        "id": "picantes-045",
+        "text": "{p1} beija a mão de {p2}, {p2} beija a mão de {p3}, {p3} beija a mão de {p4} e {p4} devolve um beijo na bochecha para {p1}.",
+        "requires": {
+          "minPlayers": 4,
+          "contact": "ring"
+        }
+      },
+      {
+        "id": "picantes-046",
+        "text": "{p4} tira uma peça de roupa de sua escolha e {p1}, {p2} e {p3} têm 15 segundos para criar um elogio em rima.",
+        "requires": {
+          "minPlayers": 4,
+          "contact": []
+        }
+      },
+      {
+        "id": "picantes-047",
+        "text": "{p1} e {p3} trocam uma confissão picante em voz baixa, e {p2} e {p4} tentam adivinhar o assunto sem ouvir os detalhes.",
+        "requires": {
+          "minPlayers": 4,
+          "contact": [
+            [
+              1,
+              3
+            ]
+          ]
+        }
+      },
+      {
+        "id": "picantes-048",
+        "text": "Rodízio de massagem nas mãos: {p1} para {p2}, {p2} para {p3}, {p3} para {p4} e {p4} para {p1}, 10 segundos cada.",
+        "requires": {
+          "minPlayers": 4,
+          "contact": "ring"
+        }
+      },
+      {
+        "id": "picantes-049",
+        "text": "{p2} escolhe entre {p1}, {p3} e {p4} quem recebe um abraço de 10 segundos; quem não quiser pode trocar por um cumprimento efusivo.",
+        "requires": {
+          "minPlayers": 4,
+          "contact": [
+            {
+              "anyOf": [
+                [
+                  2,
+                  1
+                ],
+                [
+                  2,
+                  3
+                ],
+                [
+                  2,
+                  4
+                ]
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "id": "picantes-050",
+        "text": "{p1}, {p2}, {p3} e {p4} fazem uma roda de 'quem é mais provável de...' com tema picante escolhido por {p4}; ninguém é obrigado a responder.",
+        "requires": {
+          "minPlayers": 4,
+          "contact": []
+        }
+      },
+      {
+        "id": "picantes-051",
+        "text": "{p3} dança 15 segundos com {p1} e depois 15 segundos com {p2}, enquanto {p4} faz o papel de jurado e anuncia o melhor passo — sem contato se alguém não quiser.",
+        "requires": {
+          "minPlayers": 4,
+          "contact": [
+            [
+              1,
+              3
+            ],
+            [
+              2,
+              3
+            ]
+          ]
+        }
+      },
+      {
+        "id": "picantes-052",
+        "text": "{p1} sussurra uma frase de flerte para {p4}, que responde com outra frase; {p2} e {p3} aplaudem a performance.",
+        "requires": {
+          "minPlayers": 4,
+          "contact": [
+            [
+              1,
+              4
+            ]
+          ]
+        }
+      },
+      {
+        "id": "picantes-053",
+        "text": "{p2} e {p4} são a plateia: {p1} e {p3} têm 30 segundos para inventar uma cantada elegante para o grupo, votada por todos.",
+        "requires": {
+          "minPlayers": 4,
+          "contact": []
+        }
+      },
+      {
+        "id": "picantes-054",
+        "text": "{p1}, {p2}, {p3} e {p4} se sentam em círculo e, um por um, dizem o que imaginam que os outros estão pensando — versão picante e fofa, sem exposição real.",
+        "requires": {
+          "minPlayers": 4,
+          "contact": []
+        }
+      },
+      {
+        "id": "picantes-055",
+        "text": "{todos} participam de uma roda de confissões: cada pessoa diz uma coisa ousada que nunca fez e que consegue contar sem constrangimento.",
+        "requires": {
+          "minPlayers": 2,
+          "contact": []
+        }
+      },
+      {
+        "id": "picantes-056",
+        "text": "{todos} votam em segredo quem tem o estilo mais magnético da sala; o vencedor recebe uma salva de palmas e um beijo na mão apenas de quem quiser participar.",
+        "requires": {
+          "minPlayers": 2,
+          "contact": []
+        }
+      },
+      {
+        "id": "picantes-057",
+        "text": "{todos} dançam uma coreografia criada na hora por um voluntário, e muitas risadas são garantidas.",
+        "requires": {
+          "minPlayers": 2,
+          "contact": []
+        }
+      },
+      {
+        "id": "picantes-058",
+        "text": "{todos} formam duplas voluntárias para uma massagem de mãos de 15 segundos; quem sobrar vira o diretor da cena e pode dar sugestões divertidas.",
+        "requires": {
+          "minPlayers": 2,
+          "contact": "spread"
+        }
+      },
+      {
+        "id": "picantes-059",
+        "text": "{todos} jogam 'quem é mais provável de...' com tema escolhido pelo grupo, e cada resposta vem com uma justificativa curta e bem-humorada.",
+        "requires": {
+          "minPlayers": 2,
+          "contact": []
+        }
+      },
+      {
+        "id": "picantes-060",
+        "text": "{todos} tiram uma peça de escolha própria, como acessório, chapéu ou jaqueta, e fazem uma fila de look picante avaliada por aplauso — ninguém é obrigado a tirar nada.",
+        "requires": {
+          "minPlayers": 2,
+          "contact": []
+        }
+      },
+      {
+        "id": "picantes-061",
+        "text": "{todos} escrevem uma cantada anônima num papel; o grupo lê em voz alta e vota a mais criativa, sem identificar o autor se ele não quiser.",
+        "requires": {
+          "minPlayers": 2,
+          "contact": []
+        }
+      },
+      {
+        "id": "picantes-062",
+        "text": "{todos} fazem uma corrente de elogios: cada pessoa elogia a seguinte, e só se fala depois de agradecer; a roda fecha com um beijo na bochecha para quem topou.",
+        "requires": {
+          "minPlayers": 2,
+          "contact": []
+        }
+      },
+      {
+        "id": "picantes-063",
+        "text": "{todos} se dividem em duas equipes para uma batalha de frases de flerte, julgada por um voluntário que pode declarar empate.",
+        "requires": {
+          "minPlayers": 2,
+          "contact": []
+        }
+      },
+      {
+        "id": "picantes-064",
+        "text": "{todos} brincam de jogo dos olhares: em silêncio, cada um tenta fazer o colega da frente rir em 10 segundos, sem tocar — quem rir primeiro escolhe o próximo tema.",
+        "requires": {
+          "minPlayers": 2,
+          "contact": []
+        }
+      },
+      {
+        "id": "picantes-065",
+        "text": "{todos} encerram com uma roda de 'o que eu levo dessa noite': cada pessoa diz uma memória picante e fofa, e o grupo escolhe por aplauso a mais marcante.",
+        "requires": {
+          "minPlayers": 2,
+          "contact": []
+        }
+      },
+      {
+        "id": "picantes-066",
+        "text": "[1 jogador] {p1}, feche os olhos e pense em um elogio que adoraria ouvir hoje. Guarde essa frase: ela pode voltar na rodada de confissões.",
+        "requires": {
+          "minPlayers": 2,
+          "contact": []
+        }
+      },
+      {
+        "id": "picantes-067",
+        "text": "[1 jogador] {p1}, diga em voz alta qual temperatura combina com você agora: suave, brincalhão, quente ou ousado. Você pode mudar de ideia quando quiser.",
+        "requires": {
+          "minPlayers": 2,
+          "contact": []
+        }
+      },
+      {
+        "id": "picantes-068",
+        "text": "[1 jogador] {p1}, escreva sem assinar um desejo pequeno que nunca disse em voz alta. Dobre o papel e guarde: ninguém lê sem o seu ok.",
+        "requires": {
+          "minPlayers": 2,
+          "contact": []
+        }
+      },
+      {
+        "id": "picantes-069",
+        "text": "[1 jogador] {p1}, conte até dez em silêncio e diga uma coisa que te deixa confortável quando a noite esquenta. Se não quiser responder, diga apenas 'passo'.",
+        "requires": {
+          "minPlayers": 2,
+          "contact": []
+        }
+      },
+      {
+        "id": "picantes-070",
+        "text": "[1 jogador] {p1}, pense em um limite que quer respeitado nesta rodada e escreva uma palavra para ele. Mantenha a palavra à sua frente e troque-a se mudar de ideia.",
+        "requires": {
+          "minPlayers": 2,
+          "contact": []
+        }
+      },
+      {
+        "id": "picantes-071",
+        "text": "[1 jogador] {p1}, lembre-se de um beijo que te deu arrepio, sem nome nem detalhes. Descreva-o em uma única palavra e diga essa palavra em voz alta.",
+        "requires": {
+          "minPlayers": 2,
+          "contact": []
+        }
+      },
+      {
+        "id": "picantes-072",
+        "text": "[2 jogadores] Escolha quem beija quem: {p1} aponta para si ou para {p2} para dar o primeiro beijo. Quem for escolhido só age se a outra pessoa confirmar com um sim na hora.",
+        "requires": {
+          "minPlayers": 2,
+          "contact": [
+            [
+              1,
+              2
+            ]
+          ]
+        }
+      },
+      {
+        "id": "picantes-073",
+        "text": "[2 jogadores] {p1} pede a {p2} um gesto pequeno: um toque no ombro, o cabelo ajeitado ou um abraço. {p2} pode aceitar, pular ou sugerir outro gesto — nada acontece sem o sim explícito.",
+        "requires": {
+          "minPlayers": 2,
+          "contact": [
+            [
+              1,
+              2
+            ]
+          ]
+        }
+      },
+      {
+        "id": "picantes-074",
+        "text": "[2 jogadores] Carta de confissão: {p1} e {p2} escrevem cada um uma frase que nunca disseram ao outro. Dobram, trocam e leem só quando os dois estiverem prontos; ninguém é obrigado a ler em voz alta.",
+        "requires": {
+          "minPlayers": 2,
+          "contact": []
+        }
+      },
+      {
+        "id": "picantes-075",
+        "text": "[2 jogadores] Troca consentida: {p1} e {p2} oferecem cada um uma peça que topam emprestar por 30 segundos (um chapéu, um cachecol, uma jaqueta). Se alguém disser não, tentem outro acessório — ou não troquem.",
+        "requires": {
+          "minPlayers": 2,
+          "contact": []
+        }
+      },
+      {
+        "id": "picantes-076",
+        "text": "[2 jogadores] {p1} pergunta a {p2}: 'O que eu faço que te faz querer se aproximar?'. {p2} responde com uma palavra só.",
+        "requires": {
+          "minPlayers": 2,
+          "contact": []
+        }
+      },
+      {
+        "id": "picantes-077",
+        "text": "[2 jogadores] {p1} e {p2} se olham nos olhos em silêncio por dez segundos. Quem rir primeiro escolhe o próximo tema, mas ninguém ganha nem perde pontos.",
+        "requires": {
+          "minPlayers": 2,
+          "contact": []
+        }
+      },
+      {
+        "id": "picantes-078",
+        "text": "[2 jogadores] Escolha quem beija quem, versão secreta: {p1} e {p2} escrevem num papel o nome de quem gostariam de beijar. Os papéis só aparecem se os dois escolherem um ao outro; se não, ninguém fica sabendo.",
+        "requires": {
+          "minPlayers": 2,
+          "contact": []
+        }
+      },
+      {
+        "id": "picantes-079",
+        "text": "[2 jogadores] {p1} pede a {p2} um 'sim de teste': {p2} pode responder sim, não, talvez ou 'preciso de mais info'. {p1} agradece qualquer resposta e segue em frente.",
+        "requires": {
+          "minPlayers": 2,
+          "contact": []
+        }
+      },
+      {
+        "id": "picantes-080",
+        "text": "[2 jogadores] {p2} escolhe um elogio para {p1} e entrega com um toque consentido — mão, ombro ou rosto, a critério de {p1}. Se {p1} preferir, o elogio fica só nas palavras.",
+        "requires": {
+          "minPlayers": 2,
+          "contact": [
+            [
+              1,
+              2
+            ]
+          ]
+        }
+      },
+      {
+        "id": "picantes-081",
+        "text": "[3 jogadores] Escolha quem beija quem: {p1}, {p2} e {p3} escrevem cada um o nome de uma pessoa do grupo. Só se revela o par que se escolheu mutuamente; os outros votos ficam em segredo.",
+        "requires": {
+          "minPlayers": 3,
+          "contact": [
+            {
+              "anyOf": [
+                [
+                  1,
+                  2
+                ],
+                [
+                  1,
+                  3
+                ],
+                [
+                  2,
+                  3
+                ]
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "id": "picantes-082",
+        "text": "[3 jogadores] {p1} e {p2} decidem juntos um gesto carinhoso curto para {p3}. {p3} dá o veredito: aceita, pula ou pede uma versão mais leve.",
+        "requires": {
+          "minPlayers": 3,
+          "contact": [
+            [
+              1,
+              3
+            ],
+            [
+              2,
+              3
+            ]
+          ]
+        }
+      },
+      {
+        "id": "picantes-083",
+        "text": "[3 jogadores] Carta de confissão: {p1}, {p2} e {p3} escrevem cada um uma frase anônima sobre o que admiram no grupo. As folhas são embaralhadas e a leitura é voluntária — se ninguém quiser ler, ninguém lê.",
+        "requires": {
+          "minPlayers": 3,
+          "contact": []
+        }
+      },
+      {
+        "id": "picantes-084",
+        "text": "[3 jogadores] Troca consentida: {p1}, {p2} e {p3} oferecem cada um um acessório (chapéu, cachecol, óculos) para circular. A peça só passa adiante se quem a oferece e quem a recebe disserem sim; caso contrário, fica parada.",
+        "requires": {
+          "minPlayers": 3,
+          "contact": []
+        }
+      },
+      {
+        "id": "picantes-085",
+        "text": "[3 jogadores] {p1} conta a {p2} e a {p3} uma qualidade que ganhou com o tempo. Cada um responde com uma palavra.",
+        "requires": {
+          "minPlayers": 3,
+          "contact": []
+        }
+      },
+      {
+        "id": "picantes-086",
+        "text": "[3 jogadores] Votação do grupo: {p1}, {p2} e {p3} votam em segredo em quem tem o melhor sorriso. Só o resultado unânime é anunciado; se não houver maioria, os votos continuam anônimos.",
+        "requires": {
+          "minPlayers": 3,
+          "contact": []
+        }
+      },
+      {
+        "id": "picantes-087",
+        "text": "[N jogadores] Votação do grupo: {todos} votam em segredo na pergunta 'Quem daqui sabe ouvir sem interromper?'. O nome só é anunciado se receber maioria; se não, o voto permanece anônimo.",
+        "requires": {
+          "minPlayers": 2,
+          "contact": []
+        }
+      },
+      {
+        "id": "picantes-088",
+        "text": "[N jogadores] Escolha quem beija quem: {todos} escrevem um nome do grupo e depositam na caixa. Os papéis só são abertos se formarem um par recíproco, e mesmo assim o beijo depende do sim das duas pessoas envolvidas, na hora.",
+        "requires": {
+          "minPlayers": 2,
+          "contact": "spread"
+        }
+      },
+      {
+        "id": "picantes-089",
+        "text": "[N jogadores] Troca consentida em cadeia: cada pessoa de {todos} oferece um acessório. Ele anda para a pessoa à direita só se quem oferece e quem recebe disserem sim; quem não quiser, passa a vez.",
+        "requires": {
+          "minPlayers": 2,
+          "contact": []
+        }
+      },
+      {
+        "id": "picantes-090",
+        "text": "[N jogadores] Carta de confissão coletiva: {todos} escrevem uma frase curta, sem assinar, sobre algo que gostariam que o grupo soubesse. As folhas são embaralhadas e a leitura é voluntária — ninguém lê o que não quer.",
+        "requires": {
+          "minPlayers": 2,
+          "contact": []
+        }
+      },
+      {
+        "id": "picantes-091",
+        "text": "[N jogadores] Votação do grupo: {todos} escolhem por maioria a temperatura da próxima rodada: suave, brincalhão, quente ou ousado. Quem votou na minoria pode pedir uma versão mais leve, sem precisar explicar.",
+        "requires": {
+          "minPlayers": 2,
+          "contact": []
+        }
+      },
+      {
+        "id": "picantes-092",
+        "text": "[N jogadores] O anel do elogio: {todos} em círculo dizem uma coisa boa sobre a pessoa à direita e podem terminar com um toque de mão ou um abraço, só se a outra pessoa confirmar na hora.",
+        "requires": {
+          "minPlayers": 2,
+          "contact": []
+        }
+      },
+      {
+        "id": "picantes-093",
+        "text": "[N jogadores] {todos} escrevem num papel um limite que querem respeitado esta noite. Os papéis vão ao centro sem assinatura; o grupo lê em voz alta e confirma: 'respeitamos, sem perguntas'.",
+        "requires": {
+          "minPlayers": 2,
+          "contact": []
+        }
+      },
+      {
+        "id": "picantes-094",
+        "text": "[N jogadores] Votação do grupo: {todos} votam em qual gesto pequeno deve virar tradição da noite. O gesto vencedor entra em cena, mas ninguém é obrigado a participar e a tradição pode mudar quando quiser.",
+        "requires": {
+          "minPlayers": 2,
+          "contact": []
+        }
+      },
+      {
+        "id": "picantes-095",
+        "text": "[N jogadores] Rodada coreografada: {todos} em círculo podem dar um beijo rápido na mão de quem estiver ao lado se as duas pessoas envolvidas concordarem.",
+        "requires": {
+          "minPlayers": 2,
+          "contact": "ring"
+        }
+      },
+      {
+        "id": "picantes-096",
+        "text": "{p1} faz uma dança sensual de 20 segundos só para {p2}, sem tirar nenhuma peça que não queira; {p2} escolhe o ritmo.",
+        "requires": {
+          "minPlayers": 2,
+          "contact": [
+            [
+              1,
+              2
+            ]
+          ]
+        }
+      },
+      {
+        "id": "picantes-097",
+        "text": "{p1} e {p2} trocam uma frase de flerte sussurrada no ouvido, cada um com 10 segundos, e {p2} escolhe qual foi mais ousada.",
+        "requires": {
+          "minPlayers": 2,
+          "contact": [
+            [
+              1,
+              2
+            ]
+          ]
+        }
+      },
+      {
+        "id": "picantes-098",
+        "text": "{p1} dá um beijo de 10 segundos em {p2} onde {p2} autorizar com um gesto — bochecha, mão, pescoço ou lábios — e {p2} pode dizer 'outra vez'.",
+        "requires": {
+          "minPlayers": 2,
+          "contact": [
+            [
+              1,
+              2
+            ]
+          ]
+        }
+      },
+      {
+        "id": "picantes-099",
+        "text": "{p1} venda os olhos de {p2} com um lenço por 30 segundos e descreve três coisas que faria se pudesse; {p2} só responde 'sim', 'não' ou 'talvez'.",
+        "requires": {
+          "minPlayers": 2,
+          "contact": [
+            [
+              1,
+              2
+            ]
+          ]
+        }
+      },
+      {
+        "id": "picantes-100",
+        "text": "{p1} escolhe uma música e dança coladinho com {p2} por 30 segundos; {p2} define a distância.",
+        "requires": {
+          "minPlayers": 2,
+          "contact": [
+            [
+              1,
+              2
+            ]
+          ]
+        }
+      },
+      {
+        "id": "picantes-101",
+        "text": "{p1} sussurra no ouvido de {p2} a fantasia mais leve que topa contar; {p2} responde com uma palavra e não precisa justificar.",
+        "requires": {
+          "minPlayers": 2,
+          "contact": [
+            [
+              1,
+              2
+            ]
+          ]
+        }
+      },
+      {
+        "id": "picantes-102",
+        "text": "{p1} faz uma massagem de 45 segundos nos ombros de {p2}, enquanto {p2} fecha os olhos e dá nota de 0 a 10 para o relaxamento.",
+        "requires": {
+          "minPlayers": 2,
+          "contact": [
+            [
+              1,
+              2
+            ]
+          ]
+        }
+      },
+      {
+        "id": "picantes-103",
+        "text": "{p1} e {p2} fazem uma competição de olhares por 20 segundos; quem rir primeiro cumpre um pedido leve de quem venceu, com direito a vetar.",
+        "requires": {
+          "minPlayers": 2,
+          "contact": []
+        }
+      },
+      {
+        "id": "picantes-104",
+        "text": "{p1} escolhe um acessório seu e coloca em {p2}; {p2} desfila 10 segundos como se fosse passarela e devolve com um elogio.",
+        "requires": {
+          "minPlayers": 2,
+          "contact": [
+            [
+              1,
+              2
+            ]
+          ]
+        }
+      },
+      {
+        "id": "picantes-105",
+        "text": "{p1} faz uma pose de sedução e {p2} tenta descrever a cena como locutor de novela, sem rir.",
+        "requires": {
+          "minPlayers": 2,
+          "contact": []
+        }
+      },
+      {
+        "id": "picantes-106",
+        "text": "{p1} escreve com o dedo uma palavra picante nas costas de {p2}; {p2} tenta adivinhar e, se acertar, escolhe um elogio para {p1}.",
+        "requires": {
+          "minPlayers": 2,
+          "contact": [
+            [
+              1,
+              2
+            ]
+          ]
+        }
+      },
+      {
+        "id": "picantes-107",
+        "text": "{p1} e {p2} trocam uma peça de roupa que toparem (jaqueta, chapéu ou cachecol) por 15 segundos e posam para uma foto imaginária.",
+        "requires": {
+          "minPlayers": 2,
+          "contact": [
+            [
+              1,
+              2
+            ]
+          ]
+        }
+      },
+      {
+        "id": "picantes-108",
+        "text": "{p1} conta a {p2} qual foi a cantada mais ousada que já recebeu; {p2} responde com uma cantada nova.",
+        "requires": {
+          "minPlayers": 2,
+          "contact": []
+        }
+      },
+      {
+        "id": "picantes-109",
+        "text": "{p1} dá um selinho de 5 segundos em {p2} se os dois concordarem com um aceno; se não houver aceno, os dois fazem uma reverência e seguem.",
+        "requires": {
+          "minPlayers": 2,
+          "contact": [
+            [
+              1,
+              2
+            ]
+          ]
+        }
+      },
+      {
+        "id": "picantes-110",
+        "text": "{p1} descreve em 15 segundos o encontro mais ousado que gostaria de viver, e {p2} responde se topa ouvir a versão detalhada — sem obrigação.",
+        "requires": {
+          "minPlayers": 2,
+          "contact": []
+        }
+      },
+      {
+        "id": "picantes-111",
+        "text": "{p1} e {p2} fazem um brinde com copos imaginários e dizem juntos uma promessa picante para o resto da noite; vale rir.",
+        "requires": {
+          "minPlayers": 2,
+          "contact": []
+        }
+      },
+      {
+        "id": "picantes-112",
+        "text": "{p1} escolhe um lugar do próprio corpo e pede a {p2} para encostar a mão por 5 segundos, sem pressão — {p2} pode escolher só o ar ao redor.",
+        "requires": {
+          "minPlayers": 2,
+          "contact": [
+            [
+              1,
+              2
+            ]
+          ]
+        }
+      },
+      {
+        "id": "picantes-113",
+        "text": "{p1} faz uma massagem de 20 segundos nas mãos de {p2} olhando nos olhos; {p2} decide se retribui.",
+        "requires": {
+          "minPlayers": 2,
+          "contact": [
+            [
+              1,
+              2
+            ]
+          ]
+        }
+      },
+      {
+        "id": "picantes-114",
+        "text": "{p1} sussurra uma pergunta picante para {p2}, que responde com 'sim', 'não' ou 'depois'; a resposta vale sem cobrança.",
+        "requires": {
+          "minPlayers": 2,
+          "contact": [
+            [
+              1,
+              2
+            ]
+          ]
+        }
+      },
+      {
+        "id": "picantes-115",
+        "text": "{p1} e {p2} criam juntos uma pose de capa de romance e seguram por 15 segundos, com direito a mão boba só se o outro rir junto.",
+        "requires": {
+          "minPlayers": 2,
+          "contact": [
+            [
+              1,
+              2
+            ]
+          ]
+        }
+      },
+      {
+        "id": "picantes-116",
+        "text": "[1 jogador] {p1}, diga em voz alta uma palavra que deixa a noite mais picante para você e explique em uma frase só se quiser.",
+        "requires": {
+          "minPlayers": 2,
+          "contact": []
+        }
+      },
+      {
+        "id": "picantes-117",
+        "text": "[1 jogador] {p1}, escolha uma música que desperta seu lado mais ousado e dance 15 segundos como se ninguém estivesse olhando — ou como se todos estivessem.",
+        "requires": {
+          "minPlayers": 2,
+          "contact": []
+        }
+      },
+      {
+        "id": "picantes-118",
+        "text": "[1 jogador] {p1}, faça uma pose de estrela de cinema e diga uma frase sedutora para o grupo; quem quiser pode dar nota de 0 a 10.",
+        "requires": {
+          "minPlayers": 2,
+          "contact": []
+        }
+      },
+      {
+        "id": "picantes-119",
+        "text": "[1 jogador] {p1}, confesse uma 'quase' que aconteceu na sua vida amorosa, sem nomes, e pare por aí se achar melhor.",
+        "requires": {
+          "minPlayers": 2,
+          "contact": []
+        }
+      },
+      {
+        "id": "picantes-120",
+        "text": "[1 jogador] {p1}, escreva num papel uma fantasia leve que gostaria de realizar e dobre; só mostre a quem você quiser, quando quiser.",
+        "requires": {
+          "minPlayers": 2,
+          "contact": []
+        }
+      },
+      {
+        "id": "picantes-121",
+        "text": "[3 jogadores] {p1}, {p2} e {p3} escolhem cada um uma pessoa do trio para elogiar com uma frase ousada; quem receber o elogio responde 'gostei', 'quase' ou 'passo'.",
+        "requires": {
+          "minPlayers": 3,
+          "contact": []
+        }
+      },
+      {
+        "id": "picantes-122",
+        "text": "[3 jogadores] {p1} e {p2} trocam um olhar de 10 segundos enquanto {p3} narra como locutor de filme picante; vale rir e recomeçar.",
+        "requires": {
+          "minPlayers": 3,
+          "contact": []
+        }
+      },
+      {
+        "id": "picantes-123",
+        "text": "[3 jogadores] {p1} faz uma dança de 15 segundos para {p2}, e {p3} escolhe a música; {p2} dá uma nota e um conselho cinematográfico.",
+        "requires": {
+          "minPlayers": 3,
+          "contact": [
+            [
+              1,
+              2
+            ]
+          ]
+        }
+      },
+      {
+        "id": "picantes-124",
+        "text": "[3 jogadores] {p1} sussurra uma palavra picante para {p2}; {p2} tenta fazer {p3} adivinhar com mímica, sem falar.",
+        "requires": {
+          "minPlayers": 3,
+          "contact": [
+            [
+              1,
+              2
+            ]
+          ]
+        }
+      },
+      {
+        "id": "picantes-125",
+        "text": "[3 jogadores] {p1} escolhe entre {p2} e {p3} para um brinde de olhares de 10 segundos; quem for escolhido pode aceitar ou mandar um beijo no ar.",
+        "requires": {
+          "minPlayers": 3,
+          "contact": []
+        }
+      },
+      {
+        "id": "picantes-126",
+        "text": "[3 jogadores] {p1} dá um elogio picante a {p2}, {p2} a {p3} e {p3} a {p1}; vale usar metáfora, mas é proibido repetir a mesma palavra.",
+        "requires": {
+          "minPlayers": 3,
+          "contact": []
+        }
+      },
+      {
+        "id": "picantes-127",
+        "text": "[3 jogadores] {p1} passa 10 segundos sussurrando uma confissão leve para {p2}, enquanto {p3} tenta adivinhar o tema pelo sorriso dos dois.",
+        "requires": {
+          "minPlayers": 3,
+          "contact": [
+            [
+              1,
+              2
+            ]
+          ]
+        }
+      },
+      {
+        "id": "picantes-128",
+        "text": "[3 jogadores] {p1}, {p2} e {p3} votam em quem tem o olhar mais sedutor do trio; o eleito escolhe um elogio para levar da rodada.",
+        "requires": {
+          "minPlayers": 3,
+          "contact": []
+        }
+      },
+      {
+        "id": "picantes-129",
+        "text": "[3 jogadores] {p1} faz uma massagem de 20 segundos nos ombros de {p2}; {p3} escolhe uma frase de spa e narra em tom de comercial.",
+        "requires": {
+          "minPlayers": 3,
+          "contact": [
+            [
+              1,
+              2
+            ]
+          ]
+        }
+      },
+      {
+        "id": "picantes-130",
+        "text": "{p1} escolhe entre {p2} e {p3} quem recebe um beijo na mão; quem for escolhido pode aceitar ou trocar por um aperto de mão, e o outro faz uma salva de palmas dramática.",
+        "requires": {
+          "minPlayers": 3,
+          "contact": [
+            {
+              "anyOf": [
+                [
+                  1,
+                  2
+                ],
+                [
+                  1,
+                  3
+                ]
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "id": "picantes-131",
+        "text": "[4 jogadores] {p1} e {p2} dançam 20 segundos com a testa encostada, se os dois toparem, enquanto {p3} e {p4} sussurram a trilha sonora.",
+        "requires": {
+          "minPlayers": 4,
+          "contact": [
+            [
+              1,
+              2
+            ]
+          ]
+        }
+      },
+      {
+        "id": "picantes-132",
+        "text": "[4 jogadores] Em duplas, {p1} com {p2} e {p3} com {p4} disputam quem faz a pose mais sedutora em 10 segundos; o grupo vota por aplauso.",
+        "requires": {
+          "minPlayers": 4,
+          "contact": [
+            [
+              1,
+              2
+            ],
+            [
+              3,
+              4
+            ]
+          ]
+        }
+      },
+      {
+        "id": "picantes-133",
+        "text": "[4 jogadores] {p1} escolhe um elogio picante para {p2}; {p3} faz outro para {p4}; depois cada um diz se prefere manter o elogio em segredo ou revelar.",
+        "requires": {
+          "minPlayers": 4,
+          "contact": []
+        }
+      },
+      {
+        "id": "picantes-134",
+        "text": "[4 jogadores] {p1}, {p2}, {p3} e {p4} escrevem num papel uma palavra que define um flerte perfeito; {p4} sorteia as palavras e todos tentam formar uma frase juntos.",
+        "requires": {
+          "minPlayers": 4,
+          "contact": []
+        }
+      },
+      {
+        "id": "picantes-135",
+        "text": "[4 jogadores] {p1} e {p3} conversam de olhos fechados por 15 segundos enquanto {p2} e {p4} escolhem uma música e observam em silêncio.",
+        "requires": {
+          "minPlayers": 4,
+          "contact": []
+        }
+      },
+      {
+        "id": "picantes-136",
+        "text": "[4 jogadores] {p1} faz uma pergunta ousada para {p2}; {p2} passa a pergunta para {p3}; {p3} passa para {p4}; quem quiser pode simplesmente dizer 'passo'.",
+        "requires": {
+          "minPlayers": 4,
+          "contact": []
+        }
+      },
+      {
+        "id": "picantes-137",
+        "text": "[4 jogadores] {p1} e {p2} propõem um gesto carinhoso para {p3} e {p4}, e os dois escolhem entre aceitar ou criar outro gesto juntos.",
+        "requires": {
+          "minPlayers": 4,
+          "contact": [
+            {
+              "anyOf": [
+                [
+                  1,
+                  3
+                ],
+                [
+                  1,
+                  4
+                ],
+                [
+                  2,
+                  3
+                ],
+                [
+                  2,
+                  4
+                ],
+                [
+                  3,
+                  4
+                ]
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "id": "picantes-138",
+        "text": "[4 jogadores] {p1} comanda um desfile de 10 segundos com {p2}, {p3} e {p4}; cada um faz uma pose diferente e congela até o aplauso.",
+        "requires": {
+          "minPlayers": 4,
+          "contact": []
+        }
+      },
+      {
+        "id": "picantes-139",
+        "text": "[4 jogadores] {p1} sussurra para {p2} algo que faria alguém corar; {p2} repassa a frase para {p3}, que repassa para {p4}, e {p4} decide se conta em voz alta.",
+        "requires": {
+          "minPlayers": 4,
+          "contact": [
+            [
+              1,
+              2
+            ],
+            [
+              2,
+              3
+            ],
+            [
+              3,
+              4
+            ]
+          ]
+        }
+      },
+      {
+        "id": "picantes-140",
+        "text": "[4 jogadores] {p1} e {p4} trocam um selinho na bochecha, ou um aperto de mãos bem dramático; {p2} e {p3} criam uma narração de novela para o momento.",
+        "requires": {
+          "minPlayers": 4,
+          "contact": [
+            [
+              1,
+              4
+            ]
+          ]
+        }
+      },
+      {
+        "id": "picantes-141",
+        "text": "[N jogadores] Filinha do elogio picante: cada pessoa de {todos} diz uma qualidade sedutora da pessoa à direita, e a roda termina com uma salva de palmas.",
+        "requires": {
+          "minPlayers": 2,
+          "contact": []
+        }
+      },
+      {
+        "id": "picantes-142",
+        "text": "[N jogadores] {todos} votam em quem tem o sorriso mais perigoso da roda; o vencedor escolhe uma música para a próxima rodada.",
+        "requires": {
+          "minPlayers": 2,
+          "contact": []
+        }
+      },
+      {
+        "id": "picantes-143",
+        "text": "[N jogadores] {todos} escrevem uma frase de flerte num papel; os papéis são embaralhados, cada um lê uma frase e o grupo tenta adivinhar quem escreveu.",
+        "requires": {
+          "minPlayers": 2,
+          "contact": []
+        }
+      },
+      {
+        "id": "picantes-144",
+        "text": "[N jogadores] {todos} formam uma fila e fazem a pose mais sedutora que conseguirem quando o grupo contar três; vale rir e repetir.",
+        "requires": {
+          "minPlayers": 2,
+          "contact": []
+        }
+      },
+      {
+        "id": "picantes-145",
+        "text": "[N jogadores] {todos} dizem uma coisa que os fazem se sentir desejados ou especiais; ninguém precisa elaborar e pode só dizer 'passo'.",
+        "requires": {
+          "minPlayers": 2,
+          "contact": []
+        }
+      },
+      {
+        "id": "picantes-146",
+        "text": "[N jogadores] {todos} escolhem juntos uma palavra picante para ser proibida na próxima rodada; quem falar a palavra faz uma reverência dramática.",
+        "requires": {
+          "minPlayers": 2,
+          "contact": []
+        }
+      },
+      {
+        "id": "picantes-147",
+        "text": "[N jogadores] Roda de 'eu nunca': {todos} levantam uma mão se já deram um beijo de cinema; quem baixar a mão conta só o cenário, sem nomes.",
+        "requires": {
+          "minPlayers": 2,
+          "contact": []
+        }
+      },
+      {
+        "id": "picantes-148",
+        "text": "[N jogadores] {todos} criam uma coreografia de 15 segundos com um passo sedutor e um passo engraçado; quem não quiser dançar pode escolher a música.",
+        "requires": {
+          "minPlayers": 2,
+          "contact": []
+        }
+      },
+      {
+        "id": "picantes-149",
+        "text": "[N jogadores] {todos} trocam de lugar com quem estiver à direita, param de frente para a nova pessoa e dizem um elogio curto e ousado em 5 segundos.",
+        "requires": {
+          "minPlayers": 2,
+          "contact": []
+        }
+      },
+      {
+        "id": "picantes-150",
+        "text": "[N jogadores] Brinde final: cada pessoa de {todos} diz uma frase picante para brindar, com direito a repetir a de alguém.",
+        "requires": {
+          "minPlayers": 2,
+          "contact": []
+        }
+      }
+    ],
+    "consent": true,
+    "minPlayers": 2
+  },
+  {
+    "name": "Fetiches 18+",
+    "description": "Cuckold, cuckqueen, exibição, massagens e fetiches",
+    "cards": [
+      {
+        "id": "fetiches-001",
+        "text": "{p1} deve beijar {p3} na frente de {p2}, enquanto {p2} observa e comanda o beijo com uma palavra.",
+        "requires": {
+          "minPlayers": 3,
+          "contact": [
+            [
+              1,
+              3
+            ]
+          ]
+        }
+      },
+      {
+        "id": "fetiches-002",
+        "text": "{p1} senta no colo de {p2} e elogia {p3} em voz alta como se {p3} fosse a pessoa mais gostosa da sala, sem tirar os olhos de {p2}.",
+        "requires": {
+          "minPlayers": 3,
+          "contact": [
+            [
+              1,
+              2
+            ]
+          ]
+        }
+      },
+      {
+        "id": "fetiches-003",
+        "text": "{p1} dança sensualmente para {p3} por 1 minuto enquanto {p2} assiste de mãos dadas com {p1} e diz o que está com vontade de ver depois.",
+        "requires": {
+          "minPlayers": 3,
+          "contact": [
+            [
+              1,
+              2
+            ],
+            [
+              1,
+              3
+            ]
+          ]
+        }
+      },
+      {
+        "id": "fetiches-004",
+        "text": "{p1} deve contar a {p2} em voz baixa uma fantasia de cuckold/cuckqueen que quer realizar com {p3}; {p2} responde se topa, se quer ajustar ou se passa.",
+        "requires": {
+          "minPlayers": 3,
+          "contact": []
+        }
+      },
+      {
+        "id": "fetiches-005",
+        "text": "{p1} fica de joelhos na frente de {p2}, beija as coxas de {p3} e agradece por poder só assistir por enquanto; {p3} decide quando libera mais.",
+        "requires": {
+          "minPlayers": 3,
+          "contact": [
+            [
+              1,
+              3
+            ]
+          ]
+        }
+      },
+      {
+        "id": "fetiches-006",
+        "text": "{p1} comanda uma dança de 30 segundos entre {p2} e {p3}, dizendo onde cada um pode encostar — e fica proibido de participar até o fim.",
+        "requires": {
+          "minPlayers": 3,
+          "contact": [
+            [
+              2,
+              3
+            ]
+          ]
+        }
+      },
+      {
+        "id": "fetiches-007",
+        "text": "{p1} tira uma peça de roupa de {p2} bem devagar enquanto {p3} narra o striptease como locutor de cinema adulto.",
+        "requires": {
+          "minPlayers": 3,
+          "contact": [
+            [
+              1,
+              2
+            ]
+          ]
+        }
+      },
+      {
+        "id": "fetiches-008",
+        "text": "{p1} beija {p2} com vontade enquanto segura a mão de {p3}; depois {p3} escolhe se quer receber o mesmo beijo ou só assistir.",
+        "requires": {
+          "minPlayers": 3,
+          "contact": [
+            [
+              1,
+              2
+            ],
+            [
+              1,
+              3
+            ]
+          ]
+        }
+      },
+      {
+        "id": "fetiches-009",
+        "text": "{p2} cobre os olhos de {p1} com as mãos e {p3} beija {p1} na boca; {p1} tenta adivinhar quem beijou antes de abrir os olhos.",
+        "requires": {
+          "minPlayers": 3,
+          "contact": [
+            [
+              1,
+              2
+            ],
+            [
+              1,
+              3
+            ]
+          ]
+        }
+      },
+      {
+        "id": "fetiches-010",
+        "text": "{p1} deve elogiar o corpo de {p3} em 3 frases picantes enquanto {p2} ouve tudo e responde com uma ordem para o próximo gesto.",
+        "requires": {
+          "minPlayers": 3,
+          "contact": [
+            [
+              1,
+              2
+            ],
+            [
+              1,
+              3
+            ]
+          ]
+        }
+      },
+      {
+        "id": "fetiches-011",
+        "text": "{p2} senta em uma cadeira e {p1} faz uma dança de 1 minuto no colo de {p3}, olhando para {p2} como quem pede permissão.",
+        "requires": {
+          "minPlayers": 3,
+          "contact": [
+            [
+              1,
+              3
+            ]
+          ]
+        }
+      },
+      {
+        "id": "fetiches-012",
+        "text": "{p1} escolhe entre beijar {p2} ou {p3}; quem não for escolhido narra a cena em detalhes e escolhe a duração do beijo.",
+        "requires": {
+          "minPlayers": 3,
+          "contact": [
+            {
+              "anyOf": [
+                [
+                  1,
+                  2
+                ],
+                [
+                  1,
+                  3
+                ]
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "id": "fetiches-013",
+        "text": "{p1} sussurra para {p2} o que faria com {p3} se pudesse; {p3} escuta escondido e depois diz o que mais gostou de ouvir.",
+        "requires": {
+          "minPlayers": 3,
+          "contact": [
+            [
+              1,
+              2
+            ]
+          ]
+        }
+      },
+      {
+        "id": "fetiches-014",
+        "text": "{p1} assiste {p2} e {p3} se beijarem por 20 segundos, com as mãos para trás; se pedir para participar, {p2} decide se deixa.",
+        "requires": {
+          "minPlayers": 3,
+          "contact": [
+            [
+              2,
+              3
+            ]
+          ]
+        }
+      },
+      {
+        "id": "fetiches-015",
+        "text": "{p1} passa 30 segundos fazendo carinho em {p2} enquanto {p3} dá as coordenadas; {p2} pode dizer 'mais' ou 'chega' a qualquer momento.",
+        "requires": {
+          "minPlayers": 3,
+          "contact": [
+            [
+              1,
+              2
+            ]
+          ]
+        }
+      },
+      {
+        "id": "fetiches-016",
+        "text": "{p1} senta de frente para {p2} e conta como seria ver {p2} com {p3}; {p3} pode completar a história com um detalhe picante.",
+        "requires": {
+          "minPlayers": 3,
+          "contact": [
+            [
+              1,
+              2
+            ]
+          ]
+        }
+      },
+      {
+        "id": "fetiches-017",
+        "text": "{p2} escolhe uma prenda leve para {p1} só por ter olhado demais para {p3}: {p1} deve beijar os pés ou as mãos de {p3} e agradecer.",
+        "requires": {
+          "minPlayers": 3,
+          "contact": [
+            [
+              1,
+              3
+            ]
+          ]
+        }
+      },
+      {
+        "id": "fetiches-018",
+        "text": "{p1} faz uma pose submissa ao lado de {p2} enquanto {p3} elogia {p2}; {p2} decide se {p1} merece um selinho de consolação.",
+        "requires": {
+          "minPlayers": 3,
+          "contact": [
+            [
+              1,
+              2
+            ]
+          ]
+        }
+      },
+      {
+        "id": "fetiches-019",
+        "text": "{p1} desfila 20 segundos só de lingerie ou com uma peça a menos, do jeito que se sentir confortável, enquanto {p2} e {p3} aplaudem e dão notas.",
+        "requires": {
+          "minPlayers": 3,
+          "contact": []
+        }
+      },
+      {
+        "id": "fetiches-020",
+        "text": "{p1} faz um striptease de 30 segundos até ficar com a peça que quiser e dança para {p2}, que só pode olhar até receber permissão para tocar.",
+        "requires": {
+          "minPlayers": 2,
+          "contact": [
+            [
+              1,
+              2
+            ]
+          ]
+        }
+      },
+      {
+        "id": "fetiches-021",
+        "text": "{p1} tira uma foto ousada (sem mostrar o rosto) e mostra só para {p2}, que pode guardar por 1 minuto e depois apagar se quiser.",
+        "requires": {
+          "minPlayers": 2,
+          "contact": [
+            [
+              1,
+              2
+            ]
+          ]
+        }
+      },
+      {
+        "id": "fetiches-022",
+        "text": "{p1} e {p2} trocam de roupa na frente de {p3}, de costas um para o outro, enquanto {p3} comenta o que vê sem tocar.",
+        "requires": {
+          "minPlayers": 3,
+          "contact": [
+            [
+              1,
+              3
+            ],
+            [
+              2,
+              3
+            ]
+          ]
+        }
+      },
+      {
+        "id": "fetiches-023",
+        "text": "{p1} grava um áudio gemendo o nome de {p2} por 15 segundos e envia para {p2} ouvir com o grupo em silêncio.",
+        "requires": {
+          "minPlayers": 2,
+          "contact": [
+            [
+              1,
+              2
+            ]
+          ]
+        }
+      },
+      {
+        "id": "fetiches-024",
+        "text": "{p1} dança de olhos vendados por 30 segundos enquanto {p2} e {p3} circulam sem tocar, só observando e sussurrando elogios.",
+        "requires": {
+          "minPlayers": 3,
+          "contact": [
+            [
+              1,
+              2
+            ],
+            [
+              1,
+              3
+            ]
+          ]
+        }
+      },
+      {
+        "id": "fetiches-025",
+        "text": "{p1} escolhe uma janela ou espelho do local (ambiente privado) e se exibe por 20 segundos para {p2} ver o reflexo; ninguém mais precisa estar olhando.",
+        "requires": {
+          "minPlayers": 2,
+          "contact": [
+            [
+              1,
+              2
+            ]
+          ]
+        }
+      },
+      {
+        "id": "fetiches-026",
+        "text": "{p1} passa 1 minuto apenas de salto, meia ou acessório sensual, conforme se sentir bem, e {p2} precisa descrever o visual com detalhes.",
+        "requires": {
+          "minPlayers": 2,
+          "contact": [
+            [
+              1,
+              2
+            ]
+          ]
+        }
+      },
+      {
+        "id": "fetiches-027",
+        "text": "{p1} faz uma videochamada de 30 segundos para {p2} mostrando só o que quiser; {p2} assiste sem print e sem gravar.",
+        "requires": {
+          "minPlayers": 2,
+          "contact": [
+            [
+              1,
+              2
+            ]
+          ]
+        }
+      },
+      {
+        "id": "fetiches-028",
+        "text": "{p1} se posiciona de quatro ou de pernas abertas (escolha sua) por 15 segundos para {p2} olhar, e {p2} só pode tocar depois de pedir 'por favor'.",
+        "requires": {
+          "minPlayers": 2,
+          "contact": [
+            [
+              1,
+              2
+            ]
+          ]
+        }
+      },
+      {
+        "id": "fetiches-029",
+        "text": "{p1} e {p2} fazem uma pose erótica juntos e congelam por 15 segundos enquanto {p3} contorna o corpo dos dois com o olhar, sem tocar.",
+        "requires": {
+          "minPlayers": 3,
+          "contact": [
+            [
+              1,
+              2
+            ]
+          ]
+        }
+      },
+      {
+        "id": "fetiches-030",
+        "text": "{p1} sussurra para o grupo o que faria se fosse {p1:exibido} agora; {p2} escolhe uma parte do corpo de {p1} para ficar à mostra por 1 minuto.",
+        "requires": {
+          "minPlayers": 2,
+          "contact": [
+            [
+              1,
+              2
+            ]
+          ]
+        }
+      },
+      {
+        "id": "fetiches-031",
+        "text": "{p1} faz uma massagem sensual de 1 minuto nas costas de {p2} com óleo ou creme, sem pressa, enquanto {p2} diz o que quer mais.",
+        "requires": {
+          "minPlayers": 2,
+          "contact": [
+            [
+              1,
+              2
+            ]
+          ]
+        }
+      },
+      {
+        "id": "fetiches-032",
+        "text": "{p1} massageia as coxas e a parte interna das pernas de {p2} por 45 segundos, parando se {p2} pedir.",
+        "requires": {
+          "minPlayers": 2,
+          "contact": [
+            [
+              1,
+              2
+            ]
+          ]
+        }
+      },
+      {
+        "id": "fetiches-033",
+        "text": "{p1} massageia {p2:peito_de} por 30 segundos com as duas mãos, no ritmo que {p2} mandar.",
+        "requires": {
+          "minPlayers": 2,
+          "contact": [
+            [
+              1,
+              2
+            ]
+          ]
+        }
+      },
+      {
+        "id": "fetiches-034",
+        "text": "{p1} passa gel ou óleo nas costas de {p2} e desliza o próprio corpo por cima por 20 segundos, só de lingerie ou {p1:nu}.",
+        "requires": {
+          "minPlayers": 2,
+          "contact": [
+            [
+              1,
+              2
+            ]
+          ]
+        }
+      },
+      {
+        "id": "fetiches-035",
+        "text": "{p1} faz uma massagem nos pés de {p2} por 1 minuto e termina beijando cada dedo, se {p2} quiser.",
+        "requires": {
+          "minPlayers": 2,
+          "contact": [
+            [
+              1,
+              2
+            ]
+          ]
+        }
+      },
+      {
+        "id": "fetiches-036",
+        "text": "{p1} massageia a nuca e o pescoço de {p2} enquanto sussurra elogios picantes; {p2} fica de olhos fechados e só responde com gemidos ou palavras.",
+        "requires": {
+          "minPlayers": 2,
+          "contact": [
+            [
+              1,
+              2
+            ]
+          ]
+        }
+      },
+      {
+        "id": "fetiches-037",
+        "text": "{p1} passa um objeto frio ou morno (gelo, colher, óleo) pelo tronco de {p2} por 30 segundos, longe de zonas íntimas se {p2} preferir.",
+        "requires": {
+          "minPlayers": 2,
+          "contact": [
+            [
+              1,
+              2
+            ]
+          ]
+        }
+      },
+      {
+        "id": "fetiches-038",
+        "text": "{p1} faz carinho de 1 minuto na virilha de {p2} por cima da roupa, bem devagar, enquanto {p2} não pode mexer os quadris.",
+        "requires": {
+          "minPlayers": 2,
+          "contact": [
+            [
+              1,
+              2
+            ]
+          ]
+        }
+      },
+      {
+        "id": "fetiches-039",
+        "text": "{p1} massageia as mãos de {p2} e depois chupa um dedo de cada vez por 15 segundos, olhando nos olhos.",
+        "requires": {
+          "minPlayers": 2,
+          "contact": [
+            [
+              1,
+              2
+            ]
+          ]
+        }
+      },
+      {
+        "id": "fetiches-040",
+        "text": "{p1} deita de bruços e {p2} faz uma massagem sensual nos glúteos de {p1} por 45 segundos.",
+        "requires": {
+          "minPlayers": 2,
+          "contact": [
+            [
+              1,
+              2
+            ]
+          ]
+        }
+      },
+      {
+        "id": "fetiches-041",
+        "text": "{p1} usa a boca para beijar e mordiscar de leve o pescoço, os ombros e {p2:peito_de} por 1 minuto.",
+        "requires": {
+          "minPlayers": 2,
+          "contact": [
+            [
+              1,
+              2
+            ]
+          ]
+        }
+      },
+      {
+        "id": "fetiches-042",
+        "text": "{p1}, {p2} e {p3} fazem uma roda de massagem: cada um massageia 30 segundos os ombros e as costas de quem está à direita.",
+        "requires": {
+          "minPlayers": 3,
+          "contact": "all"
+        }
+      },
+      {
+        "id": "fetiches-043",
+        "text": "{p1} dança coladinho com {p3} e {p2} dança coladinho com {p4} por 20 segundos; depois cada um volta para seu par.",
+        "requires": {
+          "minPlayers": 4,
+          "contact": [
+            [
+              1,
+              3
+            ],
+            [
+              2,
+              4
+            ]
+          ]
+        }
+      },
+      {
+        "id": "fetiches-044",
+        "text": "{p1} e {p2} beijam {p3} ao mesmo tempo, cada um em uma bochecha ou na boca.",
+        "requires": {
+          "minPlayers": 3,
+          "contact": [
+            [
+              1,
+              3
+            ],
+            [
+              2,
+              3
+            ]
+          ]
+        }
+      },
+      {
+        "id": "fetiches-045",
+        "text": "{p1} beija {p2}, {p2} beija {p3}, e {p3} escolhe se beija {p1} ou passa a vez; todos podem rir no meio.",
+        "requires": {
+          "minPlayers": 3,
+          "contact": [
+            [
+              1,
+              2
+            ],
+            [
+              2,
+              3
+            ]
+          ]
+        }
+      },
+      {
+        "id": "fetiches-046",
+        "text": "{p1} e {p2} fazem uma apresentação de 30 segundos de beijos e amassos para {p3} e {p4} assistirem e darem nota.",
+        "requires": {
+          "minPlayers": 4,
+          "contact": [
+            [
+              1,
+              2
+            ]
+          ]
+        }
+      },
+      {
+        "id": "fetiches-047",
+        "text": "{p1}, {p2}, {p3} e {p4} sorteiam quem comanda uma rodada de beijos em círculo: cada pessoa beija quem está à direita por 10 segundos.",
+        "requires": {
+          "minPlayers": 4,
+          "contact": "ring"
+        }
+      },
+      {
+        "id": "fetiches-048",
+        "text": "{p1} e {p2} trocam de par com {p3} e {p4}: {p1} fica com {p3} e {p2} fica com {p4} por 20 segundos se acariciando por cima da roupa.",
+        "requires": {
+          "minPlayers": 4,
+          "contact": [
+            [
+              1,
+              3
+            ],
+            [
+              2,
+              4
+            ]
+          ]
+        }
+      },
+      {
+        "id": "fetiches-049",
+        "text": "{p1} escolhe entre {p2} e {p3} quem beija {p1} por 15 segundos.",
+        "requires": {
+          "minPlayers": 3,
+          "contact": [
+            {
+              "anyOf": [
+                [
+                  1,
+                  2
+                ],
+                [
+                  1,
+                  3
+                ]
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "id": "fetiches-050",
+        "text": "{p1} fica no centro e recebe 3 elogios picantes dos outros participantes; se gostar de um, pode pedir um beijo ou um carinho como recompensa.",
+        "requires": {
+          "minPlayers": 3,
+          "contact": []
+        }
+      },
+      {
+        "id": "fetiches-051",
+        "text": "{p1} e {p2} vendam os olhos de {p3} e se revezam beijando o pescoço de {p3} por 20 segundos; {p3} tenta adivinhar quem está beijando.",
+        "requires": {
+          "minPlayers": 3,
+          "contact": [
+            [
+              1,
+              3
+            ],
+            [
+              2,
+              3
+            ]
+          ]
+        }
+      },
+      {
+        "id": "fetiches-052",
+        "text": "{p1}, {p2}, {p3} e {p4} fazem uma fila de massagem: cada um massageia a cintura e os quadris de quem está à frente por 15 segundos, com roupa por cima.",
+        "requires": {
+          "minPlayers": 4,
+          "contact": "ring"
+        }
+      },
+      {
+        "id": "fetiches-053",
+        "text": "{p1} e {p2} escolhem um segredo picante para contar ao grupo; {p3} decide se a história vale um brinde ou uma prenda leve para o contador.",
+        "requires": {
+          "minPlayers": 3,
+          "contact": []
+        }
+      },
+      {
+        "id": "fetiches-054",
+        "text": "{todos} formam duplas por sorteio para 30 segundos de dança coladinha; cada dupla pode escolher a distância e encerrar antes se quiser.",
+        "requires": {
+          "minPlayers": 2,
+          "contact": "spread"
+        }
+      },
+      {
+        "id": "fetiches-055",
+        "text": "{todos} votam em quem tem o sorriso mais safado do grupo; a pessoa eleita escolhe dois participantes para um beijo triplo na bochecha ou na boca.",
+        "requires": {
+          "minPlayers": 3,
+          "contact": "spread"
+        }
+      },
+      {
+        "id": "fetiches-056",
+        "text": "{todos} escrevem uma ordem picante leve num papel; cada pessoa sorteia uma ordem para cumprir com alguém do grupo, podendo trocar ou passar uma vez.",
+        "requires": {
+          "minPlayers": 2,
+          "contact": "spread"
+        }
+      },
+      {
+        "id": "fetiches-057",
+        "text": "{p1} escolhe uma palavra proibida para a noite e tenta fazer {p2} dizê-la com sussurros e provocações leves por 30 segundos; quem falar primeiro ganha um pedido leve.",
+        "requires": {
+          "minPlayers": 2,
+          "contact": [
+            [
+              1,
+              2
+            ]
+          ]
+        }
+      },
+      {
+        "id": "fetiches-058",
+        "text": "{p1} manda {p2} ficar de quatro por 15 segundos e elogia ou provoca de leve, sem tocar, enquanto {p2} obedece ou diz 'passo'.",
+        "requires": {
+          "minPlayers": 2,
+          "contact": [
+            [
+              1,
+              2
+            ]
+          ]
+        }
+      },
+      {
+        "id": "fetiches-059",
+        "text": "{p1} usa uma venda em {p2} e passa 30 segundos tocando {p2} com as mãos e a boca por cima da roupa, sem avisar onde vai tocar.",
+        "requires": {
+          "minPlayers": 2,
+          "contact": [
+            [
+              1,
+              2
+            ]
+          ]
+        }
+      },
+      {
+        "id": "fetiches-060",
+        "text": "{p1} escolhe um brinquedo ou acessório erótico (ou os dedos, se não tiver) e usa em {p2} por 1 minuto, no ritmo que {p2} pedir.",
+        "requires": {
+          "minPlayers": 2,
+          "contact": [
+            [
+              1,
+              2
+            ]
+          ]
+        }
+      },
+      {
+        "id": "fetiches-061",
+        "text": "{p1} fica no centro enquanto {p2}, {p3}, {p4} e {p5} fazem uma roda de beijos e carinhos por cima da roupa, 15 segundos cada.",
+        "requires": {
+          "minPlayers": 5,
+          "contact": {
+            "star": 1
+          }
+        }
+      },
+      {
+        "id": "fetiches-062",
+        "text": "{p1} e {p2} se beijam enquanto {p3} beija o pescoço de {p1}, {p4} acaricia as coxas de {p2} e {p5} só assiste e dá ordens.",
+        "requires": {
+          "minPlayers": 5,
+          "contact": [
+            [
+              1,
+              2
+            ],
+            [
+              1,
+              3
+            ],
+            [
+              2,
+              4
+            ]
+          ]
+        }
+      },
+      {
+        "id": "fetiches-063",
+        "text": "{p1} escolhe entre {p2}, {p3}, {p4}, {p5} e {p6} alguém para uma dança coladinha de 20 segundos; os outros formam uma plateia que só pode elogiar.",
+        "requires": {
+          "minPlayers": 6,
+          "contact": [
+            {
+              "anyOf": [
+                [
+                  1,
+                  2
+                ],
+                [
+                  1,
+                  3
+                ],
+                [
+                  1,
+                  4
+                ],
+                [
+                  1,
+                  5
+                ],
+                [
+                  1,
+                  6
+                ]
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "id": "fetiches-064",
+        "text": "Roda de exibição: {p1}, {p2}, {p3}, {p4}, {p5} e {p6} tiram uma peça de escolha própria, uma pessoa por vez, e o grupo aplaude cada look.",
+        "requires": {
+          "minPlayers": 6,
+          "contact": []
+        }
+      },
+      {
+        "id": "fetiches-065",
+        "text": "{p1} e {p2} comandam uma fila de massagem com {p3}, {p4}, {p5}, {p6} e {p7}; cada pessoa recebe 20 segundos de carinho nos ombros e passa a vez.",
+        "requires": {
+          "minPlayers": 7,
+          "contact": "ring"
+        }
+      },
+      {
+        "id": "fetiches-066",
+        "text": "{p1} fica de olhos vendados e tenta adivinhar quem {p1:o_a} beijou entre {p2}, {p3}, {p4}, {p5}, {p6} e {p7}; cada um beija uma vez e pode rir.",
+        "requires": {
+          "minPlayers": 7,
+          "contact": {
+            "star": 1
+          }
+        }
+      },
+      {
+        "id": "fetiches-067",
+        "text": "Batata quente do flerte: {p1}, {p2}, {p3}, {p4}, {p5}, {p6}, {p7} e {p8} passam uma frase picante para quem está à direita; quando {p1} bater palmas, quem estiver com a vez beija quem escolher.",
+        "requires": {
+          "minPlayers": 8,
+          "contact": "spread"
+        }
+      },
+      {
+        "id": "fetiches-068",
+        "text": "{p1}, {p2}, {p3}, {p4} formam uma equipe e {p5}, {p6}, {p7}, {p8} outra; cada equipe cria uma pose erótica de 15 segundos e o grupo adversário dá nota.",
+        "requires": {
+          "minPlayers": 8,
+          "contact": []
+        }
+      },
+      {
+        "id": "fetiches-069",
+        "text": "{p1} escolhe {p2} e {p3} para um beijo triplo, enquanto as outras seis pessoas fazem uma roda de elogios; quem não quiser beijar pode só abraçar.",
+        "requires": {
+          "minPlayers": 9,
+          "contact": [
+            [
+              1,
+              2
+            ],
+            [
+              1,
+              3
+            ],
+            [
+              2,
+              3
+            ]
+          ]
+        }
+      },
+      {
+        "id": "fetiches-070",
+        "text": "{p1} passa 1 minuto sendo {p1:provocado} por {p2}, {p3}, {p4}, {p5}, {p6}, {p7}, {p8} e {p9} com beijos e toques por cima da roupa, um de cada vez, sem poder tocar de volta.",
+        "requires": {
+          "minPlayers": 9,
+          "contact": {
+            "star": 1
+          }
+        }
+      },
+      {
+        "id": "fetiches-071",
+        "text": "{todos} formam uma roda de sussurros: cada pessoa tem 10 segundos para contar um fetiche no ouvido de quem está à direita; ninguém é obrigado a revelar depois.",
+        "requires": {
+          "minPlayers": 10,
+          "contact": "ring"
+        }
+      },
+      {
+        "id": "fetiches-072",
+        "text": "Com {todos} em fila, cada pessoa dá um beijo em {p1} e diz um elogio em voz alta antes de passar a vez.",
+        "requires": {
+          "minPlayers": 10,
+          "contact": {
+            "star": 1
+          }
+        }
+      }
+    ],
+    "consent": true,
+    "minPlayers": 2
+  },
+  {
+    "name": "Explícitos 18+",
+    "description": "Oral, masturbação, penetração e gozadas sem rodeio",
+    "cards": [
+      {
+        "id": "explicitos-001",
+        "text": "{p1} deve chupar {p2:orgao_de} por 1 minuto, sem pressa; {p2} comanda o ritmo.",
+        "requires": {
+          "minPlayers": 2,
+          "contact": [
+            [
+              1,
+              2
+            ]
+          ]
+        }
+      },
+      {
+        "id": "explicitos-002",
+        "text": "{p1} chupa {p2:orgao_de} por 1 minuto, olhando nos olhos de {p2} sempre que conseguir.",
+        "requires": {
+          "minPlayers": 2,
+          "contact": [
+            [
+              1,
+              2
+            ]
+          ]
+        }
+      },
+      {
+        "id": "explicitos-003",
+        "text": "{p1} deve lamber {p2:sensivel_de} por 30 segundos, só com a ponta da língua, enquanto {p2} segura o cabelo de {p1} se quiser.",
+        "requires": {
+          "minPlayers": 2,
+          "contact": [
+            [
+              1,
+              2
+            ]
+          ]
+        }
+      },
+      {
+        "id": "explicitos-004",
+        "text": "{p1} faz sexo oral em {p2} até {p2} contar 30 segundos em voz alta, sem parar; se {p2} errar a contagem, {p1} começa de novo.",
+        "requires": {
+          "minPlayers": 2,
+          "contact": [
+            [
+              1,
+              2
+            ]
+          ]
+        }
+      },
+      {
+        "id": "explicitos-005",
+        "text": "{p1} chupa {p2} enquanto {p2} está de pé {p2:encostado} na parede; {p2} pode segurar os ombros de {p1} para manter o equilíbrio.",
+        "requires": {
+          "minPlayers": 2,
+          "contact": [
+            [
+              1,
+              2
+            ]
+          ]
+        }
+      },
+      {
+        "id": "explicitos-006",
+        "text": "{p1} e {p2} fazem 69 por 1 minuto, invertendo quem fica por cima na metade do tempo.",
+        "requires": {
+          "minPlayers": 2,
+          "contact": [
+            [
+              1,
+              2
+            ]
+          ]
+        }
+      },
+      {
+        "id": "explicitos-007",
+        "text": "{p1} deve beijar, lamber e chupar {p2:peito_de} por 45 segundos, enquanto a mão de {p2} guia a cabeça de {p1}.",
+        "requires": {
+          "minPlayers": 2,
+          "contact": [
+            [
+              1,
+              2
+            ]
+          ]
+        }
+      },
+      {
+        "id": "explicitos-008",
+        "text": "{p1} chupa {p2} por 1 minuto com {p2} {p2:sentado} na cadeira; {p2} pode mandar {p1} parar e trocar de posição quando quiser.",
+        "requires": {
+          "minPlayers": 2,
+          "contact": [
+            [
+              1,
+              2
+            ]
+          ]
+        }
+      },
+      {
+        "id": "explicitos-009",
+        "text": "{p1} deve beijar o corpo de {p2} descendo até a virilha, dar 3 lambidas e depois escolher se continua ou para.",
+        "requires": {
+          "minPlayers": 2,
+          "contact": [
+            [
+              1,
+              2
+            ]
+          ]
+        }
+      },
+      {
+        "id": "explicitos-010",
+        "text": "{p1} chupa {p2} enquanto {p3} assiste de perto e dá instruções de ritmo; {p2} pode escolher quem manda mais.",
+        "requires": {
+          "minPlayers": 3,
+          "contact": [
+            [
+              1,
+              2
+            ]
+          ]
+        }
+      },
+      {
+        "id": "explicitos-011",
+        "text": "{p1} faz oral em {p2} por 30 segundos enquanto {p3} beija {p2} na boca; depois todos trocam de posição em rodízio.",
+        "requires": {
+          "minPlayers": 3,
+          "contact": "all"
+        }
+      },
+      {
+        "id": "explicitos-012",
+        "text": "{p1} deve chupar {p2} até arrancar um gemido alto; depois {p3} escolhe se é {p1} ou {p2} quem chupa {p3} por 30 segundos.",
+        "requires": {
+          "minPlayers": 3,
+          "contact": [
+            [
+              1,
+              2
+            ],
+            {
+              "anyOf": [
+                [
+                  1,
+                  3
+                ],
+                [
+                  2,
+                  3
+                ]
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "id": "explicitos-013",
+        "text": "{p1} chupa {p2} enquanto {p3} faz carinho em {p1} por trás, por 30 segundos.",
+        "requires": {
+          "minPlayers": 3,
+          "contact": [
+            [
+              1,
+              2
+            ],
+            [
+              1,
+              3
+            ]
+          ]
+        }
+      },
+      {
+        "id": "explicitos-014",
+        "text": "{p1} escolhe entre {p2} e {p3} quem recebe sexo oral por 30 segundos, enquanto o outro tem que assistir sem tocar até o fim.",
+        "requires": {
+          "minPlayers": 3,
+          "contact": [
+            {
+              "anyOf": [
+                [
+                  1,
+                  2
+                ],
+                [
+                  1,
+                  3
+                ]
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "id": "explicitos-015",
+        "text": "{todos} em roda escolhem quem recebe sexo oral de quem por 30 segundos; a pessoa escolhida pode aceitar, trocar por beijo ou passar.",
+        "requires": {
+          "minPlayers": 2,
+          "contact": "anypair"
+        }
+      },
+      {
+        "id": "explicitos-016",
+        "text": "{p1} deve masturbar {p2:orgao_de} com os dedos enquanto {p2} senta no colo de {p3} e beija {p3} por 1 minuto.",
+        "requires": {
+          "minPlayers": 3,
+          "contact": [
+            [
+              1,
+              2
+            ],
+            [
+              2,
+              3
+            ]
+          ]
+        }
+      },
+      {
+        "id": "explicitos-017",
+        "text": "{p1} masturba {p2:orgao_de} com a mão por 1 minuto, enquanto {p2} manda mais devagar ou mais rápido.",
+        "requires": {
+          "minPlayers": 2,
+          "contact": [
+            [
+              1,
+              2
+            ]
+          ]
+        }
+      },
+      {
+        "id": "explicitos-018",
+        "text": "{p1} usa os dedos para dedar {p2} por 30 segundos enquanto beija o pescoço de {p2}; {p2} pode guiar a mão de {p1}.",
+        "requires": {
+          "minPlayers": 2,
+          "contact": [
+            [
+              1,
+              2
+            ]
+          ]
+        }
+      },
+      {
+        "id": "explicitos-019",
+        "text": "{p1} deve masturbar {p2} por 1 minuto enquanto {p2} está de olhos vendados e com as mãos atadas ou para trás.",
+        "requires": {
+          "minPlayers": 2,
+          "contact": [
+            [
+              1,
+              2
+            ]
+          ]
+        }
+      },
+      {
+        "id": "explicitos-020",
+        "text": "{p1} e {p2} se masturbam ao mesmo tempo, olhando um para o outro, por 1 minuto; quem gozar primeiro comanda a próxima carta.",
+        "requires": {
+          "minPlayers": 2,
+          "contact": [
+            [
+              1,
+              2
+            ]
+          ]
+        }
+      },
+      {
+        "id": "explicitos-021",
+        "text": "{p1} masturba {p2} enquanto {p3} beija e acaricia {p1} por 30 segundos; todos podem trocar de papel depois.",
+        "requires": {
+          "minPlayers": 3,
+          "contact": [
+            [
+              1,
+              2
+            ],
+            [
+              1,
+              3
+            ]
+          ]
+        }
+      },
+      {
+        "id": "explicitos-022",
+        "text": "{p1} deve usar a língua e os dedos em {p2} ao mesmo tempo por 30 segundos: {p2:lingua_dedos}, no ritmo que {p2} mandar, parando se pedir e usando lubrificante se os dedos forem para o cu.",
+        "requires": {
+          "minPlayers": 2,
+          "contact": [
+            [
+              1,
+              2
+            ]
+          ]
+        }
+      },
+      {
+        "id": "explicitos-023",
+        "text": "{p1} escolhe um brinquedo (ou usa os dedos) para masturbar {p2} por 1 minuto enquanto {p2} não pode gozar; se chegar perto, avisa e {p1} pausa.",
+        "requires": {
+          "minPlayers": 2,
+          "contact": [
+            [
+              1,
+              2
+            ]
+          ]
+        }
+      },
+      {
+        "id": "explicitos-024",
+        "text": "{p1} deda {p2} por 30 segundos enquanto olha para {p3}, que manda elogios ou ordens; {p2} pode escolher quem olha para quem.",
+        "requires": {
+          "minPlayers": 3,
+          "contact": [
+            [
+              1,
+              2
+            ]
+          ]
+        }
+      },
+      {
+        "id": "explicitos-025",
+        "text": "{p1} deve masturbar {p2:orgao_de} bem devagar por 45 segundos, sem deixar gozar; {p2} pode pedir para acelerar uma vez.",
+        "requires": {
+          "minPlayers": 2,
+          "contact": [
+            [
+              1,
+              2
+            ]
+          ]
+        }
+      },
+      {
+        "id": "explicitos-026",
+        "text": "{p1} deita de pernas abertas e {p2} usa uma pena, gelo ou os dedos para provocar {p1} por 45 segundos, sem penetrar.",
+        "requires": {
+          "minPlayers": 2,
+          "contact": [
+            [
+              1,
+              2
+            ]
+          ]
+        }
+      },
+      {
+        "id": "explicitos-027",
+        "text": "{p1} faz uma dedada em {p2} enquanto {p3} beija {p2} e segura as mãos de {p2}; {p2} decide quem continua quando alguém cansar.",
+        "requires": {
+          "minPlayers": 3,
+          "contact": [
+            [
+              1,
+              2
+            ],
+            [
+              2,
+              3
+            ]
+          ]
+        }
+      },
+      {
+        "id": "explicitos-028",
+        "text": "{p1} deve masturbar {p2} por 1 minuto com a mão dominante e depois trocar para a outra mão sem parar.",
+        "requires": {
+          "minPlayers": 2,
+          "contact": [
+            [
+              1,
+              2
+            ]
+          ]
+        }
+      },
+      {
+        "id": "explicitos-029",
+        "text": "{p1} usa um vibrador ou similar em {p2} por 1 minuto; {p2} controla a intensidade e pode desligar quando quiser.",
+        "requires": {
+          "minPlayers": 2,
+          "contact": [
+            [
+              1,
+              2
+            ]
+          ]
+        }
+      },
+      {
+        "id": "explicitos-030",
+        "text": "{todos} escolhem uma pessoa para ser masturbada por duas mãos ao mesmo tempo por 30 segundos, e a pessoa pode interromper a qualquer momento.",
+        "requires": {
+          "minPlayers": 3,
+          "contact": "spread"
+        }
+      },
+      {
+        "id": "explicitos-031",
+        "text": "{p1} deve foder {p2} por 1 minuto (com pau, prótese ou dildo, conforme o que os dois toparem), no ritmo que {p2} pedir.",
+        "requires": {
+          "minPlayers": 2,
+          "contact": [
+            [
+              1,
+              2
+            ]
+          ]
+        }
+      },
+      {
+        "id": "explicitos-032",
+        "text": "{p1} senta {p2:senta_em} por 30 segundos e quica devagar, olhando nos olhos de {p2}; {p2} pode ditar o ritmo.",
+        "requires": {
+          "minPlayers": 2,
+          "contact": [
+            [
+              1,
+              2
+            ]
+          ]
+        }
+      },
+      {
+        "id": "explicitos-033",
+        "text": "{p1} fode {p2:orgao_de} com os dedos enquanto {p2} rebola no colo de {p3}; depois {p2} escolhe qual dos dois continua.",
+        "requires": {
+          "minPlayers": 3,
+          "contact": [
+            [
+              1,
+              2
+            ],
+            [
+              2,
+              3
+            ]
+          ]
+        }
+      },
+      {
+        "id": "explicitos-034",
+        "text": "{p1} penetra {p2} por trás por 30 segundos enquanto puxa o cabelo de {p2} de leve, se {p2} gostar; {p2} manda na intensidade.",
+        "requires": {
+          "minPlayers": 2,
+          "contact": [
+            [
+              1,
+              2
+            ]
+          ]
+        }
+      },
+      {
+        "id": "explicitos-035",
+        "text": "{p1} e {p2} transam em uma posição que nunca tentaram por 1 minuto.",
+        "requires": {
+          "minPlayers": 2,
+          "contact": [
+            [
+              1,
+              2
+            ]
+          ]
+        }
+      },
+      {
+        "id": "explicitos-036",
+        "text": "{p1} deve foder {p2} enquanto {p3} assiste de perto e narra o ritmo; se quiserem, {p1} e {p2} trocam de posição.",
+        "requires": {
+          "minPlayers": 3,
+          "contact": [
+            [
+              1,
+              2
+            ]
+          ]
+        }
+      },
+      {
+        "id": "explicitos-037",
+        "text": "{p1} senta na cara de {p2} por 30 segundos enquanto {p3} beija {p1}; {p2} usa a língua e as mãos, e {p1} pode se levantar quando quiser.",
+        "requires": {
+          "minPlayers": 3,
+          "contact": [
+            [
+              1,
+              2
+            ],
+            [
+              1,
+              3
+            ]
+          ]
+        }
+      },
+      {
+        "id": "explicitos-038",
+        "text": "{p1} fode {p2} por 30 segundos com as mãos de {p2} presas acima da cabeça, e depois {p2} assume o controle.",
+        "requires": {
+          "minPlayers": 2,
+          "contact": [
+            [
+              1,
+              2
+            ]
+          ]
+        }
+      },
+      {
+        "id": "explicitos-039",
+        "text": "{p1} deve dar {p1:receber} para {p2} por 30 segundos (o que {p1} escolher e ambos toparem), com lubrificante e muito cuidado.",
+        "requires": {
+          "minPlayers": 2,
+          "contact": [
+            [
+              1,
+              2
+            ]
+          ]
+        }
+      },
+      {
+        "id": "explicitos-040",
+        "text": "{p1} penetra {p2} com os dedos ou um brinquedo por 30 segundos enquanto {p3} chupa {p2}; {p2} só precisa relaxar e aproveitar.",
+        "requires": {
+          "minPlayers": 3,
+          "contact": [
+            [
+              1,
+              2
+            ],
+            [
+              2,
+              3
+            ]
+          ]
+        }
+      },
+      {
+        "id": "explicitos-041",
+        "text": "{p1} e {p2} fazem sexo anal ou vaginal por 30 segundos, conforme toparem, e {p3} fica encarregado de passar o lubrificante e elogiar.",
+        "requires": {
+          "minPlayers": 3,
+          "contact": "all"
+        }
+      },
+      {
+        "id": "explicitos-042",
+        "text": "{p1} fode {p2} de frente por 1 minuto sem tirar os olhos de {p3}; {p2} decide se {p3} pode chegar mais perto.",
+        "requires": {
+          "minPlayers": 3,
+          "contact": [
+            [
+              1,
+              2
+            ]
+          ]
+        }
+      },
+      {
+        "id": "explicitos-043",
+        "text": "{p1} deve transar com {p2} por 30 segundos em pé, encostados na parede, e {p3} segura a porta para ninguém interromper.",
+        "requires": {
+          "minPlayers": 3,
+          "contact": [
+            [
+              1,
+              2
+            ]
+          ]
+        }
+      },
+      {
+        "id": "explicitos-044",
+        "text": "{p1} e {p2} fazem uma disputa de quem aguenta mais tempo na penetração sem mudar de ritmo; quem perder obedece uma ordem leve.",
+        "requires": {
+          "minPlayers": 2,
+          "contact": [
+            [
+              1,
+              2
+            ]
+          ]
+        }
+      },
+      {
+        "id": "explicitos-045",
+        "text": "{p1} fode {p2} por 30 segundos com os olhos vendados; {p2} tenta adivinhar quando {p1} vai parar e pode pedir para continuar.",
+        "requires": {
+          "minPlayers": 2,
+          "contact": [
+            [
+              1,
+              2
+            ]
+          ]
+        }
+      },
+      {
+        "id": "explicitos-046",
+        "text": "{p1} deve lamber e chupar {p2} até fazer {p2} gozar, ou até {p2} pedir para parar; o que vier primeiro vale.",
+        "requires": {
+          "minPlayers": 2,
+          "contact": [
+            [
+              1,
+              2
+            ]
+          ]
+        }
+      },
+      {
+        "id": "explicitos-047",
+        "text": "{p1} deve masturbar {p2} até {p2} gozar na mão de {p1}, no corpo de {p1} ou onde {p2} autorizar.",
+        "requires": {
+          "minPlayers": 2,
+          "contact": [
+            [
+              1,
+              2
+            ]
+          ]
+        }
+      },
+      {
+        "id": "explicitos-048",
+        "text": "{p1} fica de joelhos e {p2} goza na boca ou no rosto de {p1}; {p1} pode desviar para {p1:peito_de} se preferir.",
+        "requires": {
+          "minPlayers": 2,
+          "contact": [
+            [
+              1,
+              2
+            ]
+          ]
+        }
+      },
+      {
+        "id": "explicitos-049",
+        "text": "{p1} e {p2} se masturbam juntos até gozarem ao mesmo tempo; quem chegar primeiro tem que ajudar o outro com a mão ou a boca.",
+        "requires": {
+          "minPlayers": 2,
+          "contact": [
+            [
+              1,
+              2
+            ]
+          ]
+        }
+      },
+      {
+        "id": "explicitos-050",
+        "text": "{p1} deve segurar o gozo de {p2} por 30 segundos com a mão ou a boca, parando sempre que {p2} avisar; depois {p2} decide onde gozar.",
+        "requires": {
+          "minPlayers": 2,
+          "contact": [
+            [
+              1,
+              2
+            ]
+          ]
+        }
+      },
+      {
+        "id": "explicitos-051",
+        "text": "{p1} faz {p2} gozar com a boca e depois beija {p3} com o gosto de {p2} na boca, se {p3} aceitar.",
+        "requires": {
+          "minPlayers": 3,
+          "contact": [
+            [
+              1,
+              2
+            ]
+          ]
+        }
+      },
+      {
+        "id": "explicitos-052",
+        "text": "{p1} deve gozar na frente de {p2} e {p3}, olhando para os dois, enquanto um segura a mão de {p1} e o outro elogia.",
+        "requires": {
+          "minPlayers": 3,
+          "contact": [
+            {
+              "anyOf": [
+                [
+                  1,
+                  2
+                ],
+                [
+                  1,
+                  3
+                ]
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "id": "explicitos-053",
+        "text": "{p1} e {p2} devem gozar um dentro do outro ou na pele um do outro, no lugar que combinarem, e depois ficar 30 segundos abraçados.",
+        "requires": {
+          "minPlayers": 2,
+          "contact": [
+            [
+              1,
+              2
+            ]
+          ]
+        }
+      },
+      {
+        "id": "explicitos-054",
+        "text": "{p1} fode {p2} enquanto {p3} chupa {p2} por 30 segundos; depois eles trocam de posição sem parar.",
+        "requires": {
+          "minPlayers": 3,
+          "contact": "all"
+        }
+      },
+      {
+        "id": "explicitos-055",
+        "text": "{p1} e {p2} fodem enquanto {p3} e {p4} fazem o mesmo ao lado, olhando um para o outro; cada dupla escolhe se quer trocar no final.",
+        "requires": {
+          "minPlayers": 4,
+          "contact": [
+            [
+              1,
+              2
+            ],
+            [
+              3,
+              4
+            ]
+          ]
+        }
+      },
+      {
+        "id": "explicitos-056",
+        "text": "{p1} é {p1:beijado} por {p2} enquanto {p3} deda {p1} e {p4} segura {p1} por trás; {p1} escolhe quem continua e quem só assiste.",
+        "requires": {
+          "minPlayers": 4,
+          "contact": [
+            [
+              1,
+              2
+            ],
+            [
+              1,
+              3
+            ],
+            [
+              1,
+              4
+            ]
+          ]
+        }
+      },
+      {
+        "id": "explicitos-057",
+        "text": "{p1} faz oral em {p2} enquanto {p3} fode {p2} por 30 segundos, e os três podem trocar de posição a cada 10 segundos.",
+        "requires": {
+          "minPlayers": 3,
+          "contact": "all"
+        }
+      },
+      {
+        "id": "explicitos-058",
+        "text": "{p1} com {p2} e {p3} com {p4} fazem sexo oral ao mesmo tempo por 1 minuto; depois as duplas podem trocar para {p1} com {p3} e {p2} com {p4} ou parar.",
+        "requires": {
+          "minPlayers": 4,
+          "contact": [
+            [
+              1,
+              2
+            ],
+            [
+              3,
+              4
+            ]
+          ]
+        }
+      },
+      {
+        "id": "explicitos-059",
+        "text": "{todos} fazem uma roda de sexo oral: cada pessoa recebe 20 segundos de alguém que quiser e depois passa a vez; quem não quiser entra só olhando.",
+        "requires": {
+          "minPlayers": 2,
+          "contact": "spread"
+        }
+      },
+      {
+        "id": "explicitos-060",
+        "text": "{todos} escolhem uma pessoa para ser o centro de uma rodada de beijos, mãos e boca por 1 minuto.",
+        "requires": {
+          "minPlayers": 2,
+          "contact": "anypair"
+        }
+      },
+      {
+        "id": "explicitos-061",
+        "text": "{p1} fica no centro e {p2}, {p3}, {p4} e {p5} se revezam para beijar e lamber o corpo de {p1} por 15 segundos cada, parando quando {p1} pedir.",
+        "requires": {
+          "minPlayers": 5,
+          "contact": {
+            "star": 1
+          }
+        }
+      },
+      {
+        "id": "explicitos-062",
+        "text": "{p1} fode {p2} por 20 segundos enquanto {p3} chupa {p1}, {p4} beija {p2} e {p5} assiste e escolhe quem troca primeiro.",
+        "requires": {
+          "minPlayers": 5,
+          "contact": [
+            [
+              1,
+              2
+            ],
+            [
+              1,
+              3
+            ],
+            [
+              2,
+              4
+            ]
+          ]
+        }
+      },
+      {
+        "id": "explicitos-063",
+        "text": "{p1} é {p1:chupado} por {p2} enquanto {p3} deda {p1}, {p4} beija {p5} e {p6} narra a cena; todos trocam de papel em 30 segundos.",
+        "requires": {
+          "minPlayers": 6,
+          "contact": [
+            [
+              1,
+              2
+            ],
+            [
+              1,
+              3
+            ],
+            [
+              4,
+              5
+            ]
+          ]
+        }
+      },
+      {
+        "id": "explicitos-064",
+        "text": "Fila do oral: {p1} recebe sexo oral de {p2}, depois de {p3}, {p4}, {p5} e {p6}, 10 segundos cada, e escolhe quem continuou melhor.",
+        "requires": {
+          "minPlayers": 6,
+          "contact": {
+            "star": 1
+          }
+        }
+      },
+      {
+        "id": "explicitos-065",
+        "text": "{p1} e {p2} transam por 20 segundos enquanto {p3} beija {p1}, {p4} chupa {p2}, {p5} deda {p1}, {p6} acaricia {p2} e {p7} cronometra.",
+        "requires": {
+          "minPlayers": 7,
+          "contact": [
+            [
+              1,
+              2
+            ],
+            [
+              1,
+              3
+            ],
+            [
+              1,
+              5
+            ],
+            [
+              2,
+              4
+            ],
+            [
+              2,
+              6
+            ]
+          ]
+        }
+      },
+      {
+        "id": "explicitos-066",
+        "text": "Roda de masturbação: {p1} masturba {p2}, {p2} masturba {p3}, {p3} masturba {p4}, {p4} masturba {p5}, {p5} masturba {p6}, {p6} masturba {p7} e {p7} masturba {p1}, 15 segundos cada.",
+        "requires": {
+          "minPlayers": 7,
+          "contact": "ring"
+        }
+      },
+      {
+        "id": "explicitos-067",
+        "text": "{p1} com {p2}, {p3} com {p4}, {p5} com {p6} e {p7} com {p8} fazem sexo oral simultâneo por 30 segundos; depois quem quiser troca de dupla, e quem não quiser só assiste.",
+        "requires": {
+          "minPlayers": 8,
+          "contact": [
+            [
+              1,
+              2
+            ],
+            [
+              3,
+              4
+            ],
+            [
+              5,
+              6
+            ],
+            [
+              7,
+              8
+            ]
+          ]
+        }
+      },
+      {
+        "id": "explicitos-068",
+        "text": "{p1} com {p5}, {p2} com {p6}, {p3} com {p7} e {p4} com {p8} fazem sexo oral ao mesmo tempo por 30 segundos; cada dupla escolhe se troca ou continua.",
+        "requires": {
+          "minPlayers": 8,
+          "contact": [
+            [
+              1,
+              5
+            ],
+            [
+              2,
+              6
+            ],
+            [
+              3,
+              7
+            ],
+            [
+              4,
+              8
+            ]
+          ]
+        }
+      },
+      {
+        "id": "explicitos-069",
+        "text": "{p1} escolhe {p2}, {p3} e {p4} para chupar, dedar e beijar {p1} por 20 segundos; os demais formam a plateia e, a cada 20 segundos, a roda gira.",
+        "requires": {
+          "minPlayers": 9,
+          "contact": [
+            [
+              1,
+              2
+            ],
+            [
+              1,
+              3
+            ],
+            [
+              1,
+              4
+            ]
+          ]
+        }
+      },
+      {
+        "id": "explicitos-070",
+        "text": "{p1} e {p2} ficam no centro transando por 30 segundos enquanto os outros participantes se revezam em beijos e toques nos dois; a cada 15 segundos alguém novo entra.",
+        "requires": {
+          "minPlayers": 9,
+          "contact": {
+            "hubs": [
+              1,
+              2
+            ],
+            "teamScope": true
+          }
+        }
+      },
+      {
+        "id": "explicitos-071",
+        "text": "Orgia relâmpago: {todos} escolhem um par para transar no centro por 30 segundos enquanto o resto se beija e se toca em volta; a cada 30 segundos troca o par.",
+        "requires": {
+          "minPlayers": 10,
+          "contact": "spread"
+        }
+      },
+      {
+        "id": "explicitos-072",
+        "text": "Com {todos}, formem uma corrente de oral: cada pessoa chupa quem está à frente por 15 segundos e depois todos giram uma posição; quem não quiser ficar de fora só beija.",
+        "requires": {
+          "minPlayers": 10,
+          "contact": "all"
+        }
+      }
+    ],
+    "consent": true,
+    "minPlayers": 2
+  },
+  {
+    "name": "Grupal & Sem Limites 18+",
+    "description": "Orgia, rodízio, DP e fetiches para 3 a 10 pessoas",
+    "cards": [
+      {
+        "id": "grupal-sem-limites-001",
+        "text": "{p1}, {p2} e {p3} fazem uma corrida de oral cronometrada: cada um recebe 20 segundos de quem está à direita, e quem fizer gozar primeiro escolhe a próxima dupla.",
+        "requires": {
+          "minPlayers": 3,
+          "contact": "all"
+        }
+      },
+      {
+        "id": "grupal-sem-limites-002",
+        "text": "{p1} e {p2} transam enquanto {p3} chupa {p1} e acaricia {p2} ao mesmo tempo; a cada 20 segundos alguém troca de posição.",
+        "requires": {
+          "minPlayers": 3,
+          "contact": "all"
+        }
+      },
+      {
+        "id": "grupal-sem-limites-003",
+        "text": "{p1} senta na cara de {p2} enquanto {p3} fode {p1} por trás; os três ajustam o ritmo em voz alta.",
+        "requires": {
+          "minPlayers": 3,
+          "contact": [
+            [
+              1,
+              2
+            ],
+            [
+              1,
+              3
+            ]
+          ]
+        }
+      },
+      {
+        "id": "grupal-sem-limites-004",
+        "text": "Dupla mista: {p1} e {p2} se beijam enquanto {p3} usa a boca e as mãos nos dois, revezando de 15 em 15 segundos.",
+        "requires": {
+          "minPlayers": 3,
+          "contact": "all"
+        }
+      },
+      {
+        "id": "grupal-sem-limites-005",
+        "text": "{p1} é o centro: {p2} chupa {p1} enquanto {p3} deda {p1} por trás, e {p1} só precisa dizer o que quer mais.",
+        "requires": {
+          "minPlayers": 3,
+          "contact": [
+            [
+              1,
+              2
+            ],
+            [
+              1,
+              3
+            ]
+          ]
+        }
+      },
+      {
+        "id": "grupal-sem-limites-006",
+        "text": "{p1} fode {p2} enquanto {p3} fica de joelhos chupando {p1} ou {p2} — quem for escolhido — por 30 segundos.",
+        "requires": {
+          "minPlayers": 3,
+          "contact": [
+            [
+              1,
+              2
+            ],
+            {
+              "anyOf": [
+                [
+                  1,
+                  3
+                ],
+                [
+                  2,
+                  3
+                ]
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "id": "grupal-sem-limites-007",
+        "text": "Sonho molhado: {p1} chupa {p2} enquanto {p3} chupa {p1}; quem gozar primeiro passa 30 segundos só olhando os outros dois.",
+        "requires": {
+          "minPlayers": 3,
+          "contact": [
+            [
+              1,
+              2
+            ],
+            [
+              1,
+              3
+            ]
+          ]
+        }
+      },
+      {
+        "id": "grupal-sem-limites-008",
+        "text": "{p1} e {p2} fazem 69 com {p3} beijando e acariciando quem estiver por cima; depois todos trocam de lugar.",
+        "requires": {
+          "minPlayers": 3,
+          "contact": [
+            [
+              1,
+              2
+            ],
+            {
+              "anyOf": [
+                [
+                  1,
+                  3
+                ],
+                [
+                  2,
+                  3
+                ]
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "id": "grupal-sem-limites-009",
+        "text": "Desafio da torneira: {p1} deda {p2} até {p2} pedir para parar, enquanto {p3} beija o pescoço de {p2} e provoca.",
+        "requires": {
+          "minPlayers": 3,
+          "contact": [
+            [
+              1,
+              2
+            ],
+            [
+              2,
+              3
+            ]
+          ]
+        }
+      },
+      {
+        "id": "grupal-sem-limites-010",
+        "text": "{p1} escolhe uma parte do corpo de {p2} para beijar e uma de {p3} para lamber; os dois mandam juntos quando {p1} deve parar.",
+        "requires": {
+          "minPlayers": 3,
+          "contact": [
+            [
+              1,
+              2
+            ],
+            [
+              1,
+              3
+            ]
+          ]
+        }
+      },
+      {
+        "id": "grupal-sem-limites-011",
+        "text": "Tripla de oral: {p1} chupa {p2} enquanto {p3} chupa {p1}; o ritmo é comandado por quem estiver no meio e todos podem rir.",
+        "requires": {
+          "minPlayers": 3,
+          "contact": [
+            [
+              1,
+              2
+            ],
+            [
+              1,
+              3
+            ]
+          ]
+        }
+      },
+      {
+        "id": "grupal-sem-limites-012",
+        "text": "{p1} fica de quatro e {p2} fode {p1} por 20 segundos depois {p3} fode {p1} por mais 20; {p1} escolhe quem continua.",
+        "requires": {
+          "minPlayers": 3,
+          "contact": [
+            [
+              1,
+              2
+            ],
+            [
+              1,
+              3
+            ]
+          ]
+        }
+      },
+      {
+        "id": "grupal-sem-limites-013",
+        "text": "{p1} fode {p2} e {p3} fode {p4}; ao sinal de {p1}, as duplas trocam para {p1} com {p3} e {p2} com {p4}.",
+        "requires": {
+          "minPlayers": 4,
+          "contact": [
+            [
+              1,
+              2
+            ],
+            [
+              3,
+              4
+            ],
+            [
+              1,
+              3
+            ],
+            [
+              2,
+              4
+            ]
+          ]
+        }
+      },
+      {
+        "id": "grupal-sem-limites-014",
+        "text": "Ciranda do oral: {p1} chupa {p2}, {p2} chupa {p3}, {p3} chupa {p4}, {p4} chupa {p1}, 15 segundos cada, com risada liberada.",
+        "requires": {
+          "minPlayers": 4,
+          "contact": "ring"
+        }
+      },
+      {
+        "id": "grupal-sem-limites-015",
+        "text": "{p3} faz sexo oral em {p1} e {p4} em {p2} por 30 segundos; depois eles decidem se continuam ou trocam para {p3} com {p2} e {p4} com {p1}.",
+        "requires": {
+          "minPlayers": 4,
+          "contact": [
+            [
+              1,
+              3
+            ],
+            [
+              2,
+              4
+            ]
+          ]
+        }
+      },
+      {
+        "id": "grupal-sem-limites-016",
+        "text": "{p1} transa com {p2} enquanto {p3} beija {p1} e {p4} chupa {p2}.",
+        "requires": {
+          "minPlayers": 4,
+          "contact": [
+            [
+              1,
+              2
+            ],
+            [
+              1,
+              3
+            ],
+            [
+              2,
+              4
+            ]
+          ]
+        }
+      },
+      {
+        "id": "grupal-sem-limites-017",
+        "text": "Quarteto em corrente: {p1} chupa {p2}, que chupa {p3}, que chupa {p4}, que usa a mão em {p1}; quando {p4} bater palmas, todos giram.",
+        "requires": {
+          "minPlayers": 4,
+          "contact": "ring"
+        }
+      },
+      {
+        "id": "grupal-sem-limites-018",
+        "text": "{p1} fode {p2} enquanto {p3} deda {p1} e {p4} estimula {p2} com a boca; a cada 15 segundos as mãos trocam de dono.",
+        "requires": {
+          "minPlayers": 4,
+          "contact": [
+            [
+              1,
+              2
+            ],
+            [
+              1,
+              3
+            ],
+            [
+              2,
+              4
+            ]
+          ]
+        }
+      },
+      {
+        "id": "grupal-sem-limites-019",
+        "text": "{p1} e {p2} fazem sexo oral em {p3} ao mesmo tempo por 30 segundos; {p4} só assiste e {p3} decide ritmo, duração e se quer gozar ali.",
+        "requires": {
+          "minPlayers": 4,
+          "contact": [
+            [
+              1,
+              3
+            ],
+            [
+              2,
+              3
+            ]
+          ]
+        }
+      },
+      {
+        "id": "grupal-sem-limites-020",
+        "text": "Noite de orgia: {todos} em fila, cada pessoa recebe oral de duas bocas ao mesmo tempo por 30 segundos e depois vai para o fim da fila.",
+        "requires": {
+          "minPlayers": 4,
+          "contact": "spread2"
+        }
+      },
+      {
+        "id": "grupal-sem-limites-021",
+        "text": "Corrente de oral com 5: {p1} chupa {p2}, {p2} chupa {p3}, {p3} chupa {p4}, {p4} chupa {p5} e {p5} usa a mão em {p1}; a cada 20 segundos todos giram.",
+        "requires": {
+          "minPlayers": 5,
+          "contact": "ring"
+        }
+      },
+      {
+        "id": "grupal-sem-limites-022",
+        "text": "{p1} fica no centro e {p2}, {p3}, {p4}, {p5} se revezam para chupar, dedar e beijar {p1} por 20 segundos cada, conforme {p1} mandar.",
+        "requires": {
+          "minPlayers": 5,
+          "contact": {
+            "star": 1
+          }
+        }
+      },
+      {
+        "id": "grupal-sem-limites-023",
+        "text": "{p1} e {p2} transam enquanto {p3} chupa {p1}, {p4} chupa {p2} e {p5} cronometra 30 segundos e escolhe um dos dois para um beijo depois.",
+        "requires": {
+          "minPlayers": 5,
+          "contact": [
+            [
+              1,
+              2
+            ],
+            [
+              1,
+              3
+            ],
+            [
+              2,
+              4
+            ],
+            {
+              "anyOf": [
+                [
+                  1,
+                  5
+                ],
+                [
+                  2,
+                  5
+                ]
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "id": "grupal-sem-limites-024",
+        "text": "Cinco pessoas, duas duplas e uma cadeira: {p1} assiste {p2} foder {p3} enquanto {p4} chupa {p5}; quem terminar primeiro troca com {p1}.",
+        "requires": {
+          "minPlayers": 5,
+          "contact": [
+            [
+              2,
+              3
+            ],
+            [
+              4,
+              5
+            ],
+            {
+              "anyOf": [
+                [
+                  1,
+                  2
+                ],
+                [
+                  1,
+                  3
+                ]
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "id": "grupal-sem-limites-025",
+        "text": "{p1} escolhe {p2} e {p3} para um oral duplo e {p4} e {p5} para beijar e acariciar seu corpo; todos passam 15 segundos e podem recusar.",
+        "requires": {
+          "minPlayers": 5,
+          "contact": [
+            [
+              1,
+              2
+            ],
+            [
+              1,
+              3
+            ],
+            [
+              1,
+              4
+            ],
+            [
+              1,
+              5
+            ]
+          ]
+        }
+      },
+      {
+        "id": "grupal-sem-limites-026",
+        "text": "Corrente de oral com 6: {p1} chupa {p2}, {p2} chupa {p3}, {p3} chupa {p4}, {p4} chupa {p5}, {p5} chupa {p6} e {p6} usa a mão em {p1}; 15 segundos por trecho.",
+        "requires": {
+          "minPlayers": 6,
+          "contact": "ring"
+        }
+      },
+      {
+        "id": "grupal-sem-limites-027",
+        "text": "{p1} com {p4}, {p2} com {p5} e {p3} com {p6} fodem ao mesmo tempo; todos assistem e, a cada 30 segundos, quem quiser troca de trio.",
+        "requires": {
+          "minPlayers": 6,
+          "contact": [
+            [
+              1,
+              4
+            ],
+            [
+              2,
+              5
+            ],
+            [
+              3,
+              6
+            ]
+          ]
+        }
+      },
+      {
+        "id": "grupal-sem-limites-028",
+        "text": "Roda de oral duplo: {p1} recebe de {p2} e {p3}, depois troca com {p4}, {p5} e {p6}; cada pessoa tem 20 segundos como centro.",
+        "requires": {
+          "minPlayers": 6,
+          "contact": "spread2"
+        }
+      },
+      {
+        "id": "grupal-sem-limites-029",
+        "text": "{p1} comanda uma gangue leve com {p2}, {p3}, {p4} e {p5} usando mãos, boca e brinquedos em {p1} por 30 segundos, enquanto {p6} assiste e elogia.",
+        "requires": {
+          "minPlayers": 6,
+          "contact": {
+            "star": 1,
+            "members": [
+              2,
+              3,
+              4,
+              5
+            ]
+          }
+        }
+      },
+      {
+        "id": "grupal-sem-limites-030",
+        "text": "{p1} e {p2} são amarrados ou vendados, e {p3}, {p4}, {p5} e {p6} se revezam em beijos e carinhos por 20 segundos cada.",
+        "requires": {
+          "minPlayers": 6,
+          "contact": [
+            [
+              1,
+              3
+            ],
+            [
+              1,
+              4
+            ],
+            [
+              1,
+              5
+            ],
+            [
+              1,
+              6
+            ],
+            [
+              2,
+              3
+            ],
+            [
+              2,
+              4
+            ],
+            [
+              2,
+              5
+            ],
+            [
+              2,
+              6
+            ]
+          ]
+        }
+      },
+      {
+        "id": "grupal-sem-limites-031",
+        "text": "Sete pessoas em corrente: {p1} chupa {p2}, {p2} deda {p3}, {p3} chupa {p4}, {p4} beija {p5}, {p5} chupa {p6} e {p6} deda {p7}; {p7} comanda o ritmo e todos giram depois.",
+        "requires": {
+          "minPlayers": 7,
+          "contact": [
+            [
+              1,
+              2
+            ],
+            [
+              2,
+              3
+            ],
+            [
+              3,
+              4
+            ],
+            [
+              4,
+              5
+            ],
+            [
+              5,
+              6
+            ],
+            [
+              6,
+              7
+            ]
+          ]
+        }
+      },
+      {
+        "id": "grupal-sem-limites-032",
+        "text": "{p1} e {p2} transam no centro enquanto {p3}, {p4}, {p5}, {p6} e {p7} formam uma roda de masturbação e beijos.",
+        "requires": {
+          "minPlayers": 7,
+          "contact": [
+            [
+              1,
+              2
+            ],
+            [
+              3,
+              4
+            ],
+            [
+              4,
+              5
+            ],
+            [
+              5,
+              6
+            ],
+            [
+              6,
+              7
+            ],
+            [
+              3,
+              7
+            ]
+          ]
+        }
+      },
+      {
+        "id": "grupal-sem-limites-033",
+        "text": "{p1} escolhe quem chupa, {p2} escolhe quem deda, e {p3}, {p4}, {p5}, {p6} e {p7} se distribuem em beijos e carinhos; depois todos trocam de papel.",
+        "requires": {
+          "minPlayers": 7,
+          "contact": "spread"
+        }
+      },
+      {
+        "id": "grupal-sem-limites-034",
+        "text": "{p1} fica no centro e {p2}, {p3}, {p4}, {p5}, {p6} e {p7} se revezam para chupar, beijar e provocar {p1}; cada pessoa passa uma vez.",
+        "requires": {
+          "minPlayers": 7,
+          "contact": {
+            "star": 1
+          }
+        }
+      },
+      {
+        "id": "grupal-sem-limites-035",
+        "text": "Corrente de oral com 8: {p1} chupa {p2}, {p2} chupa {p3}, {p3} chupa {p4}, {p4} chupa {p5}, {p5} chupa {p6}, {p6} chupa {p7}, {p7} chupa {p8} e {p8} usa a mão em {p1}; 10 segundos por trecho.",
+        "requires": {
+          "minPlayers": 8,
+          "contact": "ring"
+        }
+      },
+      {
+        "id": "grupal-sem-limites-036",
+        "text": "{todos} formam quatro duplas que transam ao mesmo tempo; a cada 30 segundos as duplas trocam ou se revezam no centro para os outros olharem.",
+        "requires": {
+          "minPlayers": 8,
+          "contact": "spread"
+        }
+      },
+      {
+        "id": "grupal-sem-limites-037",
+        "text": "Roda de fetiche: {p1} escolhe um fetiche para {p2} e {p3} cumprirem, {p4} escolhe para {p5}, {p6} escolhe para {p7} e {p8} só observa; quem não quiser passa a vez.",
+        "requires": {
+          "minPlayers": 8,
+          "contact": [
+            [
+              2,
+              3
+            ],
+            [
+              4,
+              5
+            ],
+            [
+              6,
+              7
+            ]
+          ]
+        }
+      },
+      {
+        "id": "grupal-sem-limites-038",
+        "text": "{todos} se revezam em uma fila de oral duplo: a pessoa da frente recebe de duas bocas por 20 segundos e depois vai para o fim da fila.",
+        "requires": {
+          "minPlayers": 8,
+          "contact": "spread2"
+        }
+      },
+      {
+        "id": "grupal-sem-limites-039",
+        "text": "Corrente de oral com 9: {p1} chupa {p2}, {p2} chupa {p3}, {p3} chupa {p4}, {p4} chupa {p5}, {p5} chupa {p6}, {p6} chupa {p7}, {p7} chupa {p8}, {p8} chupa {p9} e {p9} usa a mão em {p1}; todos giram após 20 segundos.",
+        "requires": {
+          "minPlayers": 9,
+          "contact": "ring"
+        }
+      },
+      {
+        "id": "grupal-sem-limites-040",
+        "text": "{todos} fazem uma roda de masturbação e beijos: cada pessoa masturba quem está à direita e beija quem está à esquerda por 30 segundos; depois todos giram uma posição.",
+        "requires": {
+          "minPlayers": 9,
+          "contact": "ring"
+        }
+      },
+      {
+        "id": "grupal-sem-limites-041",
+        "text": "Nove pessoas em círculo, {p1} no centro: quem {p1} apontar usa mãos e boca em {p1} por 20 segundos, e o resto bate palmas e espera a vez.",
+        "requires": {
+          "minPlayers": 9,
+          "contact": {
+            "center": 1,
+            "minPartners": 1,
+            "teamScope": true
+          }
+        }
+      },
+      {
+        "id": "grupal-sem-limites-042",
+        "text": "{p1} e {p2} transam no centro enquanto as outras sete pessoas se revezam em oral, beijos e dedos nos dois; a cada 30 segundos {p1} escolhe quem troca.",
+        "requires": {
+          "minPlayers": 9,
+          "contact": {
+            "hubs": [
+              1,
+              2
+            ],
+            "teamScope": true
+          }
+        }
+      },
+      {
+        "id": "grupal-sem-limites-043",
+        "text": "Corrente de oral com 10: {todos} em fila circular, cada pessoa chupa quem está à frente por 15 segundos e depois todos giram uma posição; quem não quiser entra só beijando.",
+        "requires": {
+          "minPlayers": 10,
+          "contact": "ring"
+        }
+      },
+      {
+        "id": "grupal-sem-limites-044",
+        "text": "Orgia em duas rodas: {todos} se dividem em duas rodas de oral e masturbação, cada uma com cinco pessoas; a cada 30 segundos as rodas trocam de formação.",
+        "requires": {
+          "minPlayers": 10,
+          "contact": "spread2"
+        }
+      },
+      {
+        "id": "grupal-sem-limites-045",
+        "text": "Festa sem limites: {p1} escolhe três pessoas para se exibirem no centro enquanto as outras seis assistem e se tocam; depois os papéis trocam.",
+        "requires": {
+          "minPlayers": 10,
+          "contact": []
+        }
+      },
+      {
+        "id": "grupal-sem-limites-046",
+        "text": "{p1} e {p2} comandam uma fila com {todos}: cada pessoa recebe um oral triplo de três bocas por 20 segundos e, ao sair, escolhe a próxima pessoa.",
+        "requires": {
+          "minPlayers": 10,
+          "contact": {
+            "eachNeeds": 3
+          }
+        }
+      },
+      {
+        "id": "grupal-sem-limites-047",
+        "text": "Roda de gozada: {todos} se masturbam em círculo até alguém avisar que vai gozar; quem quiser pode receber na pele ou só assistir, e o próximo continua.",
+        "requires": {
+          "minPlayers": 10,
+          "contact": []
+        }
+      },
+      {
+        "id": "grupal-sem-limites-048",
+        "text": "Gangue completa: {p1} fica no centro e {todos} se revezam usando mãos, boca, brinquedos e penetração.",
+        "requires": {
+          "minPlayers": 10,
+          "contact": {
+            "star": 1
+          }
+        }
+      },
+      {
+        "id": "grupal-sem-limites-049",
+        "text": "Fetiche de exibição: {p1} e {p2} transam com a porta encostada enquanto {p3}, {p4} e {p5} assistem escondidos até serem convidados a entrar.",
+        "requires": {
+          "minPlayers": 5,
+          "contact": [
+            [
+              1,
+              2
+            ]
+          ]
+        }
+      },
+      {
+        "id": "grupal-sem-limites-050",
+        "text": "Cuckold coletivo: {p1} assiste {p2} transar com {p3} e {p4} enquanto {p5} e {p6} beijam {p1} e elogiam a cena.",
+        "requires": {
+          "minPlayers": 6,
+          "contact": [
+            [
+              2,
+              3
+            ],
+            [
+              2,
+              4
+            ],
+            [
+              1,
+              5
+            ],
+            [
+              1,
+              6
+            ]
+          ]
+        }
+      },
+      {
+        "id": "grupal-sem-limites-051",
+        "text": "Cuckqueen: {p1} comanda {p2} para chupar {p3} enquanto {p4} e {p5} beijam {p1} e {p6} e {p7} assistem e aplaudem.",
+        "requires": {
+          "minPlayers": 7,
+          "contact": [
+            [
+              2,
+              3
+            ],
+            [
+              1,
+              4
+            ],
+            [
+              1,
+              5
+            ]
+          ]
+        }
+      },
+      {
+        "id": "grupal-sem-limites-052",
+        "text": "Podolatria: {p1} beija os pés de {p2} por 30 segundos enquanto {p3}, {p4} e {p5} elogiam ou dão ordens leves.",
+        "requires": {
+          "minPlayers": 5,
+          "contact": [
+            [
+              1,
+              2
+            ]
+          ]
+        }
+      },
+      {
+        "id": "grupal-sem-limites-053",
+        "text": "Chuva dourada opcional no banho: {p1} e {p2} topam só se ambos quiserem, enquanto os outros quatro assistem de longe e podem sair; quem não topar troca por banho de espuma.",
+        "requires": {
+          "minPlayers": 6,
+          "contact": [
+            [
+              1,
+              2
+            ]
+          ]
+        }
+      },
+      {
+        "id": "grupal-sem-limites-054",
+        "text": "{p1} fica de joelhos e {p2}, {p3}, {p4} e {p5} devem elogiar e provocar {p1} em voz alta por 1 minuto, sem tocar.",
+        "requires": {
+          "minPlayers": 5,
+          "contact": {
+            "star": 1
+          }
+        }
+      },
+      {
+        "id": "grupal-sem-limites-055",
+        "text": "{p1} transa com {p3} e {p2} transa com {p4} enquanto {p5} e {p6} fazem o mesmo ao lado; depois todos trocam de par se quiserem.",
+        "requires": {
+          "minPlayers": 6,
+          "contact": [
+            [
+              1,
+              3
+            ],
+            [
+              2,
+              4
+            ],
+            [
+              5,
+              6
+            ]
+          ]
+        }
+      },
+      {
+        "id": "grupal-sem-limites-056",
+        "text": "{p1} chupa {p2}, {p2} chupa {p3} e {p3} chupa {p4} enquanto {p5}, {p6} e {p7} se revezam como plateia ativa; a cada 20 segundos todos mudam.",
+        "requires": {
+          "minPlayers": 7,
+          "contact": [
+            [
+              1,
+              2
+            ],
+            [
+              2,
+              3
+            ],
+            [
+              3,
+              4
+            ]
+          ]
+        }
+      },
+      {
+        "id": "grupal-sem-limites-057",
+        "text": "Fila indiana: {todos} em fila, cada pessoa usa as mãos na pessoa da frente enquanto é estimulada por quem está atrás; 30 segundos e todos giram.",
+        "requires": {
+          "minPlayers": 8,
+          "contact": "ring"
+        }
+      },
+      {
+        "id": "grupal-sem-limites-058",
+        "text": "Fila indiana dupla: {todos} formam duas filas de oral e passam 20 segundos em cada posição; quem quiser senta no colo de alguém e só assiste.",
+        "requires": {
+          "minPlayers": 9,
+          "contact": "spread"
+        }
+      },
+      {
+        "id": "grupal-sem-limites-059",
+        "text": "Noite de gangue: {p1} escolhe três pessoas por rodada para usar a boca e as mãos em {p1} enquanto as outras seis se beijam em volta; a cada 30 segundos troca.",
+        "requires": {
+          "minPlayers": 10,
+          "contact": {
+            "center": 1,
+            "minPartners": 3,
+            "restSpread": true,
+            "teamScope": true
+          }
+        }
+      },
+      {
+        "id": "grupal-sem-limites-060",
+        "text": "Encerramento sem limites: {todos} se reúnem em roda, cada pessoa diz um fetiche que quer realizar na próxima rodada; o grupo escolhe por votação o mais votado.",
+        "requires": {
+          "minPlayers": 10,
+          "contact": []
+        }
+      }
+    ],
+    "consent": true,
+    "minPlayers": 2
+  }
+];

@@ -1,0 +1,4 @@
+id: cavaleiros-009
+text: "{p1} faz uma pose de espadachim e protege {p2} de um ataque invisível."
+minPlayers: 2
+contact: []

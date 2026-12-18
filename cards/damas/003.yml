@@ -1,0 +1,4 @@
+id: damas-003
+text: "{p1} faz um sorriso sedutor por 5 segundos para {p2}."
+minPlayers: 2
+contact: []

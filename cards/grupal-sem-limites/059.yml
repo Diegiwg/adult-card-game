@@ -1,0 +1,4 @@
+id: grupal-sem-limites-059
+text: "Noite de gangue: {p1} escolhe três pessoas por rodada para usar a boca e as mãos em {p1} enquanto as outras seis se beijam em volta; a cada 30 segundos troca."
+minPlayers: 10
+contact: {"center":1,"minPartners":3,"restSpread":true,"teamScope":true}

@@ -1,0 +1,4 @@
+id: damas-020
+text: "{p1} segura o rosto de {p2} com as duas mãos e sorri."
+minPlayers: 2
+contact: [[1,2]]

@@ -1,0 +1,4 @@
+id: grupal-sem-limites-009
+text: "Desafio da torneira: {p1} deda {p2} até {p2} pedir para parar, enquanto {p3} beija o pescoço de {p2} e provoca."
+minPlayers: 3
+contact: [[1,2],[2,3]]

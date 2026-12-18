@@ -1,0 +1,4 @@
+id: explicitos-045
+text: "{p1} fode {p2} por 30 segundos com os olhos vendados; {p2} tenta adivinhar quando {p1} vai parar e pode pedir para continuar."
+minPlayers: 2
+contact: [[1,2]]

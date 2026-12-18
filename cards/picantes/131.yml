@@ -1,0 +1,4 @@
+id: picantes-131
+text: "[4 jogadores] {p1} e {p2} dançam 20 segundos com a testa encostada, se os dois toparem, enquanto {p3} e {p4} sussurram a trilha sonora."
+minPlayers: 4
+contact: [[1,2]]

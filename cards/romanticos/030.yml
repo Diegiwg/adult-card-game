@@ -1,0 +1,4 @@
+id: romanticos-030
+text: "{p1} encosta a mão na mão de {p2} e não solta por 30 segundos."
+minPlayers: 2
+contact: [[1,2]]

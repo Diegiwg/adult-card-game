@@ -1,0 +1,4 @@
+id: cavaleiros-023
+text: "{p1} faz uma dança de salão improvisada com {p2}."
+minPlayers: 2
+contact: [[1,2]]

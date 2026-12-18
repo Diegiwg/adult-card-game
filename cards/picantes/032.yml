@@ -1,0 +1,4 @@
+id: picantes-032
+text: "{p1} e {p2} dançam uma música lenta por 30 segundos enquanto {p3} escolhe a música e aplaude."
+minPlayers: 3
+contact: [[1,2]]

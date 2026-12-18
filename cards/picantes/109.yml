@@ -1,0 +1,4 @@
+id: picantes-109
+text: "{p1} dá um selinho de 5 segundos em {p2} se os dois concordarem com um aceno; se não houver aceno, os dois fazem uma reverência e seguem."
+minPlayers: 2
+contact: [[1,2]]

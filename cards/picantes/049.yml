@@ -1,0 +1,4 @@
+id: picantes-049
+text: "{p2} escolhe entre {p1}, {p3} e {p4} quem recebe um abraço de 10 segundos; quem não quiser pode trocar por um cumprimento efusivo."
+minPlayers: 4
+contact: [{"anyOf":[[2,1],[2,3],[2,4]]}]

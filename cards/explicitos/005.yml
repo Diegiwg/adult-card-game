@@ -1,0 +1,4 @@
+id: explicitos-005
+text: "{p1} chupa {p2} enquanto {p2} está de pé {p2:encostado} na parede; {p2} pode segurar os ombros de {p1} para manter o equilíbrio."
+minPlayers: 2
+contact: [[1,2]]

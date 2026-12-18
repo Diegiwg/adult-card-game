@@ -1,0 +1,4 @@
+id: picantes-080
+text: "[2 jogadores] {p2} escolhe um elogio para {p1} e entrega com um toque consentido — mão, ombro ou rosto, a critério de {p1}. Se {p1} preferir, o elogio fica só nas palavras."
+minPlayers: 2
+contact: [[1,2]]

@@ -1,0 +1,168 @@
+import { afterAll, beforeAll, describe, expect, test } from 'bun:test';
+import { Window } from 'happy-dom';
+import { readFileSync } from 'node:fs';
+import compatibility from '../js/compatibility.js';
+
+const { evaluateRule, cardInfo } = compatibility as any;
+
+function tick(ms = 0) {
+  return new Promise(resolve => setTimeout(resolve, ms));
+}
+
+let window: any;
+let document: any;
+
+function getPlayers() {
+  return JSON.parse(window.localStorage.getItem('cardgame_players') || '[]');
+}
+
+function getState() {
+  return JSON.parse(window.localStorage.getItem('cardgame_gamestate') || '{}');
+}
+
+describe('integração: app estático com happy-dom', () => {
+  beforeAll(() => {
+    window = new Window({ url: 'http://localhost/' });
+    document = window.document;
+    const html = readFileSync('index.html', 'utf8').replace(/<script[\s\S]*?<\/script>/g, '');
+    document.write(html);
+    const scripts = [
+      'js/storage.js',
+      'js/compatibility.js',
+      'data/challenges.generated.js',
+      'js/modal.js',
+      'js/app.js'
+    ].map(f => readFileSync(f, 'utf8')).join('\n');
+    window.eval(scripts);
+    document.dispatchEvent(new window.Event('DOMContentLoaded'));
+  });
+
+  afterAll(async () => {
+    await window.happyDOM.close();
+  });
+
+  test('cadastro, gênero e orientação alimentam o motor de compatibilidade', async () => {
+    expect(await window.addPlayer('João', 'homem', 'hetero')).toBe(true);
+    expect(await window.addPlayer('Pedro', 'homem', 'hetero')).toBe(true);
+    expect(document.getElementById('player-count-display').textContent).toBe('2/10 jogadores');
+
+    const picantesIndex = 5;
+    const twoMenEligible = window.getEligibleCards(picantesIndex).map((e: any) => e.index);
+    // carta 1 (índice 1): sussurra no ouvido de p2 (contato p1-p2) — deve estar bloqueada entre dois homens hétero
+    expect(twoMenEligible).not.toContain(1);
+    // carta 2 (índice 2): ação solo de p1 — deve continuar liberada
+    expect(twoMenEligible).toContain(2);
+
+    expect(await window.addPlayer('Maria', 'mulher', 'hetero')).toBe(true);
+    expect(await window.addPlayer('Ana', 'mulher', 'hetero')).toBe(true);
+    expect(document.getElementById('player-count-display').textContent).toBe('4/10 jogadores');
+
+    const mixedEligible = window.getEligibleCards(picantesIndex).map((e: any) => e.index);
+    expect(mixedEligible).toContain(1);
+  });
+
+  test('modal próprio substitui confirm/alert e inicia jogo adulto sem erros', async () => {
+    window.showScreen('categories');
+    const start = window.startGameCategories([5]);
+    await tick();
+    const modal = document.getElementById('modal-root');
+    expect(modal.classList.contains('hidden')).toBe(false);
+    expect(document.getElementById('modal-title').textContent).toBe('Desafios 18+');
+    expect(document.getElementById('modal-confirm').textContent).toBe('Tô de boa, bora!');
+
+    // Cancelar não inicia o jogo
+    document.getElementById('modal-cancel').click();
+    await start;
+    expect(document.querySelector('.screen.active').id).toBe('screen-categories');
+
+    const start2 = window.startGameCategories([5]);
+    await tick();
+    document.getElementById('modal-confirm').click();
+    await start2;
+    await tick();
+    expect(document.querySelector('.screen.active').id).toBe('screen-game');
+    expect(modal.classList.contains('hidden')).toBe(true);
+
+    const deck = getState().deck;
+    expect(deck.length).toBeGreaterThan(5);
+
+    const storedPlayers = getPlayers();
+    const byName = new Map(storedPlayers.map((p: any) => [p.name, p]));
+    const firstCards = deck.filter((c: any) => c.category === 5).slice(0, 30);
+    const distinctPairs = new Set<string>();
+    for (const entry of firstCards) {
+      if (entry.participants.length === 2) {
+        distinctPairs.add([...entry.participants].sort().join('|'));
+      }
+      const raw = window.challenges[entry.category].cards[entry.index];
+      const participants = entry.participants.map((n: string) => byName.get(n));
+      const info = cardInfo(raw);
+      expect(evaluateRule(info.contact, participants, storedPlayers, info)).toBe(true);
+    }
+    // PRNG corrigido: cartas de 2 pessoas não ficam presas sempre ao mesmo par
+    expect(distinctPairs.size).toBeGreaterThan(1);
+  });
+
+  test('placar soma +1 ao fazer, -1 ao passar e zera sequência; fim de jogo tem resumo', async () => {
+    const deck = getState().deck;
+    // garante que a primeira carta está revelada e os botões visíveis
+    await tick(600);
+    expect(document.getElementById('score-display').textContent).toBe('⭐ 0 pts');
+
+    document.getElementById('btn-next-card').click(); // +1
+    await tick();
+    expect(getState().score).toBe(1);
+    expect(getState().streak).toBe(1);
+    expect(document.getElementById('score-display').textContent).toBe('⭐ 1 pt');
+    expect(document.getElementById('streak-display').textContent).toBe('🔥 1 seq');
+
+    await tick(600);
+    document.getElementById('btn-skip-card').click(); // -1 e zera sequência
+    await tick();
+    expect(getState().score).toBe(0);
+    expect(getState().skipped).toBe(1);
+    expect(getState().streak).toBe(0);
+    expect(document.getElementById('score-display').textContent).toBe('⭐ 0 pts');
+
+    // avança até o fim do baralho (revela manualmente para não esperar timers)
+    for (let i = 0; i < deck.length + 10; i++) {
+      if (document.querySelector('.screen.active')?.id === 'screen-result') break;
+      const cards = document.querySelectorAll('.card');
+      if (cards.length) cards[cards.length - 1].click();
+      await tick(0);
+      if (document.querySelector('.screen.active')?.id === 'screen-result') break;
+      const next = document.getElementById('btn-next-card');
+      const skip = document.getElementById('btn-skip-card');
+      if (!next.classList.contains('hidden')) next.click();
+      else if (!skip.classList.contains('hidden')) skip.click();
+      await tick(0);
+    }
+    await tick(20);
+    expect(document.querySelector('.screen.active').id).toBe('screen-result');
+    expect(document.getElementById('result-score').textContent).toMatch(/^Placar final: -?\d+ pontos?$/);
+    expect(document.getElementById('result-breakdown').textContent).toMatch(/feitas? · \d+ passadas? · melhor sequência: \d+/);
+    expect(document.getElementById('result-rank').textContent.length).toBeGreaterThan(0);
+  });
+
+  test('carta tem tema da categoria e substituição anatômica respeita gênero cadastrado', () => {
+    const deck = getState().deck;
+    const sample = deck.find((c: any) => c.category === 5);
+    const cardEl = window.createCardElement(sample, 1);
+    expect(cardEl.className).toContain('card-theme-spicy');
+
+    const maria = getPlayers().find((p: any) => p.name === 'Maria');
+    const beto = { name: 'Beto', gender: 'homem', orientation: 'hetero' };
+    const textPT = window.substituteChallenge(
+      '{p1} deve usar a língua e os dedos em {p2}: {p2:lingua_dedos}.',
+      [maria, beto],
+      ['Maria', 'Beto']
+    );
+    expect(textPT).toContain('língua no pau e dedos no cu de Beto');
+    const textFF = window.substituteChallenge(
+      '{p1} deve usar a língua e os dedos em {p2}: {p2:lingua_dedos}.',
+      [maria, { name: 'Ana', gender: 'mulher', orientation: 'hetero' }],
+      ['Maria', 'Ana']
+    );
+    expect(textFF).toContain('língua na buceta e dedos no cu ou na buceta de Ana');
+  });
+});

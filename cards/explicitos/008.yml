@@ -1,0 +1,4 @@
+id: explicitos-008
+text: "{p1} chupa {p2} por 1 minuto com {p2} {p2:sentado} na cadeira; {p2} pode mandar {p1} parar e trocar de posição quando quiser."
+minPlayers: 2
+contact: [[1,2]]

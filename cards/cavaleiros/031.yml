@@ -1,0 +1,4 @@
+id: cavaleiros-031
+text: "{p1} dá um abraço de 45 segundos em {p2}, sem soltar."
+minPlayers: 2
+contact: [[1,2]]

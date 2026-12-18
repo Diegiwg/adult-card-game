@@ -1,0 +1,4 @@
+id: picantes-025
+text: "{p1} e {p2} fecham os olhos por 10 segundos e dizem ao mesmo tempo o que mais gostam um no outro; se bater, tem beijo de comemoração."
+minPlayers: 2
+contact: [[1,2]]

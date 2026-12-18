@@ -1,0 +1,4 @@
+id: romanticos-006
+text: "{p1} faz um beijo de 30 segundos na mão de {p2}."
+minPlayers: 2
+contact: [[1,2]]

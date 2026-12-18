@@ -1,0 +1,4 @@
+id: picantes-010
+text: "{p1}, escolha uma peça de roupa de {p2}, vista por cima da sua e desfile 10 segundos como se fosse passarela."
+minPlayers: 2
+contact: [[1,2]]

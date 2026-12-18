@@ -1,0 +1,4 @@
+id: picantes-034
+text: "{p3} faz uma massagem de 20 segundos nas mãos de {p1}, enquanto {p2} cronometra e interrompe se {p1} pedir."
+minPlayers: 3
+contact: [[1,3]]

@@ -1,0 +1,4 @@
+id: grupal-sem-limites-042
+text: "{p1} e {p2} transam no centro enquanto as outras sete pessoas se revezam em oral, beijos e dedos nos dois; a cada 30 segundos {p1} escolhe quem troca."
+minPlayers: 9
+contact: {"hubs":[1,2],"teamScope":true}

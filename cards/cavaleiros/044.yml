@@ -1,0 +1,4 @@
+id: cavaleiros-044
+text: "{p1} segura o ombro de {p2} e olha nos olhos por 15 segundos."
+minPlayers: 2
+contact: [[1,2]]

@@ -1,0 +1,4 @@
+id: aventureiros-020
+text: "{p1} faz uma pose de estátua e só pode sair quando {p2} rir."
+minPlayers: 2
+contact: []

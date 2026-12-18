@@ -1,0 +1,4 @@
+id: explicitos-027
+text: "{p1} faz uma dedada em {p2} enquanto {p3} beija {p2} e segura as mãos de {p2}; {p2} decide quem continua quando alguém cansar."
+minPlayers: 3
+contact: [[1,2],[2,3]]

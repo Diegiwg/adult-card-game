@@ -1,0 +1,4 @@
+id: picantes-098
+text: "{p1} dá um beijo de 10 segundos em {p2} onde {p2} autorizar com um gesto — bochecha, mão, pescoço ou lábios — e {p2} pode dizer 'outra vez'."
+minPlayers: 2
+contact: [[1,2]]

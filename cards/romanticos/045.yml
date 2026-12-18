@@ -1,0 +1,4 @@
+id: romanticos-045
+text: "{p1} faz carinho nos cabelos de {p2} por 15 segundos."
+minPlayers: 2
+contact: [[1,2]]

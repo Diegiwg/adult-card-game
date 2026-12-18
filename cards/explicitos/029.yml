@@ -1,0 +1,4 @@
+id: explicitos-029
+text: "{p1} usa um vibrador ou similar em {p2} por 1 minuto; {p2} controla a intensidade e pode desligar quando quiser."
+minPlayers: 2
+contact: [[1,2]]

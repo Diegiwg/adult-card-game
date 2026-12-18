@@ -1,0 +1,4 @@
+id: picantes-022
+text: "{p1} escolhe uma peça de roupa de {p2} para vestir até a próxima rodada, e {p2} escolhe uma de {p1} em troca."
+minPlayers: 2
+contact: [[1,2]]

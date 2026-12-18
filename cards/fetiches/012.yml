@@ -1,0 +1,4 @@
+id: fetiches-012
+text: "{p1} escolhe entre beijar {p2} ou {p3}; quem não for escolhido narra a cena em detalhes e escolhe a duração do beijo."
+minPlayers: 3
+contact: [{"anyOf":[[1,2],[1,3]]}]

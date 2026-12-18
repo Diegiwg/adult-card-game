@@ -1,0 +1,4 @@
+id: picantes-020
+text: "{p1} e {p2} dançam 20 segundos sem música com a testa encostada, e {p2} decide quando parar."
+minPlayers: 2
+contact: [[1,2]]

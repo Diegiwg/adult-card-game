@@ -1,0 +1,4 @@
+id: damas-015
+text: "{p1} dança lentamente com {p2} como se fosse a última música."
+minPlayers: 2
+contact: [[1,2]]

@@ -1,0 +1,4 @@
+id: fetiches-049
+text: "{p1} escolhe entre {p2} e {p3} quem beija {p1} por 15 segundos."
+minPlayers: 3
+contact: [{"anyOf":[[1,2],[1,3]]}]

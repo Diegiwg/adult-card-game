@@ -1,0 +1,4 @@
+id: romanticos-002
+text: "{p1} abraça {p2} com carinho por 60 segundos."
+minPlayers: 2
+contact: [[1,2]]

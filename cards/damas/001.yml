@@ -1,0 +1,4 @@
+id: damas-001
+text: "{p1} coloca um lenço imaginário no pescoço de {p2}."
+minPlayers: 2
+contact: []

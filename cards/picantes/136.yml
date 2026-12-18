@@ -1,0 +1,4 @@
+id: picantes-136
+text: "[4 jogadores] {p1} faz uma pergunta ousada para {p2}; {p2} passa a pergunta para {p3}; {p3} passa para {p4}; quem quiser pode simplesmente dizer 'passo'."
+minPlayers: 4
+contact: []

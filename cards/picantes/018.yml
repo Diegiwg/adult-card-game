@@ -1,0 +1,4 @@
+id: picantes-018
+text: "{p1} coloca uma gota de chocolate no lábio de {p2} e a beija para tirar; {p2} pode pedir uma segunda gota."
+minPlayers: 2
+contact: [[1,2]]

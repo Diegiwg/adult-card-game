@@ -1,0 +1,4 @@
+id: picantes-102
+text: "{p1} faz uma massagem de 45 segundos nos ombros de {p2}, enquanto {p2} fecha os olhos e dá nota de 0 a 10 para o relaxamento."
+minPlayers: 2
+contact: [[1,2]]

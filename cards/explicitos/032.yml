@@ -1,0 +1,4 @@
+id: explicitos-032
+text: "{p1} senta {p2:senta_em} por 30 segundos e quica devagar, olhando nos olhos de {p2}; {p2} pode ditar o ritmo."
+minPlayers: 2
+contact: [[1,2]]

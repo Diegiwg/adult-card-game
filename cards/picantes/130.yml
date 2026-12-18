@@ -1,0 +1,4 @@
+id: picantes-130
+text: "{p1} escolhe entre {p2} e {p3} quem recebe um beijo na mão; quem for escolhido pode aceitar ou trocar por um aperto de mão, e o outro faz uma salva de palmas dramática."
+minPlayers: 3
+contact: [{"anyOf":[[1,2],[1,3]]}]
