@@ -1,17 +1,23 @@
 // ===== PWA: service worker + instalação no celular =====
 (function () {
   const installBtn = document.getElementById('btn-install-pwa');
+  const installFooter = document.getElementById('pwa-install-footer');
   let deferredPrompt = null;
+
+  function setInstallVisible(visible) {
+    if (installBtn) installBtn.classList.toggle('hidden', !visible);
+    if (installFooter) installFooter.classList.toggle('hidden', !visible);
+  }
 
   window.addEventListener('beforeinstallprompt', event => {
     event.preventDefault();
     deferredPrompt = event;
-    if (installBtn) installBtn.classList.remove('hidden');
+    setInstallVisible(true);
   });
 
   window.addEventListener('appinstalled', () => {
     deferredPrompt = null;
-    if (installBtn) installBtn.classList.add('hidden');
+    setInstallVisible(false);
   });
 
   if (installBtn) {
@@ -24,7 +30,7 @@
         // ignore
       }
       deferredPrompt = null;
-      installBtn.classList.add('hidden');
+      setInstallVisible(false);
     });
   }
 

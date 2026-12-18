@@ -85,10 +85,6 @@ body {
 }
 .nav-btn:active { transform: translate(3px, 3px); box-shadow: none; }
 .nav-btn-exit { padding: 6px 10px; font-size: 12px; min-height: 40px; }
-.nav-btn-install { background: var(--px-success); }
-@media (display-mode: standalone) {
-  .nav-btn-install { display: none !important; }
-}
 
 /* ===== TELAS ===== */
 .screen { display: none; padding: 24px 16px 40px; }
@@ -247,6 +243,25 @@ select:focus-visible {
 }
 .register-hint.is-warning { background: var(--px-primary); }
 .register-hint.is-ready { background: var(--px-success); }
+
+.register-footer {
+  margin-top: 24px;
+  padding-top: 18px;
+  border-top: 2px dashed var(--px-line);
+  text-align: center;
+}
+.register-footer .btn-wide { margin-top: 0; }
+.btn-install { background: var(--px-success); }
+.btn-install:hover { background: var(--px-secondary); }
+.register-footer-hint {
+  margin-top: 10px;
+  font-size: 12px;
+  line-height: 1.4;
+  color: var(--px-ink-soft);
+}
+@media (display-mode: standalone) {
+  .register-footer { display: none !important; }
+}
 
 /* ===== LISTA DE JOGADORES ===== */
 .list-header {

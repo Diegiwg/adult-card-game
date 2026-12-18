@@ -4,19 +4,19 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <meta name="theme-color" content="#FFF7F2" />
-  <meta name="app-version" content="93cabd91f871" />
+  <meta name="app-version" content="af61cf7c7198" />
   <meta name="mobile-web-app-capable" content="yes" />
   <meta name="apple-mobile-web-app-capable" content="yes" />
   <meta name="apple-mobile-web-app-status-bar-style" content="default" />
   <meta name="apple-mobile-web-app-title" content="Desafios" />
   <title>Desafios &amp; Perguntas</title>
-  <link rel="manifest" href="manifest.webmanifest?v=93cabd91f871" />
-  <link rel="apple-touch-icon" href="icons/apple-touch-icon.png?v=93cabd91f871" />
-  <link rel="icon" type="image/svg+xml" href="favicon.svg?v=93cabd91f871" />
+  <link rel="manifest" href="manifest.webmanifest?v=af61cf7c7198" />
+  <link rel="apple-touch-icon" href="icons/apple-touch-icon.png?v=af61cf7c7198" />
+  <link rel="icon" type="image/svg+xml" href="favicon.svg?v=af61cf7c7198" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:wght@400;700&family=Press+Start+2P&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="css/style.css?v=93cabd91f871" />
+  <link rel="stylesheet" href="css/style.css?v=af61cf7c7198" />
 </head>
 <body>
   <div class="scanlines" aria-hidden="true"></div>
@@ -24,7 +24,6 @@
   <header class="top-bar">
     <button id="btn-nav-jogadores" class="nav-btn" type="button">👥 Jogadores</button>
     <span id="player-count-display" class="player-count">0 jogadores</span>
-    <button id="btn-install-pwa" class="nav-btn nav-btn-install hidden" type="button">📲 Instalar app</button>
     <button id="btn-reset-game" class="nav-btn nav-btn-exit hidden" type="button" title="Sair sem drama">↺ Sair</button>
   </header>
 
@@ -74,6 +73,11 @@
 
         <button id="btn-go-categories" class="btn btn-primary btn-wide" type="button" disabled aria-describedby="register-hint" title="Cadastre pelo menos 2 jogadores para liberar as categorias">👉 Escolher categorias</button>
         <p id="register-hint" class="register-hint is-warning" role="status" aria-live="polite">Cadastre pelo menos 2 jogadores para liberar as categorias.</p>
+
+        <footer id="pwa-install-footer" class="register-footer hidden">
+          <button id="btn-install-pwa" class="btn btn-install btn-wide" type="button">📲 Instalar app</button>
+          <p class="register-footer-hint">Instale para jogar em tela cheia e offline no celular.</p>
+        </footer>
       </div>
     </section>
 
@@ -172,11 +176,11 @@
     </div>
   </div>
 
-  <script src="js/storage.js?v=93cabd91f871"></script>
-  <script src="js/compatibility.js?v=93cabd91f871"></script>
-  <script src="data/challenges.generated.js?v=93cabd91f871"></script>
-  <script src="js/modal.js?v=93cabd91f871"></script>
-  <script src="js/app.js?v=93cabd91f871"></script>
-  <script src="js/pwa.js?v=93cabd91f871"></script>
+  <script src="js/storage.js?v=af61cf7c7198"></script>
+  <script src="js/compatibility.js?v=af61cf7c7198"></script>
+  <script src="data/challenges.generated.js?v=af61cf7c7198"></script>
+  <script src="js/modal.js?v=af61cf7c7198"></script>
+  <script src="js/app.js?v=af61cf7c7198"></script>
+  <script src="js/pwa.js?v=af61cf7c7198"></script>
 </body>
 </html>

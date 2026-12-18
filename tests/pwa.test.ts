@@ -43,6 +43,11 @@ describe('PWA instalável no celular', () => {
     expect(html).toContain('mobile-web-app-capable');
     expect(html).toContain('name="theme-color"');
     expect(html).toContain('id="btn-install-pwa"');
+    expect(html).toContain('id="pwa-install-footer"');
+    // botão de instalação fica no rodapé da tela inicial, não na barra superior
+    expect(html.indexOf('id="btn-install-pwa"')).toBeGreaterThan(html.indexOf('id="screen-register"'));
+    expect(html.indexOf('id="btn-install-pwa"')).toBeLessThan(html.indexOf('id="screen-categories"'));
+    expect(html.indexOf('id="btn-install-pwa"')).toBeGreaterThan(html.indexOf('id="register-hint"'));
     expect(html).toContain('js/pwa.js?v=');
     expect(html).toContain('name="app-version"');
     expect(html).not.toContain('__BUILD__');
