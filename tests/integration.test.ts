@@ -31,6 +31,7 @@ describe('integração: app estático com happy-dom', () => {
       'js/compatibility.js',
       'data/challenges.generated.js',
       'js/modal.js',
+      'js/sounds.js',
       'js/app.js',
       'js/pwa.js'
     ].map(f => readFileSync(f, 'utf8')).join('\n');
@@ -188,5 +189,64 @@ describe('integração: app estático com happy-dom', () => {
     const rendered = window.substituteChallenge(ballCard.text, assignment, stored.map((p: any) => p.name));
     expect(rendered).not.toContain('{');
     expect(rendered).toContain('no saco de');
+  });
+
+  test('configurações locais: sons, desafios adultos e PIN de abertura', async () => {
+    document.getElementById('btn-nav-settings').click();
+    expect(document.querySelector('.screen.active').id).toBe('screen-settings');
+
+    const defaults = window.loadSettings();
+    expect(defaults.sounds).toBe(true);
+    expect(defaults.adults).toBe(true);
+    expect(defaults.pinEnabled).toBe(false);
+
+    document.getElementById('btn-toggle-sounds').click();
+    expect(window.loadSettings().sounds).toBe(false);
+    expect(document.getElementById('btn-toggle-sounds').textContent).toBe('Desligado');
+    expect(() => window.GameSounds.play('reveal')).not.toThrow();
+    document.getElementById('btn-toggle-sounds').click();
+    expect(window.loadSettings().sounds).toBe(true);
+    expect(document.getElementById('btn-toggle-sounds').textContent).toBe('Ligado');
+
+    document.getElementById('btn-toggle-adult').click();
+    expect(window.loadSettings().adults).toBe(false);
+    expect(window.availableCategoryIndices().every((i: number) => !window.challenges[i].consent)).toBe(true);
+    expect(document.getElementById('categories-adult-group').classList.contains('hidden')).toBe(true);
+    document.getElementById('btn-toggle-adult').click();
+    expect(window.loadSettings().adults).toBe(true);
+    expect(document.getElementById('categories-adult-group').classList.contains('hidden')).toBe(false);
+
+    const pinInput = document.getElementById('input-pin');
+    pinInput.value = '2468';
+    document.getElementById('btn-save-pin').click();
+    await tick(10);
+    expect(window.loadSettings().pinEnabled).toBe(true);
+    expect(window.verifyPin('2468')).toBe(true);
+    expect(window.verifyPin('0000')).toBe(false);
+    expect(document.getElementById('pin-status').textContent).toContain('ativado');
+
+    window.showPinLock();
+    const pinLock = document.getElementById('pin-lock');
+    expect(pinLock.classList.contains('hidden')).toBe(false);
+    const unlockInput = document.getElementById('pin-unlock-input');
+    unlockInput.value = '0000';
+    document.getElementById('btn-pin-unlock').click();
+    expect(pinLock.classList.contains('hidden')).toBe(false);
+    expect(document.getElementById('pin-lock-error').textContent).toContain('incorreto');
+    unlockInput.value = '2468';
+    document.getElementById('btn-pin-unlock').click();
+    expect(pinLock.classList.contains('hidden')).toBe(true);
+    expect(document.body.classList.contains('pin-locked')).toBe(false);
+
+    document.getElementById('btn-remove-pin').click();
+    await tick(10);
+    expect(document.getElementById('modal-root').classList.contains('hidden')).toBe(false);
+    document.getElementById('modal-confirm').click();
+    await tick(10);
+    expect(window.loadSettings().pinEnabled).toBe(false);
+    expect(window.loadSettings().pinHash).toBeNull();
+
+    document.getElementById('btn-settings-back').click();
+    expect(document.querySelector('.screen.active').id).not.toBe('screen-settings');
   });
 });

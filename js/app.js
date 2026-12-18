@@ -22,6 +22,17 @@ const CATEGORY_THEMES = {
 
 let currentCardIndex = -1;
 let selectedCategories = new Set();
+let screenBeforeSettings = 'register';
+
+/** Configurações locais: desafios adultos habilitados? */
+function adultsEnabled() {
+  return loadSettings().adults !== false;
+}
+
+/** Toca um efeito sonoro se o módulo existir e os sons estiverem ligados. */
+function playGameSound(name) {
+  if (window.GameSounds) window.GameSounds.play(name);
+}
 
 /** Mostra uma tela, escondendo todas as outras. */
 function showScreen(name) {
@@ -136,7 +147,9 @@ function categoryMinPlayers(cat) {
 /** Categorias que podem ser jogadas com os jogadores atuais. */
 function availableCategoryIndices() {
   return CHALLENGES_DATA.map((cat, idx) => idx).filter(idx => {
-    const min = categoryMinPlayers(CHALLENGES_DATA[idx]);
+    const cat = CHALLENGES_DATA[idx];
+    if (cat.consent && !adultsEnabled()) return false;
+    const min = categoryMinPlayers(cat);
     return players.length >= min && getEligibleCards(idx).length > 0;
   });
 }
@@ -256,6 +269,7 @@ function renderCategories() {
   const classicCards = [];
   const adultCards = [];
   CHALLENGES_DATA.forEach((cat, idx) => {
+    if (cat.consent && !adultsEnabled()) return;
     const html = renderCard(cat, idx);
     if (cat.consent) adultCards.push(html);
     else classicCards.push(html);
@@ -415,6 +429,7 @@ function revealCard(cardEl) {
   cardEl.classList.add('flipped');
 
   if (navigator.vibrate) navigator.vibrate(35);
+  playGameSound('reveal');
 
   const container = document.getElementById('card-stack-container');
   Array.from(container.children).forEach(other => {
@@ -475,6 +490,7 @@ function completeCard() {
   updateScoreHUD(gs);
   bumpScoreHud('score-display');
   bumpScoreHud('streak-display');
+  playGameSound('complete');
   drawNextCard();
   setGameToast(gs.streak >= 3 ? `Boa! +1 ponto · sequência ${gs.streak} 🔥` : 'Boa! +1 ponto');
 }
@@ -490,6 +506,7 @@ function skipCard() {
   saveGameState(gs);
   updateScoreHUD(gs);
   bumpScoreHud('score-display');
+  playGameSound('skip');
   drawNextCard();
   setGameToast(`Passou! -1 ponto · placar ${gs.score} 🙈`);
 }
@@ -578,6 +595,14 @@ async function startGameCategories(categoryIndices) {
     await uiAlert('Faltam jogadores', 'Precisa de pelo menos 2 jogadores para jogar.', 'Ok');
     return;
   }
+  if (active.some(idx => CHALLENGES_DATA[idx].consent) && !adultsEnabled()) {
+    await uiAlert(
+      'Desafios adultos desativados',
+      'Ative a opção "Desafios adultos" em Configurações para jogar esses decks.',
+      'Entendi'
+    );
+    return;
+  }
 
   for (const idx of active) {
     const cat = CHALLENGES_DATA[idx];
@@ -652,6 +677,7 @@ function drawNextCard() {
   const deck = Array.isArray(gs.deck) ? gs.deck : [];
   if (currentCardIndex + 1 >= deck.length) {
     if (navigator.vibrate) navigator.vibrate([40, 60, 90]);
+    playGameSound('win');
     updateResultSummary(gs);
     showScreen('result');
     return;
@@ -708,6 +734,154 @@ async function resetGame() {
   if (ok) goToCategories();
 }
 
+// ===== CONFIGURAÇÕES LOCAIS =====
+function renderSettings() {
+  const settings = loadSettings();
+  const soundsBtn = document.getElementById('btn-toggle-sounds');
+  const adultBtn = document.getElementById('btn-toggle-adult');
+  const pinStatus = document.getElementById('pin-status');
+  const saveBtn = document.getElementById('btn-save-pin');
+  const removeBtn = document.getElementById('btn-remove-pin');
+  const pinInput = document.getElementById('input-pin');
+
+  if (soundsBtn) {
+    soundsBtn.textContent = settings.sounds ? 'Ligado' : 'Desligado';
+    soundsBtn.setAttribute('aria-checked', String(!!settings.sounds));
+  }
+  if (adultBtn) {
+    adultBtn.textContent = settings.adults ? 'Ligado' : 'Desligado';
+    adultBtn.setAttribute('aria-checked', String(!!settings.adults));
+  }
+
+  const pinActive = !!(settings.pinEnabled && settings.pinHash);
+  if (pinStatus) {
+    pinStatus.textContent = pinActive
+      ? 'PIN ativado — será pedido ao abrir o app.'
+      : 'PIN desativado.';
+    pinStatus.classList.toggle('is-on', pinActive);
+  }
+  if (saveBtn) saveBtn.textContent = pinActive ? 'Alterar PIN' : 'Ativar PIN';
+  if (removeBtn) removeBtn.classList.toggle('hidden', !pinActive);
+  if (pinInput) pinInput.placeholder = pinActive ? 'Novo PIN (4 a 6 dígitos)' : 'PIN de 4 a 6 dígitos';
+}
+
+function toggleSoundsSetting() {
+  const settings = loadSettings();
+  const next = !settings.sounds;
+  saveSettings({ ...settings, sounds: next });
+  renderSettings();
+  if (next) playGameSound('toggle');
+}
+
+function toggleAdultsSetting() {
+  const settings = loadSettings();
+  const next = !settings.adults;
+  saveSettings({ ...settings, adults: next });
+
+  if (!next) {
+    selectedCategories = new Set(
+      [...selectedCategories].filter(idx => !(CHALLENGES_DATA[idx] && CHALLENGES_DATA[idx].consent))
+    );
+    const gs = loadGameState();
+    const active = Array.isArray(gs.activeCategories)
+      ? gs.activeCategories.filter(idx => CHALLENGES_DATA[idx])
+      : [];
+    if (active.some(idx => CHALLENGES_DATA[idx].consent)) {
+      const container = document.getElementById('card-stack-container');
+      if (container) container.innerHTML = '';
+      currentCardIndex = -1;
+      saveGameState({ activeCategories: [], round: 0 });
+      document.getElementById('btn-reset-game')?.classList.add('hidden');
+      document.getElementById('btn-next-card')?.classList.add('hidden');
+      document.getElementById('btn-skip-card')?.classList.add('hidden');
+      if (screenBeforeSettings === 'game') screenBeforeSettings = 'categories';
+    }
+  }
+  renderSettings();
+  renderCategories();
+}
+
+function openSettings() {
+  const active = document.querySelector('.screen.active');
+  const current = active ? active.id.replace(/^screen-/, '') : 'register';
+  if (current !== 'settings') screenBeforeSettings = current;
+  renderSettings();
+  showScreen('settings');
+}
+
+function closeSettings() {
+  const target = screenBeforeSettings && screenBeforeSettings !== 'settings'
+    ? screenBeforeSettings
+    : 'register';
+  showScreen(target);
+}
+
+async function savePinFromSettings() {
+  const input = document.getElementById('input-pin');
+  const pin = (input && input.value ? input.value : '').trim();
+  if (!/^\d{4,6}$/.test(pin)) {
+    await uiAlert('PIN inválido', 'Use de 4 a 6 dígitos numéricos.', 'Ok');
+    if (input) input.focus();
+    return;
+  }
+  const settings = loadSettings();
+  saveSettings({ ...settings, pinEnabled: true, pinHash: hashPin(pin) });
+  if (input) input.value = '';
+  renderSettings();
+}
+
+async function removePinFromSettings() {
+  const ok = await uiConfirm(
+    'Remover PIN?',
+    'O app deixará de pedir PIN ao abrir neste aparelho.',
+    { confirmText: 'Remover', cancelText: 'Manter' }
+  );
+  if (!ok) return;
+  const settings = loadSettings();
+  saveSettings({ ...settings, pinEnabled: false, pinHash: null });
+  renderSettings();
+}
+
+function showPinLock() {
+  const settings = loadSettings();
+  const lock = document.getElementById('pin-lock');
+  if (!lock || !settings.pinEnabled || !settings.pinHash) return;
+  const input = document.getElementById('pin-unlock-input');
+  const error = document.getElementById('pin-lock-error');
+  if (error) error.textContent = '';
+  if (input) input.value = '';
+  lock.classList.remove('hidden');
+  document.body.classList.add('pin-locked');
+  if (input) setTimeout(() => input.focus(), 50);
+}
+
+function tryUnlockPin() {
+  const lock = document.getElementById('pin-lock');
+  const input = document.getElementById('pin-unlock-input');
+  const error = document.getElementById('pin-lock-error');
+  const pin = (input && input.value ? input.value : '').trim();
+
+  if (verifyPin(pin)) {
+    if (lock) lock.classList.add('hidden');
+    document.body.classList.remove('pin-locked');
+    if (input) input.value = '';
+    if (error) error.textContent = '';
+    return;
+  }
+
+  if (error) error.textContent = 'PIN incorreto. Tente de novo.';
+  if (input) {
+    input.value = '';
+    input.focus();
+  }
+  if (lock) {
+    lock.classList.remove('shake');
+    void lock.offsetWidth;
+    lock.classList.add('shake');
+  }
+  playGameSound('error');
+}
+
 // ===== EVENTOS =====
 document.getElementById('btn-add-player').addEventListener('click', async () => {
   const nameInput = document.getElementById('input-name');
@@ -724,6 +898,30 @@ document.getElementById('btn-add-player').addEventListener('click', async () => 
 document.getElementById('btn-nav-jogadores').addEventListener('click', () => {
   renderRegistration();
   showScreen('register');
+});
+
+document.getElementById('btn-nav-settings').addEventListener('click', openSettings);
+document.getElementById('btn-settings-back').addEventListener('click', closeSettings);
+document.getElementById('btn-toggle-sounds').addEventListener('click', toggleSoundsSetting);
+document.getElementById('btn-toggle-adult').addEventListener('click', toggleAdultsSetting);
+document.getElementById('btn-save-pin').addEventListener('click', savePinFromSettings);
+document.getElementById('btn-remove-pin').addEventListener('click', removePinFromSettings);
+document.getElementById('btn-pin-unlock').addEventListener('click', tryUnlockPin);
+
+document.getElementById('pin-unlock-input').addEventListener('keydown', event => {
+  if (event.key === 'Enter') tryUnlockPin();
+});
+document.getElementById('input-pin').addEventListener('keydown', event => {
+  if (event.key === 'Enter') savePinFromSettings();
+});
+
+['pin-unlock-input', 'input-pin'].forEach(id => {
+  const input = document.getElementById(id);
+  if (input) {
+    input.addEventListener('input', () => {
+      input.value = input.value.replace(/\D/g, '').slice(0, 6);
+    });
+  }
 });
 
 document.getElementById('btn-go-categories').addEventListener('click', startGame);
@@ -746,6 +944,8 @@ document.addEventListener('DOMContentLoaded', () => {
   cleanupLegacyRelationships();
   renderRegistration();
   renderCategories();
+  renderSettings();
+  showPinLock();
 
   const gs = loadGameState();
   const active = Array.isArray(gs.activeCategories)

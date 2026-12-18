@@ -3,6 +3,14 @@
 const S_KEY_PLAYERS = 'cardgame_players';
 const S_KEY_GAMESTATE = 'cardgame_gamestate';
 const S_KEY_HISTORY = 'cardgame_history';
+const S_KEY_SETTINGS = 'cardgame_settings';
+
+const DEFAULT_SETTINGS = {
+  sounds: true,
+  adults: true,
+  pinEnabled: false,
+  pinHash: null
+};
 
 /** Escrita tolerante a falhas (modo privado, file://, cota cheia): o jogo segue em memória. */
 function safeStorageSet(key, value) {
@@ -20,6 +28,39 @@ function loadPlayers() { try { return JSON.parse(localStorage.getItem(S_KEY_PLAY
 
 function saveGameState(state) { safeStorageSet(S_KEY_GAMESTATE, state); }
 function loadGameState() { try { return JSON.parse(localStorage.getItem(S_KEY_GAMESTATE)) || {}; } catch { return {}; } }
+
+/** Configurações locais (sons, desafios adultos e PIN). */
+function loadSettings() {
+  try {
+    const raw = JSON.parse(localStorage.getItem(S_KEY_SETTINGS));
+    return { ...DEFAULT_SETTINGS, ...(raw && typeof raw === 'object' ? raw : {}) };
+  } catch {
+    return { ...DEFAULT_SETTINGS };
+  }
+}
+
+function saveSettings(settings) {
+  const merged = { ...DEFAULT_SETTINGS, ...(settings || {}) };
+  safeStorageSet(S_KEY_SETTINGS, merged);
+  return merged;
+}
+
+/** Hash simples só para não deixar o PIN em texto puro no localStorage. */
+function hashPin(pin) {
+  const value = String(pin || '');
+  let hash = 2166136261;
+  for (let i = 0; i < value.length; i++) {
+    hash ^= value.charCodeAt(i);
+    hash = Math.imul(hash, 16777619);
+  }
+  return (hash >>> 0).toString(16).padStart(8, '0');
+}
+
+/** Confere o PIN digitado contra o hash salvo e o estado ativado. */
+function verifyPin(pin) {
+  const settings = loadSettings();
+  return !!(settings.pinEnabled && settings.pinHash && settings.pinHash === hashPin(pin));
+}
 
 function loadChallenges() {
   try { return window.challenges || []; } catch { return []; }

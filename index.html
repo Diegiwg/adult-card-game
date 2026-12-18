@@ -4,19 +4,19 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <meta name="theme-color" content="#FFF7F2" />
-  <meta name="app-version" content="dea68b25e9d7" />
+  <meta name="app-version" content="1a88e97f1b32" />
   <meta name="mobile-web-app-capable" content="yes" />
   <meta name="apple-mobile-web-app-capable" content="yes" />
   <meta name="apple-mobile-web-app-status-bar-style" content="default" />
   <meta name="apple-mobile-web-app-title" content="Desafios" />
   <title>Desafios &amp; Perguntas</title>
-  <link rel="manifest" href="manifest.webmanifest?v=dea68b25e9d7" />
-  <link rel="apple-touch-icon" href="icons/apple-touch-icon.png?v=dea68b25e9d7" />
-  <link rel="icon" type="image/svg+xml" href="favicon.svg?v=dea68b25e9d7" />
+  <link rel="manifest" href="manifest.webmanifest?v=1a88e97f1b32" />
+  <link rel="apple-touch-icon" href="icons/apple-touch-icon.png?v=1a88e97f1b32" />
+  <link rel="icon" type="image/svg+xml" href="favicon.svg?v=1a88e97f1b32" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:wght@400;700&family=Press+Start+2P&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="css/style.css?v=dea68b25e9d7" />
+  <link rel="stylesheet" href="css/style.css?v=1a88e97f1b32" />
 </head>
 <body>
   <div class="scanlines" aria-hidden="true"></div>
@@ -24,6 +24,7 @@
   <header class="top-bar">
     <button id="btn-nav-jogadores" class="nav-btn" type="button">👥 Jogadores</button>
     <span id="player-count-display" class="player-count">0 jogadores</span>
+    <button id="btn-nav-settings" class="nav-btn" type="button">⚙️ Config</button>
     <button id="btn-reset-game" class="nav-btn nav-btn-exit hidden" type="button" title="Sair sem drama">↺ Sair</button>
   </header>
 
@@ -161,7 +162,58 @@
         <button class="btn btn-ghost btn-wide" type="button" onclick="showScreen('register')">👥 Trocar a galera</button>
       </div>
     </section>
+
+    <!-- TELA DE CONFIGURAÇÕES -->
+    <section id="screen-settings" class="screen">
+      <div class="screen-content">
+        <p class="eyebrow">local · só neste aparelho</p>
+        <h1>Configurações</h1>
+        <p class="subtitle">Ajustes salvos apenas neste navegador.</p>
+
+        <div class="settings-panel">
+          <div class="setting-row">
+            <div class="setting-copy">
+              <span class="setting-title">🔊 Efeitos sonoros</span>
+              <span class="setting-desc">Sons nas cartas, no placar e nos botões.</span>
+            </div>
+            <button id="btn-toggle-sounds" class="btn btn-small setting-toggle" type="button" role="switch" aria-checked="true">Ligado</button>
+          </div>
+          <div class="setting-row">
+            <div class="setting-copy">
+              <span class="setting-title">🔞 Desafios adultos</span>
+              <span class="setting-desc">Mostrar os decks +18 e desafios explícitos.</span>
+            </div>
+            <button id="btn-toggle-adult" class="btn btn-small setting-toggle" type="button" role="switch" aria-checked="true">Ligado</button>
+          </div>
+        </div>
+
+        <div class="settings-panel">
+          <h2 class="settings-title">🔒 PIN para abrir o app</h2>
+          <p id="pin-status" class="settings-status">PIN desativado.</p>
+          <div class="pin-settings-row">
+            <input id="input-pin" class="settings-input" type="password" inputmode="numeric" pattern="[0-9]*" maxlength="6" placeholder="PIN de 4 a 6 dígitos" autocomplete="new-password" />
+            <button id="btn-save-pin" class="btn btn-primary btn-small" type="button">Ativar PIN</button>
+            <button id="btn-remove-pin" class="btn btn-ghost btn-small hidden" type="button">Remover PIN</button>
+          </div>
+          <p class="settings-note">O PIN fica salvo só neste aparelho — é uma proteção simples local, não criptografia forte.</p>
+        </div>
+
+        <button id="btn-settings-back" class="btn btn-ghost btn-wide" type="button">← Voltar</button>
+      </div>
+    </section>
   </main>
+
+  <!-- BLOQUEIO POR PIN -->
+  <div id="pin-lock" class="pin-lock hidden" role="dialog" aria-modal="true" aria-labelledby="pin-lock-title">
+    <div class="pin-lock-panel">
+      <span class="pin-lock-emoji" aria-hidden="true">🔒</span>
+      <h2 id="pin-lock-title" class="pin-lock-title">App bloqueado</h2>
+      <p class="pin-lock-desc">Digite seu PIN para abrir.</p>
+      <input id="pin-unlock-input" class="pin-lock-input" type="password" inputmode="numeric" pattern="[0-9]*" maxlength="6" autocomplete="off" aria-label="PIN de acesso" />
+      <p id="pin-lock-error" class="pin-lock-error" role="alert"></p>
+      <button id="btn-pin-unlock" class="btn btn-primary btn-wide" type="button">Entrar</button>
+    </div>
+  </div>
 
   <!-- MODAL PIXEL (substitui alert/confirm do navegador) -->
   <div id="modal-root" class="modal-root hidden" role="dialog" aria-modal="true" aria-labelledby="modal-title" aria-describedby="modal-message" aria-hidden="true">
@@ -176,11 +228,12 @@
     </div>
   </div>
 
-  <script src="js/storage.js?v=dea68b25e9d7"></script>
-  <script src="js/compatibility.js?v=dea68b25e9d7"></script>
-  <script src="data/challenges.generated.js?v=dea68b25e9d7"></script>
-  <script src="js/modal.js?v=dea68b25e9d7"></script>
-  <script src="js/app.js?v=dea68b25e9d7"></script>
-  <script src="js/pwa.js?v=dea68b25e9d7"></script>
+  <script src="js/storage.js?v=1a88e97f1b32"></script>
+  <script src="js/compatibility.js?v=1a88e97f1b32"></script>
+  <script src="data/challenges.generated.js?v=1a88e97f1b32"></script>
+  <script src="js/modal.js?v=1a88e97f1b32"></script>
+  <script src="js/sounds.js?v=1a88e97f1b32"></script>
+  <script src="js/app.js?v=1a88e97f1b32"></script>
+  <script src="js/pwa.js?v=1a88e97f1b32"></script>
 </body>
 </html>

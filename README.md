@@ -32,6 +32,13 @@ As categorias e a quantidade de cartas são definidas em `cards/` e o build most
 - Cada categoria tem tema visual próprio nas cartas: cor, padrão de fundo, emoji e animação de entrada diferentes (especialmente perceptível no mix).
 - Os decks adultos têm aviso de consentimento antes de iniciar; qualquer pessoa pode passar, baixar o tom, pausar ou parar quando quiser.
 
+## Configurações locais (`⚙️ Config`)
+
+- **Efeitos sonoros**: liga/desliga bipes sintetizados via WebAudio (sem arquivos externos); padrão ligado.
+- **Desafios adultos**: liga/desliga os decks +18; quando desligado, as categorias adultas somem da seleção e não podem ser iniciadas.
+- **PIN para abrir o app**: PIN local de 4 a 6 dígitos, salvo com hash simples no `localStorage`; ao reabrir/recarregar o app, a tela de bloqueio pede o PIN. É proteção simples local (não criptografia forte); para remover sem lembrar, limpe os dados do site no navegador.
+- Tudo fica salvo em `cardgame_settings`, só neste aparelho.
+
 ## PWA (instalável no celular)
 
 - `manifest.webmanifest` com `display: standalone`, `start_url: ./`, ícones PNG 192×192, 512×512 e maskable 512×512.
@@ -63,7 +70,8 @@ Tema pixel art claro "Doce Ameixa" — fundo `#FFF7F2`, superfície `#FFFDFB`, c
 | `js/storage.js` | localStorage, substituição de placeholders/tokens de gênero e histórico |
 | `js/compatibility.js` | Regras puras de atração, contatos, atribuição e validação (também usado nos testes) |
 | `js/modal.js` | Modal pixel art de avisos e confirmações (sem `alert`/`confirm` nativos) |
-| `js/app.js` | Navegação, cadastro, categorias, mix, baralho, placar e cartas |
+| `js/sounds.js` | Efeitos sonoros sintetizados em WebAudio, respeitando a configuração |
+| `js/app.js` | Navegação, cadastro, categorias, mix, baralho, placar, configurações e PIN |
 | `js/pwa.js` | Registro do service worker e botão de instalação do PWA |
 | `manifest.webmanifest` | Manifesto do app instalável e ícones |
 | `sw.js` | Service worker com precache/offline (versão injetada no build) |
@@ -84,7 +92,7 @@ bun run check        # build + todos os testes
 ```
 
 - `tests/unit.test.ts`: matriz de atração, cada tipo de regra de contato, validação de todos os YAMLs e do arquivo gerado.
-- `tests/integration.test.ts`: app real em `happy-dom` (cadastro, filtro por orientação, modal de consentimento, deck sem par viciado, placar +1/-1, temas e substituição de gênero).
+- `tests/integration.test.ts`: app real em `happy-dom` (cadastro, filtro por orientação, modal de consentimento, deck sem par viciado, placar +1/-1, temas, substituição de gênero, configurações de sons/adultos e bloqueio/remoção de PIN).
 - `tests/pwa.test.ts`: valida manifest, ícones PNG/tamanhos, metas mobile, service worker versionado/precache e registro do PWA.
 - `tests/exhaustive-*.test.ts`: gera todas as composições de 2 a 10 jogadores para os perfis de gênero/orientação e valida cada assinatura de carta em todas elas (dividido em arquivos paralelos por tamanho de equipe); também testa cada carta com atribuição válida e texto 100% substituído.
 

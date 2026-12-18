@@ -75,6 +75,7 @@ describe('PWA instalável no celular', () => {
     expect(precache).toContain(`./css/style.css?v=${version}`);
     expect(precache).toContain(`./data/challenges.generated.js?v=${version}`);
     expect(precache).toContain(`./js/pwa.js?v=${version}`);
+    expect(precache).toContain(`./js/sounds.js?v=${version}`);
     expect(precache).toContain(`./icons/icon-192.png?v=${version}`);
     expect(precache).toContain(`./icons/icon-512.png?v=${version}`);
     for (const url of precache) {

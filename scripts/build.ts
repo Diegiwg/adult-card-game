@@ -109,6 +109,7 @@ for (const file of [
   'js/modal.js',
   'js/storage.js',
   'js/pwa.js',
+  'js/sounds.js',
   'data/challenges.generated.js',
   'icons/icon-192.png',
   'icons/icon-512.png',
@@ -143,6 +144,7 @@ const precache = [
   `./js/compatibility.js?v=${version}`,
   `./js/modal.js?v=${version}`,
   `./js/app.js?v=${version}`,
+  `./js/sounds.js?v=${version}`,
   `./js/pwa.js?v=${version}`,
   `./data/challenges.generated.js?v=${version}`
 ];
