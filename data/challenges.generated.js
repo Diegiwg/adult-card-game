@@ -3865,7 +3865,7 @@ window.challenges = [
   },
   {
     "name": "Fetiches 18+",
-    "description": "Cuckold, cuckqueen, exibição, massagens e fetiches",
+    "description": "Cuckold, cuckqueen, ballbusting, exibição, massagens e fetiches",
     "cards": [
       {
         "id": "fetiches-001",
@@ -4810,6 +4810,330 @@ window.challenges = [
           "contact": {
             "star": 1
           }
+        }
+      },
+      {
+        "id": "fetiches-073",
+        "text": "{p1} propõe um round de ballbusting leve: dá um tapa {p2:saco_em} e segura a mão por 5 segundos, começando devagar; {p2} dita a força.",
+        "requires": {
+          "minPlayers": 2,
+          "contact": [
+            [
+              1,
+              2
+            ]
+          ]
+        }
+      },
+      {
+        "id": "fetiches-074",
+        "text": "{p1} aperta {p2:saco_de} com a mão fechada em 3 níveis de força, 5 segundos cada; {p2} escolhe se quer mais ou diz 'chega'.",
+        "requires": {
+          "minPlayers": 2,
+          "contact": [
+            [
+              1,
+              2
+            ]
+          ]
+        }
+      },
+      {
+        "id": "fetiches-075",
+        "text": "{p1} usa a palma da mão para dar 5 tapas {p2:saco_em}, aumentando a força a cada tapa; {p2} conta em voz alta.",
+        "requires": {
+          "minPlayers": 2,
+          "contact": [
+            [
+              1,
+              2
+            ]
+          ]
+        }
+      },
+      {
+        "id": "fetiches-076",
+        "text": "{p1} dá 3 socos leves {p2:saco_em}, usando um pano dobrado ou luva se quiser; {p2} controla a intensidade.",
+        "requires": {
+          "minPlayers": 2,
+          "contact": [
+            [
+              1,
+              2
+            ]
+          ]
+        }
+      },
+      {
+        "id": "fetiches-077",
+        "text": "{p1} prende {p2:saco_de} de leve entre os dedos e puxa devagar por 10 segundos, olhando nos olhos de {p2}; {p2} pode mandar parar.",
+        "requires": {
+          "minPlayers": 2,
+          "contact": [
+            [
+              1,
+              2
+            ]
+          ]
+        }
+      },
+      {
+        "id": "fetiches-078",
+        "text": "{p1} dá um chute de leve {p2:saco_em} com a parte macia do pé; repete mais duas vezes se {p2} pedir.",
+        "requires": {
+          "minPlayers": 2,
+          "contact": [
+            [
+              1,
+              2
+            ]
+          ]
+        }
+      },
+      {
+        "id": "fetiches-079",
+        "text": "{p1} dá um tapa de leve {p2:saco_em}, depois {p2} dá um tapa de leve {p1:saco_em}; repetem 3 rodadas, cada um controlando a própria força.",
+        "requires": {
+          "minPlayers": 2,
+          "contact": [
+            [
+              1,
+              2
+            ]
+          ]
+        }
+      },
+      {
+        "id": "fetiches-080",
+        "text": "{p1} fica de pernas abertas e {p2}, {p3} e {p4} revezam um tapa leve {p1:saco_em} cada um, 5 segundos; {p1} escolhe quem pode repetir.",
+        "requires": {
+          "minPlayers": 4,
+          "contact": [
+            [
+              1,
+              2
+            ],
+            [
+              1,
+              3
+            ],
+            [
+              1,
+              4
+            ]
+          ]
+        }
+      },
+      {
+        "id": "fetiches-081",
+        "text": "{p1} comanda uma fila de ballbusting leve: {p2}, {p3} e {p4} dão um tapa {p1:saco_em} por vez enquanto {p1} agradece; {p1} escolhe a força com uma palavra.",
+        "requires": {
+          "minPlayers": 4,
+          "contact": {
+            "star": 1
+          }
+        }
+      },
+      {
+        "id": "fetiches-082",
+        "text": "{p1} assiste enquanto {p2} dá tapas leves {p3:saco_em}, e {p2} só continua se {p1} e {p3} concordarem com um aceno; {p1} pode pedir para {p2} parar.",
+        "requires": {
+          "minPlayers": 3,
+          "contact": [
+            [
+              2,
+              3
+            ]
+          ]
+        }
+      },
+      {
+        "id": "fetiches-083",
+        "text": "{p1} faz um aquecimento de ballbusting nível 1: bate duas vezes com a ponta dos dedos {p2:saco_em}, bem de leve; {p2} pode negar ou passar quando quiser.",
+        "requires": {
+          "minPlayers": 2,
+          "contact": [
+            [
+              1,
+              2
+            ]
+          ]
+        }
+      },
+      {
+        "id": "fetiches-084",
+        "text": "{p1} dá um tapa de nível 2 {p2:saco_em} e depois massageia ao redor por 10 segundos; {p2} escolhe se quer o próximo tapa ou para aqui.",
+        "requires": {
+          "minPlayers": 2,
+          "contact": [
+            [
+              1,
+              2
+            ]
+          ]
+        }
+      },
+      {
+        "id": "fetiches-085",
+        "text": "{p1} encosta o joelho de leve {p2:saco_em} e segura por 5 segundos enquanto conta em voz alta; {p2} pode dizer 'não' e encerrar o desafio na hora.",
+        "requires": {
+          "minPlayers": 2,
+          "contact": [
+            [
+              1,
+              2
+            ]
+          ]
+        }
+      },
+      {
+        "id": "fetiches-086",
+        "text": "{p1} dá 3 tapas de nível 3 {p2:saco_em}, alternando as mãos, e pergunta depois de cada um se {p2} quer continuar; se {p2} negar, o desafio acaba.",
+        "requires": {
+          "minPlayers": 2,
+          "contact": [
+            [
+              1,
+              2
+            ]
+          ]
+        }
+      },
+      {
+        "id": "fetiches-087",
+        "text": "{p1} aperta {p2:saco_de} em 5 níveis crescentes, 3 segundos cada, mas só avança de nível se {p2} disser 'sim'; qualquer 'não' encerra.",
+        "requires": {
+          "minPlayers": 2,
+          "contact": [
+            [
+              1,
+              2
+            ]
+          ]
+        }
+      },
+      {
+        "id": "fetiches-088",
+        "text": "{p1} usa uma escova de cabelo ou objeto macio para dar 5 tapas de nível 2 {p2:saco_em}; {p2} escolhe a força de cada um e pode negar os próximos.",
+        "requires": {
+          "minPlayers": 2,
+          "contact": [
+            [
+              1,
+              2
+            ]
+          ]
+        }
+      },
+      {
+        "id": "fetiches-089",
+        "text": "{p1} apoia o pé descalço de leve {p2:saco_em} e faz uma pressão crescente por 10 segundos; {p2} pode negar ou mandar aliviar a qualquer instante.",
+        "requires": {
+          "minPlayers": 2,
+          "contact": [
+            [
+              1,
+              2
+            ]
+          ]
+        }
+      },
+      {
+        "id": "fetiches-090",
+        "text": "{p1} prende {p2:saco_de} com uma mão e dá 2 tapas com a outra, nível 2; {p2} diz 'sim' antes de cada tapa e pode negar o resto.",
+        "requires": {
+          "minPlayers": 2,
+          "contact": [
+            [
+              1,
+              2
+            ]
+          ]
+        }
+      },
+      {
+        "id": "fetiches-091",
+        "text": "{p1} deita {p2} de barriga para cima e dá 10 tapas leves {p2:saco_em} com a ponta dos dedos, uma por segundo; {p2} pode negar ou passar a qualquer momento.",
+        "requires": {
+          "minPlayers": 2,
+          "contact": [
+            [
+              1,
+              2
+            ]
+          ]
+        }
+      },
+      {
+        "id": "fetiches-092",
+        "text": "{p1} passa uma faixa ou cinto {p2:saco_em} e aperta de leve por 10 segundos; {p2} controla o limite e pode negar quando quiser.",
+        "requires": {
+          "minPlayers": 2,
+          "contact": [
+            [
+              1,
+              2
+            ]
+          ]
+        }
+      },
+      {
+        "id": "fetiches-093",
+        "text": "{p1} dá um tapa de nível 4 {p2:saco_em} com a mão aberta e depois beija o pescoço de {p2}; {p2} só recebe se pedir e pode negar.",
+        "requires": {
+          "minPlayers": 2,
+          "contact": [
+            [
+              1,
+              2
+            ]
+          ]
+        }
+      },
+      {
+        "id": "fetiches-094",
+        "text": "{p1} faz 3 rodadas de tapas nível 3 {p2:saco_em}, intercalando com carinho nas coxas de {p2}; a cada rodada {p2} pode negar ou encerrar.",
+        "requires": {
+          "minPlayers": 2,
+          "contact": [
+            [
+              1,
+              2
+            ]
+          ]
+        }
+      },
+      {
+        "id": "fetiches-095",
+        "text": "{p1} comanda um intervalo de ballbusting em dupla: {p2} e {p3} dão um tapa leve {p1:saco_em} por vez enquanto {p1} conta até 10; {p1} pode negar ou parar no meio.",
+        "requires": {
+          "minPlayers": 3,
+          "contact": {
+            "star": 1
+          }
+        }
+      },
+      {
+        "id": "fetiches-096",
+        "text": "{p1} fica de joelhos com as pernas abertas e {p2}, {p3} e {p4} se revezam em tapas de níveis 1, 2 e 3 {p1:saco_em}; {p1} pode negar qualquer nível e escolher quem para.",
+        "requires": {
+          "minPlayers": 4,
+          "contact": {
+            "star": 1
+          }
+        }
+      },
+      {
+        "id": "fetiches-097",
+        "text": "{p1} orienta {p2} a dar tapas em {p3:saco_em} em 4 níveis, aumentando só se {p3} disser 'sim' e {p1} aprovar; {p3} pode negar ou passar a qualquer momento.",
+        "requires": {
+          "minPlayers": 3,
+          "contact": [
+            [
+              2,
+              3
+            ]
+          ]
         }
       }
     ],

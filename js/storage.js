@@ -75,7 +75,10 @@ function anatomicalTokens(person, index) {
     encostado: agree('encostado', 'encostada'),
     sentado: agree('sentado', 'sentada'),
     beijado: agree('beijado', 'beijada'),
-    chupado: agree('chupado', 'chupada')
+    chupado: agree('chupado', 'chupada'),
+    saco: male ? 'saco' : female ? 'clitóris' : 'saco ou clitóris',
+    saco_de: male ? `o saco de ${name}` : female ? `o clitóris de ${name}` : `o saco ou o clitóris de ${name}`,
+    saco_em: male ? `no saco de ${name}` : female ? `no clitóris de ${name}` : `no saco ou no clitóris de ${name}`
   };
 }
 

@@ -164,5 +164,19 @@ describe('integração: app estático com happy-dom', () => {
       ['Maria', 'Ana']
     );
     expect(textFF).toContain('língua na buceta e dedos no cu ou na buceta de Ana');
+
+    const ballPT = window.substituteChallenge(
+      '{p1} propõe um round de ballbusting leve: dá um tapa {p2:saco_em}.',
+      [maria, beto],
+      ['Maria', 'Beto']
+    );
+    expect(ballPT).toContain('ballbusting');
+    expect(ballPT).toContain('no saco de Beto');
+    const ballFF = window.substituteChallenge(
+      '{p1} propõe um round de ballbusting leve: dá um tapa {p2:saco_em}.',
+      [maria, { name: 'Ana', gender: 'mulher', orientation: 'hetero' }],
+      ['Maria', 'Ana']
+    );
+    expect(ballFF).toContain('no clitóris de Ana');
   });
 });

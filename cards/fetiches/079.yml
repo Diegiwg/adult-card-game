@@ -1,0 +1,4 @@
+id: fetiches-079
+text: "{p1} dá um tapa de leve {p2:saco_em}, depois {p2} dá um tapa de leve {p1:saco_em}; repetem 3 rodadas, cada um controlando a própria força."
+minPlayers: 2
+contact: [[1,2]]

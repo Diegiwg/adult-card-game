@@ -17,12 +17,14 @@ Tudo fica salvo no `localStorage` (`cardgame_players`, `cardgame_gamestate`, `ca
 
 ## Conteúdo
 
-- **251 desafios** nas 5 categorias clássicas (Cavaleiros, Damas, Aventureiros, Românticos, Desafiadores).
-- **150 desafios** no deck **Picantes 18+** (o deck adulto original).
-- **72 desafios** no deck **Fetiches 18+**: cuckold, cuckqueen, exibição, voyeurismo, massagens, dominação leve, podolatria e brinquedos.
-- **72 desafios** no deck **Explícitos 18+**: oral, masturbação, dedos, penetração, anal, edging e gozadas.
-- **60 desafios** no deck **Grupal & Sem Limites 18+**: correntes de oral, orgias, DP, gangue, troca de casais, chuva dourada opcional e rodízios.
-- **Total: 605 cartas únicas**, para **2 a 10 pessoas**, com nomes reais substituídos nos templates `{p1}` a `{p10}` e `{todos}`.
+As categorias e a quantidade de cartas são definidas em `cards/` e o build mostra o total atual; o README não fixa números para não ficar desatualizado a cada carta nova.
+
+- **Clássicos**: Cavaleiros, Damas, Aventureiros, Românticos e Desafiadores.
+- **Picantes 18+**: o deck adulto original.
+- **Fetiches 18+**: cuckold, cuckqueen, **ballbusting em níveis** (com direito de negar/passar em cada carta), exibição, voyeurismo, massagens, dominação leve, podolatria e brinquedos.
+- **Explícitos 18+**: oral, masturbação, dedos, penetração, anal, edging e gozadas.
+- **Grupal & Sem Limites 18+**: correntes de oral, orgias, DP, gangue, troca de casais, chuva dourada opcional e rodízios.
+- Cartas para **2 a 10 pessoas**, com nomes reais substituídos nos templates `{p1}` a `{p10}` e `{todos}`.
 - Cada carta é um arquivo YAML com `id`, `text`, `minPlayers` e `contact` (pares/regras de contato entre placeholders ou grupo).
 - Gênero e orientação **filtram combinações em todas as categorias**: hétero só combina com gênero oposto, gay/lésbica com mesmo gênero, bissexual com qualquer um; campos em branco não restringem. O filtro é por contato: quem só assiste ou faz ação neutra pode ser qualquer pessoa.
 - Os participantes são sorteados de forma independente pela seed da partida, respeitando os contatos compatíveis e sem repetir a mesma pessoa no mesmo card.
@@ -32,7 +34,7 @@ Tudo fica salvo no `localStorage` (`cardgame_players`, `cardgame_gamestate`, `ca
 
 ## YAML e build
 
-- Fonte de conteúdo: `cards/categories.yml` + `cards/<slug>/NNN.yml` (605 cartas).
+- Fonte de conteúdo: `cards/categories.yml` + `cards/<slug>/NNN.yml` (uma carta por arquivo).
 - `bun run build` valida todos os YAMLs e gera `data/challenges.generated.js`.
 - O jogo publicado continua estático: `index.html` + CSS + JS + arquivo gerado.
 
@@ -55,7 +57,7 @@ Tema pixel art claro "Doce Ameixa" — fundo `#FFF7F2`, superfície `#FFFDFB`, c
 | `js/modal.js` | Modal pixel art de avisos e confirmações (sem `alert`/`confirm` nativos) |
 | `js/app.js` | Navegação, cadastro, categorias, mix, baralho, placar e cartas |
 | `cards/categories.yml` | Metadados/ordem das 9 categorias |
-| `cards/**/*.yml` | 605 cartas no formato `id`, `text`, `minPlayers`, `contact` |
+| `cards/**/*.yml` | Uma carta por arquivo no formato `id`, `text`, `minPlayers`, `contact` |
 | `scripts/build.ts` | Build/validação YAML -> `data/challenges.generated.js` |
 | `data/challenges.generated.js` | Array estático gerado pelo build (não editar manualmente) |
 | `tests/*.test.ts` | Testes unitários, exaustivos e de integração em Bun + happy-dom |
@@ -69,9 +71,9 @@ bun test             # unitários + integração + exaustivo
 bun run check        # build + todos os testes
 ```
 
-- `tests/unit.test.ts`: matriz de atração, cada tipo de regra de contato, validação dos 605 YAMLs e do arquivo gerado.
+- `tests/unit.test.ts`: matriz de atração, cada tipo de regra de contato, validação de todos os YAMLs e do arquivo gerado.
 - `tests/integration.test.ts`: app real em `happy-dom` (cadastro, filtro por orientação, modal de consentimento, deck sem par viciado, placar +1/-1, temas e substituição de gênero).
-- `tests/exhaustive-*.test.ts`: gera **todas as 8001 composições de 2 a 10 jogadores** para os 6 perfis de gênero/orientação e valida cada assinatura de carta em todas elas (dividido em arquivos paralelos por tamanho de equipe); também testa cada uma das 605 cartas com atribuição válida e texto 100% substituído.
+- `tests/exhaustive-*.test.ts`: gera todas as composições de 2 a 10 jogadores para os perfis de gênero/orientação e valida cada assinatura de carta em todas elas (dividido em arquivos paralelos por tamanho de equipe); também testa cada carta com atribuição válida e texto 100% substituído.
 
 ## Deploy
 

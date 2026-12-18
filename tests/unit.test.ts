@@ -172,7 +172,7 @@ describe('dados YAML e build', () => {
   const categoriesYaml = Bun.YAML.parse(readFileSync('cards/categories.yml', 'utf8')) as any;
   const categories: any[] = categoriesYaml.categories;
 
-  test('cada carta é um arquivo YAML e o build gera o array completo', () => {
+  test('cada carta é um arquivo YAML e o build gera o array completo (inclui ballbusting)', () => {
     const generated = readFileSync('data/challenges.generated.js', 'utf8');
     const ctx: any = { window: {} };
     ctx.window = ctx;
@@ -185,6 +185,9 @@ describe('dados YAML e build', () => {
 
     const ids = new Set<string>();
     let total = 0;
+    const expectedTotal = categories.reduce((sum: number, cat: any) => (
+      sum + readdirSync(join('cards', cat.slug)).filter(f => f.endsWith('.yml')).length
+    ), 0);
     categories.forEach((cat: any, ci: number) => {
       expect(data[ci].name).toBe(cat.name);
       const files = readdirSync(join('cards', cat.slug)).filter(f => f.endsWith('.yml')).sort();
@@ -209,7 +212,10 @@ describe('dados YAML e build', () => {
         total++;
       });
     });
-    expect(total).toBe(605);
+    expect(total).toBe(expectedTotal);
+    const fetiches = data.find((cat: any) => cat.name === 'Fetiches 18+');
+    const ballbusting = fetiches.cards.filter((c: any) => /ballbusting|saco/i.test(c.text));
+    expect(ballbusting.length).toBeGreaterThanOrEqual(25);
   });
 
   test('todas as cartas usam placeholders contíguos a partir de p1', () => {
